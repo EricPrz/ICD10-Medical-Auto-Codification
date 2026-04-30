@@ -1,0 +1,7 @@
+# Ignora els directoris virtuals
+venv*
+.venv*
+.idea*
+
+# Però no ignores el propi fitxer .gitignore (perquè la carpeta no sigui buida per a Git)
+!.gitignore

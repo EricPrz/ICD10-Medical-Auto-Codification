@@ -1,0 +1,41 @@
+Enviat a Gemma4:31b
+
+Vull fer un projecte en python per categoritzar una sèrie de frases mèdiques en categories.
+El projecte tindrà diverses fases, cadascuna amb la seva funció/programet en python.
+
+
+a) Convertidor Dades: Hi hauria d'haver una funció en Python que agafés un CSV initial_data/dades_<nom_fitxer> que té la forma:
+Code,Literal
+I crees dos fitxers pre_training_data/train_<nom_fitxer> i pre_training_data/val_<nom_fitxer> de la forma
+Literal, Code[:3]
+Code3: Code[:3]. Vull els tres primers caràcters del codi Code.
+El fitxer inicial conté capçalera.
+Les dades caldria repartir-les al·leatòriament entre training i test. 80% a training i 20% a test. Un paràmetre a la crida --ratio_training_validation permet canviar el ratio entre training i test.
+ATENCIÓ: Si el fitxer comença amb dades_nosplit_<nom_fitxer> llavors no cal fer el fitxer val_<nom_fitxer> i totes les dades van a train_<nom_fitxer>
+
+b) Convertidor ICD: Hi hauria d'haver una funció en Python que agafés un CSV initial_data/icd_<nom_fitxer> que té la forma:
+Code,D_P,Literal
+I crees un fitxer pre_training_data/training_<nom_fitxer> de la forma
+Literal, Code[:3]
+Code3: Code[:3]. Vull els tres primers caràcters del codi Code.
+
+c) Netejador: Hi hauria d'haver una funció en python que agafa tots els fitxers que hi ha a pre_training_data i els neteja. De moment la única cosa que fa és treure els accents i posar en minúscules totes les paraules de literal.
+Per cadascun dels fitxers, en guarda una còpia a pre_training_neta
+
+d) Augmentador: Hi hauria d'haver una nova funció (programa python) que agafa tots els fitxers que hi ha a pre_training_neta i els augmenta, tot afegint per cada entrada dues entrades, una que fa la traducció en català del que hi posa i l'altra que fa la traducció en castellà. Per fer les traduccions utilitzarà ollama amb el model translategemma:27b. Desarà els fitxers a pre_training_augmented/<nom_fitxer>. També hi deixarà la entrada original si és que és diferent a una de les dues traduccions.
+
+e) Embeddings: Hi haurà d'haver una nova funció que agafi tots els fitxers que hi ha a pre_training_augmented i per cadascuna de les entrades en crei una nova a un fitxer que es guardarà a training_embedings, amb els embeddings que ens donarà ollama amb el model embeddinggemma:300m, com en els casos anteriors, amb l'embedding cal guardar també el codi de tres caràcters que és el y truth per el model.
+Aquesta funció la farem servir en un futur per generar embeddings amb d'altres models, així que millor que guardi les dades a training_embedings/<nom_model>/<nom_fitxer>
+
+f) Model training: Agafa tots els fitxers de training_embedings/<nom_embeddings>/ que comencin amb training_ (no els que comencin amb test_) i afegeix les dades a un model knn. Al final desa el model al directori models/<nom_embeddings>. Per defecte, si no rep el nom_embeddings, és: embeddinggemma
+Ha de retornar la llista de fitxers que s'han fet servir i el número d'embeddings que ha afegit al model. També ha de mostrar el número inicial d'embeddings que tenia el model i ha de tenir un flag --clear-model que neteja el model per començar-lo a zero.
+
+g) Testing: Agafa tots els fitxers de training_embedings/<nom_embeddings>/ que comencin amb test_ i carrega el model <nom_embeddings>. Testeja el model i mostra F1, accuracy i si se li demana una matriu de confusió (no sé si podrà ser perquè hi ha massa categories diferents)
+
+h) Inferidor: Finalment, falta un inferidor que faci tot el procés amb dades que no tenen labeling i retorni un fitxer amb les dades categoritzades.
+Per fer la inferència agafa els fitxers initial_data/inference_<nom_fitxer> en format
+Id,Literal
+I retorna
+Id,Literal,Code3
+després d'haver-hi aplicat els embeddings i el model.
+
