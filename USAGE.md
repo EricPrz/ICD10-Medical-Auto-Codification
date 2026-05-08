@@ -24,7 +24,7 @@ initial_data/              # Input CSV files
 pre_training_data/         # Intermediate train/validation splits
 pre_training_neta/         # Cleaned data
 pre_training_augmented/    # Augmented data with translations
-training_embedings/        # Generated embeddings (by model name)
+training_embeddings/        # Generated embeddings (by model name)
 models/                    # Trained KNN models (by model name)
 inference_results/         # Output predictions
 src/                       # Source code
@@ -64,7 +64,7 @@ Create text embeddings using Ollama:
 ```bash
 python src/4_embedding_generator.py --model embeddinggemma
 ```
-Processes all CSV files in `pre_training_augmented/` and saves to `training_embedings/embeddinggemma/`.
+Processes all CSV files in `pre_training_augmented/` and saves to `training_embeddings/embeddinggemma/`.
 
 ### Step 5: Train Model
 Train KNN classifier on the embeddings:

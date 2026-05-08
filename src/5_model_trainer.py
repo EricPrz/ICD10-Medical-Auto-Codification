@@ -13,7 +13,7 @@ from sklearn.neighbors import KNeighborsClassifier
 import joblib
 import argparse
 
-def train_model(model_name="embeddinggemma", clear_model=False):
+def train_model(model_name="embeddinggemma:300m", clear_model=False):
     """
     Train KNN model on training embeddings
     
@@ -25,7 +25,7 @@ def train_model(model_name="embeddinggemma", clear_model=False):
         tuple: (list_of_files_used, num_embeddings_added, initial_model_size)
     """
     # Construct paths
-    embeddings_dir = Path("training_embedings") / model_name
+    embeddings_dir = Path("training_embeddings") / model_name
     models_dir = Path("models") / model_name
     
     # Check if embeddings directory exists
@@ -34,7 +34,7 @@ def train_model(model_name="embeddinggemma", clear_model=False):
         return ([], 0, 0)
     
     # Find all training files (those starting with 'training_')
-    training_files = list(embeddings_dir.glob("training_*.csv"))
+    training_files = list(embeddings_dir.glob("train_*.csv"))
     
     if not training_files:
         print(f"No training files found in {embeddings_dir}")

@@ -26,7 +26,7 @@ def test_model(model_name="embeddinggemma", show_confusion=False):
         dict: Dictionary containing f1_score, accuracy, and other metrics
     """
     # Construct paths
-    embeddings_dir = Path("training_embedings") / model_name
+    embeddings_dir = Path("training_embeddings") / model_name
     models_dir = Path("models") / model_name
     
     # Check if embeddings directory exists

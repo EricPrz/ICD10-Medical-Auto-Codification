@@ -25,7 +25,7 @@ medical_text_classification/
 ├── pre_training_data/        # Intermediate train/validation splits
 ├── pre_training_neta/        # Cleaned data (accents removed, lowercase)
 ├── pre_training_augmented/   # Data augmented with translations
-├── training_embedings/       # Generated embeddings (organized by model)
+├── training_embeddings/       # Generated embeddings (organized by model)
 ├── models/                   # Trained KNN models (organized by model name)
 ├── inference_results/        # Output predictions from inference
 ├── src/                      # Source code for all pipeline components
@@ -117,7 +117,7 @@ Converts text to numerical vectors using language models.
 - Output format: Each row contains embedding values followed by Code3 label
 
 **Input:** All CSV files in `pre_training_augmented/`
-**Output:** Embedding CSV files in `training_embedings/<model_name>/` with same filenames
+**Output:** Embedding CSV files in `training_embeddings/<model_name>/` with same filenames
 
 **CLI Usage:**
 ```bash
@@ -130,12 +130,12 @@ Trains KNN classifier on the generated embeddings.
 **File:** `src/5_model_trainer.py`
 
 **Processing:**
-- Loads all training_*.csv files from `training_embedings/<model_name>/`
+- Loads all training_*.csv files from `training_embeddings/<model_name>/`
 - Concatenates all training data
 - Trains KNeighborsClassifier (n_neighbors=5, weights='distance')
 - Saves trained model to `models/<model_name>/knn_model.pkl`
 
-**Input:** Training embedding files from `training_embedings/<model_name>/`
+**Input:** Training embedding files from `training_embeddings/<model_name>/`
 **Output:** Trained KNN model in `models/<model_name>/knn_model.pkl`
 
 **Returns:** List of files used, number of embeddings added, initial model size
@@ -152,13 +152,13 @@ Evaluates model performance on test data.
 **File:** `src/6_model_tester.py`
 
 **Processing:**
-- Loads all test_*.csv files from `training_embedings/<model_name>/`
+- Loads all test_*.csv files from `training_embeddings/<model_name>/`
 - Loads trained model from `models/<model_name>/knn_model.pkl`
 - Calculates F1-score (weighted) and accuracy
 - Generates classification report
 - Optionally displays confusion matrix (for ≤20 classes)
 
-**Input:** Test embedding files from `training_embedings/<model_name>/`
+**Input:** Test embedding files from `training_embeddings/<model_name>/`
 **Output:** Printed metrics (F1, accuracy, classification report, confusion matrix)
 
 **CLI Usage:**
@@ -262,7 +262,7 @@ Listed in `requirements.txt`:
 - `pre_training_data/train_*.csv` and `val_*.csv`: Literal,Code3 format
 - `pre_training_neta/*.csv`: Cleaned Literal,Code3 format
 - `pre_training_augmented/*.csv`: Augmented Literal,Code3 format
-- `training_embedings/<model>/*.csv`: Embedding vectors + Code3 label
+- `training_embeddings/<model>/*.csv`: Embedding vectors + Code3 label
 
 ### Final Outputs
 - `models/<model_name>/knn_model.pkl`: Trained KNN model

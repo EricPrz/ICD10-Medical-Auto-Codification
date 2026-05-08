@@ -12,6 +12,8 @@ import requests
 import json
 import numpy as np
 import argparse
+from tqdm import tqdm
+
 
 class OllamaEmbedder:
     def __init__(self, host="http://localhost:11434"):
@@ -85,7 +87,7 @@ def generate_embeddings_for_file(input_file, model_name="embeddinggemma:300m"):
     labels_list = []
     
     # Process each row
-    for idx, row in df.iterrows():
+    for idx, row in tqdm(df.iterrows(),desc="Processant CSV", total=len(df)):
         literal = row['Literal']
         label = row['Code3']
         
@@ -108,7 +110,7 @@ def generate_embeddings_for_file(input_file, model_name="embeddinggemma:300m"):
         return False
     
     # Create output directory
-    model_dir = Path("training_embedings") / model_name
+    model_dir = Path("training_embeddings") / model_name
     model_dir.mkdir(parents=True, exist_ok=True)
     
     # Save embeddings and labels
@@ -155,7 +157,7 @@ def generate_embeddings_all_files(model_name="embeddinggemma:300m"):
         return
     
     success_count = 0
-    for csv_file in csv_files:
+    for csv_file in tqdm(csv_files, desc="Processant fitxers globals", unit="file"):
         if generate_embeddings_for_file(csv_file.name, model_name):
             success_count += 1
     
