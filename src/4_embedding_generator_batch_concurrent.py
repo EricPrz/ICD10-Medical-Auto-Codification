@@ -15,6 +15,7 @@ from tqdm import tqdm
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import threading
 
+
 # ── Constants ────────────────────────────────────────────────────────────────
 DEFAULT_BATCH_SIZE = 64   # texts per Ollama call  → tunable
 DEFAULT_WORKERS    = 4    # parallel HTTP threads  → tunable
