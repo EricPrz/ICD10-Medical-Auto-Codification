@@ -40,6 +40,11 @@ medical_text_classification/
 ├── requirements.txt          # Python dependencies
 └── README.md                 # This file
 ```
+## Data
+
+20260508 Edu I uploaded a zip file with the data to Google Drive
+
+https://drive.google.com/file/d/1nObzR9gfj_eK0-W_ecdMLmDWjeq1B9ka/view?usp=sharing
 
 ## Pipeline Stages
 
