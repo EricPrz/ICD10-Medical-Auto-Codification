@@ -13,6 +13,9 @@ import joblib
 import argparse
 from unidecode import unidecode
 import requests
+import pickle
+from tqdm import tqdm
+import json
 
 # Reuse the OllamaEmbedder from embedding_generator
 class OllamaEmbedder:
@@ -57,13 +60,13 @@ def clean_text(text):
         return unidecode(text).lower()
     return text
 
-def infer_file(input_file, model_name="embeddinggemma"):
+def infer_file(input_file, model_name="embeddinggemma:300m"):
     """
     Perform inference on a single CSV file
     
     Args:
         input_file (str): Name of the input CSV file in initial_data/ (format: id,Literal)
-        model_name (str): Name of the embedding model used for training (default: embeddinggemma)
+        model_name (str): Name of the embedding model used for training (default: embeddinggemma:300m)
     """
     # Construct input path
     input_path = Path("initial_data") / input_file
@@ -95,96 +98,76 @@ def infer_file(input_file, model_name="embeddinggemma"):
     
     # Get embeddings for cleaned literals
     embeddings_list = []
+    succeeded_rows = []
     failed_count = 0
     
-    for idx, row in df.iterrows():
+    print("Generating embeddings...")
+    # Bucle ÚNIC: Fem l'embedding i ho guardem tot junt
+    for idx, row in tqdm(df.iterrows(), total=len(df)):
         literal_clean = row['Literal_clean']
         embedding = embedder.get_embedding(literal_clean, model_name)
+        
         if embedding is None:
             print(f"Warning: Failed to get embedding for row {idx}, id: {row['id']}")
             failed_count += 1
-            # We'll skip this row and continue, but we could also use a zero vector
-            # For now, we'll skip and then remove the row later
             continue
+            
+        # Si funciona, guardem tant l'embedding com les metadades de la fila
         embeddings_list.append(embedding)
+        succeeded_rows.append({
+            'id': row['id'],
+            'Literal': row['Literal']
+        })
     
     if failed_count > 0:
-        print(f"Warning: {failed_count} rows failed to generate embeddings and will be skipped")
+        print(f"Warning: {failed_count} rows failed to generate embeddings and were skipped")
     
     if not embeddings_list:
         print("Error: No embeddings generated for inference")
         return False
     
-    # Convert embeddings to numpy array
-    X = np.array(embeddings_list)
     
-    # Load the trained KNN model
-    model_path = Path("models") / model_name / "knn_model.pkl"
+    # Load the trained KNN model and Label Encoder
+    models_dir = Path("models") / model_name
+    model_path = models_dir / "knn_model.pkl"
+    encoder_path = models_dir / "label_encoder.pkl"
+    
     if not model_path.exists():
         print(f"Error: Model file {model_path} not found")
+        return False
+        
+    if not encoder_path.exists():
+        print(f"Error: Label encoder file {encoder_path} not found")
         return False
     
     try:
         model = joblib.load(model_path)
         print(f"Loaded model from {model_path}")
+        
+        # --- NOU: Carregar el Label Encoder ---
+        with open(encoder_path, "rb") as f:
+            le = pickle.load(f)
+        print(f"Loaded label encoder from {encoder_path}")
     except Exception as e:
-        print(f"Error loading model: {e}")
+        print(f"Error loading model or encoder: {e}")
         return False
     
+    # Convert embeddings to numpy array
+    X = np.array(embeddings_list)
     # Make predictions
     try:
-        y_pred = model.predict(X)
+        y_pred_numeric = model.predict(X)
+        y_pred = le.inverse_transform(y_pred_numeric)
     except Exception as e:
         print(f"Error making predictions: {e}")
         return False
     
-    # Create results dataframe
-    # We need to align the predictions with the rows that succeeded
-    # We'll create a new dataframe with the original id and Literal, and the predicted Code3
-    # Only for rows that succeeded in embedding generation
-    succeeded_indices = [i for i in range(len(df)) if i not in 
-                         [idx for idx, row in df.iterrows() if embedder.get_embedding(row['Literal_clean'], model_name) is None]]
-    # But we didn't store the indices of failures. Let's redo: we'll keep track during the loop.
-    
-    # Instead, let's redo the loop to keep track of succeeded rows
-    # We'll do this more efficiently by storing the succeeded rows during the embedding loop.
-    
-    # Actually, let's change the approach: we'll build a list of succeeded rows and their embeddings.
-    
-    # We'll redo the embedding collection but this time keep the row index.
-    # Since the dataset is likely small, we can do this.
-    
-    # Reset
-    embeddings_list = []
-    succeeded_rows = []  # list of (index, id, Literal)
-    
-    for idx, row in df.iterrows():
-        literal_clean = row['Literal_clean']
-        embedding = embedder.get_embedding(literal_clean, model_name)
-        if embedding is None:
-            print(f"Warning: Failed to get embedding for row {idx}, id: {row['id']}")
-            continue
-        embeddings_list.append(embedding)
-        succeeded_rows.append((idx, row['id'], row['Literal']))
-    
-    if not embeddings_list:
-        print("Error: No embeddings generated for inference")
-        return False
-    
-    X = np.array(embeddings_list)
-    y_pred = model.predict(X)
-    
-    # Build results dataframe
-    results_data = []
-    for i, (orig_idx, id_val, literal_val) in enumerate(succeeded_rows):
-        results_data.append({
-            'id': id_val,
-            'Literal': literal_val,
-            'Code3': y_pred[i]
-        })
-    
-    results_df = pd.DataFrame(results_data)
-    
+    # ---------------------------------------------------------
+    # Construir el DataFrame final
+    # ---------------------------------------------------------
+    results_df = pd.DataFrame(succeeded_rows)
+    results_df['Code3'] = y_pred
+
     # Create output directory
     output_dir = Path("inference_results")
     output_dir.mkdir(exist_ok=True)
@@ -199,8 +182,8 @@ def infer_file(input_file, model_name="embeddinggemma"):
 def main():
     parser = argparse.ArgumentParser(description='Perform inference on unlabeled medical text')
     parser.add_argument('--input', required=True, help='Input CSV file in initial_data/ (format: id,Literal)')
-    parser.add_argument('--model', type=str, default="embeddinggemma",
-                        help='Name of the embedding model used for training (default: embeddinggemma)')
+    parser.add_argument('--model', type=str, default="embeddinggemma:300m",
+                        help='Name of the embedding model used for training (default: embeddinggemma:300m)')
     
     args = parser.parse_args()
     
