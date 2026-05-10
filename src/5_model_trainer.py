@@ -4,6 +4,8 @@ Model Trainer for Medical Text Classification Project
 Trains KNN classifier on embeddings
 """
 
+from operator import le
+
 import pandas as pd
 import os
 import sys
@@ -12,13 +14,15 @@ import numpy as np
 from sklearn.neighbors import KNeighborsClassifier
 import joblib
 import argparse
+from sklearn.preprocessing import LabelEncoder
+import pickle
 
 def train_model(model_name="embeddinggemma:300m", clear_model=False):
     """
     Train KNN model on training embeddings
     
     Args:
-        model_name (str): Name of the embedding model used (default: embeddinggemma)
+        model_name (str): Name of the embedding model used (default: embeddinggemma:300m)
         clear_model (bool): If True, train from scratch; if False, try to load existing model
         
     Returns:
@@ -64,7 +68,7 @@ def train_model(model_name="embeddinggemma:300m", clear_model=False):
             
             # Extract features and labels
             embeddings = df[feature_columns].values
-            labels = df[label_column].values
+            labels = df[label_column].astype(str).values
             
             all_embeddings.append(embeddings)
             all_labels.append(labels)
@@ -82,7 +86,14 @@ def train_model(model_name="embeddinggemma:300m", clear_model=False):
     
     # Combine all data
     X = np.vstack(all_embeddings)
-    y = np.hstack(all_labels)
+    labels = np.hstack(all_labels)
+
+    # Abans d'entrenar extreiem i guardem les etiquetes a números per al KNN
+    le = LabelEncoder()
+    y = le.fit_transform(labels)  # ["A00", "B01", "A00"] → [0, 1, 0]
+    with open(models_dir / "label_encoder.pkl", "wb") as f:
+        pickle.dump(le, f)
+
     
     total_embeddings = len(X)
     print(f"Total embeddings for training: {total_embeddings}")
@@ -129,8 +140,8 @@ def train_model(model_name="embeddinggemma:300m", clear_model=False):
 
 def main():
     parser = argparse.ArgumentParser(description='Train KNN model on embeddings')
-    parser.add_argument('--model', type=str, default="embeddinggemma",
-                        help='Name of the embedding model (default: embeddinggemma)')
+    parser.add_argument('--model', type=str, default="embeddinggemma:300m",
+                        help='Name of the embedding model (default: embeddinggemma:300m)')
     parser.add_argument('--clear-model', action='store_true',
                         help='Train from scratch instead of loading existing model')
     
