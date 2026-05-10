@@ -1,0 +1,6668 @@
+id,Literal,y_category
+1,AMNIODRENAJE,109
+2,Hiperparatiroidismo primario,E21
+3,MIGRANYA parto,648
+4,VHC,B18
+5,Absceso mama izq,C50
+6,miomas parto,218
+7,cos estrany,E91
+8,TCE,850
+9,osteogénesis imperfecta,Q78
+10,Soplo sistólico,R01
+11,Amniorrexis,O42
+12,Tía materna + Ca mama,Z80
+13,laceraciones paraclitoriana,O70
+14,anti-D,3E0
+15,J45.30,Q96
+16,epoc reagudizado,J44
+17,Exprematura,V13
+18,asma parto,648
+19,Alergia a Acaros,Z91
+20,alergia marisco,Z91
+21,Atrofia corticosubcortical,G31
+22,Trombopenia,287
+23,HPB,600
+24,Historia de RT,Z92
+25,Incontinencia urinaria de esfuerzo,N39
+26,ia,0B5
+27,Hiperprolactinoma,E22
+28,COLESTASIS part,646
+29,BSGC pélvica,07B
+30,carcinoma ductal infiltrante de mama izquierda,C50
+31,biopsia hepática,0FB
+32,asma,J45
+33,Artritis reumatoide part,M06
+34,Nutrición por SNG,0DH
+35,bandolera,O69
+36,SG: 40+,O48
+37,Invaginación intestinal,K56
+38,Bronquiolitis VRS positiva,J21
+39,Conización parto,O34
+40,Circular cuello,682
+41,Assistència per a reconstrucció de la mama consecutiva a mastectomia,Z42
+42,LC 13 mm,Z87
+43,hipotiroidisimo,244
+44,Doppler renal,B44
+45,biopsia esofágica,0DB
+46,traqueostomía,V44
+47,fimbriectomía bilateral,0UT
+48,Problemas de conducta,F91
+49,Mastectomia der,0HT
+50,nodulo tiroides,241
+51,Gastritis crónic,535
+52,Utero Miomatoso parto,D25
+53,cbp,V91
+54,33+5 semanas,Z3A
+55,ginecomastia,N62
+56,cesarea anterior,O34
+57,colestasis parto,576
+58,Portadora de cateter doble J,598
+59,anemia ferropénica,280
+60,AIT historia,Z87
+61,Atonia uterina posparto,O75
+62,MC/BA,V91
+63,Síndrome malformativo,I49
+64,accdiente con motocicleta,V20
+65,Bronquiectasias,J47
+66,soplo funcional,R01
+67,ht,0UT
+68,hepatitis,K76
+69,SARS-COV2: negativos,Z20
+70,Antibioterápia,3E0
+71,transaminitis,R74
+72,hta qx,998
+73,Disfonía cronica,784
+74,APÉNDICITIS AGUDA,K35
+75,adenomas,617
+76,amenaza de parto pretérmino,O60
+77,Muerte fetal anteparto,O36
+78,Condilomas parto,O98
+79,Insuf venosa,I87
+80,DG insulinizada,3E0
+81,reflujo gastroesofágico,530
+82,enterococcus faecalis,B95
+83,ansioso parto,O99
+84,BiRDHH,426
+85,Gamaglobulina Anti D,991
+86,nst no tranquilizador,656
+87,SUTURA DESGARRO VAGINAL,O71
+88,Hemorroides grado III-IV,K64
+89,HEMICOLECTOMÍA DERECHA AMPLIADA,Z90
+90,OBITO FETAL,O36
+91,ruptura prematura de membranas,O42
+92,Síndrome hemolítico urémico,D59
+93,Linfadenectomia PARAAÓRTICA,07T
+94,GSRh: O positiu,Z67
+95,NEOPLASIA VESICAL INFILTRANTE,C67
+96,gestación cronologicamente prolongada,O48
+97,anexectomia bilateral,0UT
+98,hemicolectomía derecha laparoscópica,0UT
+99,Anemia PARTO,648
+100,retraso del neurodesarrollo,F88
+101,"Grupo sanguíneo: O, rh: POSITIVO",Z67
+102,Mioma subseroso parto,O34
+103,Hiperparatiroidismo parto,E21
+104,Hipertiroidismo,242
+105,pielonefritis crónica,N11
+106,drenaje pleural,340
+107,bronquitis aguda Rhinovirus,J20
+108,tirosinemia,E70
+109,Meningioma,953
+110,Alergia a ciprofloxacino,Z88
+111,oxígenoterapia,3E0
+112,cérvix corto,O26
+113,K43.2,K43
+114,ESTENOSIS Union pieloureteral,598
+115,alzheimer,F02
+116,Amenaza de parto pretérmino,O60
+117,disfagía,R13
+118,ALERGIA A ESPARADRAPO,Z91
+119,Anemia,285
+120,fístula perianal,K60
+121,Hipotirodisimo PARTO,E03
+122,Carcinoma Mama derecha,C50
+123,HPV,079
+124,artropatia,M12
+125,Rubeola : NEGATIVA,O98
+126,Alergia a penicilina,Z88
+127,hipotiroidismo PARTO,648
+128,Alergia buscapina,V14
+129,Déficit de vit D,E55
+130,compl trasplante,E87
+131,mtx ósea,196
+132,ALERGIAS: NOLOTIL,Z88
+133,TC Toracica-abdominal,BW2
+134,epilepsia petit mal,345
+135,hemoperitoneo traumatico,S27
+136,lumbalgia,724
+137,ATM,099
+138,disminución de movimientos fetales,O36
+139,Deshidratació,276
+140,viriasis respiratoria de vias altas,J06
+141,trastorno bipolar part,O99
+142,Gingivoestomatitis herpética,B00
+143,Ca mama bilateral,C50
+144,TC cervical,BW2
+145,Lumbociatalgias,724
+146,Colon Irritable part,K58
+147,Analgèsia,992
+148,DOBLE SALPINGUECTOMÍA,0UT
+149,biopsia esofag,0DB
+150,Historia trastorno mental,Z86
+151,rtuv,V45
+152,Fluidoterapia,991
+153,retinopatía diabética 2,250
+154,Colelitiasis,K80
+155,bocio parto,O99
+156,acortamiento del periodo expulsivo,O63
+157,extración material,W40
+158,Hiperémesis gravídica,O21
+159,RESECCIÓN TRANSURETRAL DE TUMOR VESICAL,0TB
+160,artrosis de rodilla,M17
+161,Deshidratación hipernatrémica,E86
+162,Migrañas part,G43
+163,antobiotico,3E0
+164,tumorectomía mamaria derecha,0HB
+165,cesáreas anteriores,O34
+166,desgarro de 1r grado,O70
+167,Trombofília,238
+168,NECROSIS AVASCULAR CADERA DERECHA,M87
+169,RECEPTORES DE ESTROGENOS: NEGATIVOS,Z17
+170,TAC abdominopélvico,880
+171,hipolipemiante,E78
+172,Grupo: A +,Z67
+173,retraso pondoestatural,R62
+174,a POSITIVO,Z67
+175,Gilles de la Tourette,F95
+176,Hipercolesterolemia parto,E78
+177,ferroterapia endovenosa,992
+178,39+,Z3A
+179,IAo,0NQ
+180,Hematoma cesarea posparto,O72
+181,presentación podálica gemelo,O32
+182,Trastorno cognitivo,F06
+183,Incontinencia urinaria,788
+184,Obesitad parto,O99
+185,Miopía parto,H52
+186,Quiste anexial,N83
+187,MIOMA UTERINO SUBMUCOSO,D25
+188,VHB part,B18
+189,desagarro vaginal,O71
+190,Asma part,493
+191,mastectomía izquierda,0HT
+192,Gemelar bicorial-biamniótica,O30
+193,cervix corto anteparto,649
+194,: A positiva,Z67
+195,RPBF,656
+196,BAS,Q89
+197,Obesidad morbida part,649
+198,CA,801
+199,Invaginación,K56
+200,Insuficiencia respiratoria cronica,J96
+201,sindrome de apnea del sueño,G47
+202,visión borrosa,H53
+203,angio tac toracico,BW2
+204,Lumbalgia mecanica,724
+205,Grupo : A positivo,Z67
+206,laparoscópia,0UT
+207,cesáreas,10D
+208,998.6,J96
+209,Anexectomía izquierda laparoscopia,0UT
+210,POLIMIOMATOSO,889
+211,. GsRh: O positivo,Z67
+212,B positivo,Z67
+213,cura herdia,745
+214,CPAP,Z99
+215,punción folicular,0UD
+216,muerte fetal intrauterina,O36
+217,Dolor maluc dret,M79
+218,Grupo A Rh Negativo,Z67
+219,REVISION DE CANAL DEL PARTO,0UJ
+220,IMC 32,V85
+221,Hiperuricemia,790
+222,Rn 2,V27
+223,absceso vaginal,616
+224,ITU parto,646
+225,quistes simples renales,Q61
+226,pretérmino,644
+227,gammaglobulina antiD,991
+228,osteoporosis,M81
+229,Holter,0VB
+230,Ingrés social,Z65
+231,enfermedad celíaca,K90
+232,Vive en residencia,Z59
+233,Tumorectomía Mama izq,0HB
+234,TERATOMA OVARIO DERECHO,D27
+235,anémia posparto,648
+236,trastorno lumbar,M40
+237,Insonmio,0NQ
+238,trombocitosis parto,O99
+239,519.19,R51
+240,monocorial-biamniótico,O30
+241,derivaciónventrículo-peritoneal,V45
+242,Salpinguectomia bilateral,0UT
+243,fibrobroncoscopia,332
+244,eritematosas,L08
+245,autolisis benzodiacepinas,T42
+246,náuseas,R11
+247,PEG,0DH
+248,Omentectomia,0DB
+249,Artropatía,M12
+250,Hallux valgus izquierdo 2,M20
+251,lumbociatica,724
+252,Artralgias,M25
+253,Hèrnia paraesofàgica,K43
+254,Anexectomía bilateral laparoscopia,0UT
+255,Púrpura De Schönlein Henoch,D69
+256,madden IZQUIERDA,0HT
+257,Dermatitis atópica part,O99
+258,Miocardiopatia hipertrofica,425
+259,Desgarro I,O70
+260,Historia de Violencia de género,Z91
+261,fisura anal,K60
+262,embolización arterias uterinas,04L
+263,nutrición enteral sng,0DH
+264,ANEXECTOMIA DERECHA,0UT
+265,síndrome subacromial,M25
+266,talassemia minor,D56
+267,PNA 2t,O23
+268,Biopsia selectiva de ganglio centinela,401
+269,Acidosis metabólica,E87
+270,alergia polen de olivo,Z91
+271,angioma,912
+272,esterilidad primaria,N97
+273,utero doble parto,Q51
+274,cuerpo extraño esofago,0DC
+275,Carcinoma Urotelial,812
+276,GS: A. Rh +,Z67
+277,TC toraco,BW2
+278,Doppler renal,B44
+279,pneumotórax bilateral,Z96
+280,diabético,250
+281,hipotiroidisme part,244
+282,ALERGIA AL YODO,V15
+283,talasemia minor,D56
+284,Intolerancia a la lactosa,E73
+285,parto precipitado,O62
+286,Adhesiolisis,0DN
+287,válvula aórtica bicúspide,Q23
+288,Bocio parto,O99
+289,Sinusitis crónica,J32
+290,ECOcardiograma nen,B24
+291,Institucionalizado,Z59
+292,Enantyum,992
+293,ecografía escrotal,BV4
+294,mioma subserosos,218
+295,Fibrinógeno,302
+296,colpocele,N85
+297,Artritis Psoriásica,L40
+298,0 positiu,Z67
+299,embolización arterias uterinas,04L
+300,obesidad part,649
+301,Alérgica a ibuprofeno,Z88
+302,Alergia a soja,Z88
+303,abdominalgia,G43
+304,Endoscopia digestiva alta.,K92
+305,Parto estacionado,O62
+306,Alérgica a penicilinas,Z88
+307,acidois metabolica,276
+308,652.81,O35
+309,RX Abdomen,881
+310,Hernia discal parto,O99
+311,TGD,O24
+312,Hiperplasia benigna de próstata,600
+313,npt,3E0
+314,MIomas,218
+315,Broncodisplasia pulmonar congenita,Q33
+316,Neoplasia de cólon ascendente,C7A
+317,TC tòrax,BW2
+318,Sobrepeso,E66
+319,41+2 semanas,Z3A
+320,miopia magna,H44
+321,pólipo,D69
+322,placenta previa oclusiva total,O44
+323,historia TBC,Z87
+324,RxTX,BW0
+325,MACROSOMIA FETAL,O36
+326,LEGRADO ENDOMETRIAL,0UB
+327,E.faecalis,B95
+328,ansiedad parto,648
+329,tabaco parto,Z3A
+330,pustulosis,A28
+331,Hermana ca. mama,174
+332,triple by-pass,Z95
+333,antibioticoterápia,3E0
+334,PÓLIPOS ENDOMETRIALES,0UB
+335,expansor mama derecha,0HH
+336,Migraña parto,648
+337,Hipertensión irc,N18
+338,parotidectomia total,064
+339,laringotraqueobronquitis,J20
+340,desgarro parauretral,O71
+341,Ooforectomía bilateral,0UT
+342,LUPUS,L93
+343,Faringoamigdalitis aguda,J03
+344,decanulación traqueostomia,V44
+345,absceo vagina,616
+346,Ecografia obst,887
+347,Haemophilus influenzae,J14
+348,alergia al látex,Z91
+349,vancomicina,3E0
+350,Vive en la calle,Z59
+351,GS: AB-.,Z67
+352,Z65.8,O35
+353,prótesis mamaria,Z98
+354,legrado uterino evacuador,10D
+355,Eco abdominal,BW4
+356,ANEXECTOMÍA BILATERAL PROFILÁCTICA,V50
+357,:O positivo,Z67
+358,Retraso de crecimiento intrauterino,O36
+359,escoliosis parto,648
+360,Infección tracte urinari,N39
+361,extracción manual Placenta,10D
+362,hcl,302
+363,itu rn,P39
+364,hemorragia posparto,O72
+365,pérdida de peso,R63
+366,IRVS,079
+367,Obesitat parto,O99
+368,hiperglucemia dm,790
+369,gea rotavirus,A08
+370,gemelar bicorial biamniótico,O30
+371,Útero miomatoso parto,D25
+372,coagulación laser feto,O88
+373,mioma submucos,D25
+374,polipectomia ciego,0UB
+375,Trasplante hepático,V42
+376,Neoplàsia maligna ovari,183
+377,Cirrosi hepàtica,K74
+378,"Grupo sanguíneo: 0, Rh. positivo",Z67
+379,hidratación,E86
+380,nalgas 2,O36
+381,biopsia de médula ósea,413
+382,Histerectomía total laparoscópica,684
+383,CATETERISMO URETERAL DERECHO,0T9
+384,sd constitucional,R63
+385,SAMS,09N
+386,caida en deporte,V15
+387,GSRh: A postivo,Z67
+388,fumadora 2t,O99
+389,Preclampsia Leve,O14
+390,Apendicitis aguda amb peritonitis,K35
+391,Historia de Adenocarcinoma de prostata,Z85
+392,Bacteriemia por E. Coli,B96
+393,EICH crónico,M1A
+394,pemfigoide,L12
+395,distócico,F34
+396,ECOGRAFÍA DE CUELLO,BW4
+397,ANTIBIOTERAPIA,3E0
+398,GsRh: O positivo,Z67
+399,Còlic,K58
+400,Misoprostol,10A
+401,ECO Abdominal,BW4
+402,domicilio,E84
+403,J44.1,Q44
+404,Ecografia d'aparell urinari (renal-bufeta-pròstata,BT4
+405,Síndrome metabólico,E88
+406,seroma,L76
+407,duodenitis,K29
+408,CIN I parto,10E
+409,RECEPTORES DE ESTROGENOS: negativos,Z17
+410,Neoplasia mucinosa apendicular,848
+411,Rasgo talasémico part,O99
+412,Furosemida,3E0
+413,recien nacido muerto,Z37
+414,ecocardiograma,887
+415,Colon irritable,K58
+416,CARCINOMA SEROSO PAPILAR,846
+417,hipoxemia rn,R09
+418,Prostatectomía radical,0VT
+419,PUNCIÓN DURAL posparto,349
+420,venofer,372
+421,Angio-RMN cerebral,889
+422,Incompetencia cervical anteparto,N88
+423,histerectomia total,0UT
+424,42,Z3A
+425,adiposidad abdominal,E66
+426,Hashimoto parto,O99
+427,IT severa,E43
+428,amenaza de parto prematuro,644
+429,fimosis,N47
+430,im,424
+431,41 +,O48
+432,quirúrgic,E87
+433,METATARSALGIA izq,M77
+434,Escoliosis part,M41
+435,enterococo faecium,B95
+436,SIADH,253
+437,fractura,V15
+438,Hernia crural izquierda,550
+439,MELENAS,K92
+440,HIPERPLASIA ENDOMETRIAL BENIGNA,N85
+441,Azoospermia,N46
+442,Neuralgia del trigemino,G50
+443,GASTRITIS EOSINOFÍLICA,K52
+444,adencarcinoma endometrioide,C54
+445,apendicectomia laparoscópica,0DT
+446,VARICECTOMIA,Z30
+447,Síndrome depresivo reactivo,F32
+448,ileitis,558
+449,colelitiasis parto,648
+450,Fuma parto,648
+451,H66.012,K66
+452,podalica,O32
+453,ansiedad y depresión,F41
+454,POLIPO endometrial,0UB
+455,cesària anterior,O34
+456,Historia de intento autolítico,Z91
+457,0 Negativo,Z67
+458,absceso retrofaríngeo,478
+459,Legrado puerperal,10D
+460,tin,807
+461,displasia ectodérmica,Q82
+462,Trombofilia parto,O99
+463,Discapacidad intelectual moderada,F71
+464,Alergia al polen,V15
+465,Rasgo talasémico part,O99
+466,RX de tórax,BW0
+467,Grupo sanguíneo: O RH +,Z67
+468,ASMA part,493
+469,Bloqueo de rama izquierda,I44
+470,HIPOTIROIDISMO part,648
+471,fumadora part,F12
+472,ABORTO DIFERIDO,632
+473,o99112,N12
+474,doble anexectomia lap,0UT
+475,FA,427
+476,Esofagitis eosinofilica,K20
+477,Von Willebrand part,O99
+478,desnutricio,263
+479,:41.1,Z3A
+480,Neo de mama izqda,174
+481,quimioterapia,3E0
+482,EX-fumado,V15
+483,ilpp pie izquierdo,M25
+484,asma parto,648
+485,DPF,660
+486,nefrostomia derecha,0T9
+487,PARTO PRECIPITADO,O62
+488,PROCIDENCIA DE MANO,O32
+489,Talla baja,R62
+490,GS : A negativo,Z67
+491,Alergia a pescado,Z91
+492,Hipertensión Insuficiencia cardíaca Insuficiencia renal crónica,I13
+493,Linfadenectomía axilar derecha,07T
+494,v5042,Z40
+495,Klebsiella,B96
+496,Espondilolistesis,M43
+497,hta irc 3,N18
+498,neoplasia hipofaringe,C13
+499,VPH parto,B97
+500,Cordocentesis,109
+501,ALERGIAS Sulfamidas,V14
+502,Asma parto,648
+503,GSRh O + (,Z67
+504,candidiasis vaginal 2t,B37
+505,ascitis maligna,R18
+506,LEIOMIOMA SUBMUCOSO,D25
+507,pancreatectomia,541
+508,RMN DE COLUMNA,BR3
+509,Ecodoppler renal,B44
+510,Enfermedad de Alzheimer,G30
+511,Cuerpo extraño esofágico,0DC
+512,Bronquitis aguda VRS,J20
+513,GSRh A positivo,Z67
+514,SG:40,Z3A
+515,TAC de Abdomen,880
+516,sangrado tras RRSS,639
+517,Malalta renal crònica,N18
+518,NEOPLASIA MALIGNA DE MAMA DERECHA,C50
+519,depresión parto,648
+520,Portador de traqueostomía,Z93
+521,ha TBC,426
+522,Hipertensión Insuficiencia cardíca,I11
+523,gestación ectópica izquierda,O00
+524,IMC 44,V85
+525,historia iam,412
+526,útero arcuato parto,O34
+527,Disminucion de movimientos fetales,O36
+528,talasemia minor part,O99
+529,41+1 SEMANAS,Z3A
+530,casa,E84
+531,INTRATECAL,039
+532,Ecografia tòrax,887
+533,hernia hiato parto,K44
+534,trombosis vena renal,I82
+535,dexametasona,3E0
+536,varices uterinas,I86
+537,ESPÁTULAS,10D
+538,estimulación oxitocinica,734
+539,feto grande,O36
+540,Estreñimiento,K59
+541,pàrto,10E
+542,Taquimiocardiopatia,A43
+543,distocia 2,652
+544,gastritis parto,O99
+545,hepatomegàlia,K76
+546,Endometrioma ovárico izquierdo,N80
+547,intolerancia hidratos de carbono parto,G35
+548,talasemia minor parto,D56
+549,Dolor abdominal en flanco derecho,R10
+550,Inmunoglobulina,991
+551,Hiperplasia endometrial con atipias,N85
+552,Proctitis ulcerosa.,556
+553,Histerectomía,0UT
+554,vómitos,R11
+555,ESPATULAS,10D
+556,Pánico,577
+557,Anexectomia bilateral,0UT
+558,SONDA VESICAL,0T9
+559,Anemia crónico,285
+560,infección vaginal,B37
+561,covid historia,Z86
+562,Tromboembolismo pulmonar,I26
+563,Radiogradía de tórax,BW0
+564,Hipoglucemia rn,P70
+565,Laparoscopia exploradora,0WJ
+566,Esplenectomia,Z90
+567,Miocardiopatía dilatada,I42
+568,fmo,J96
+569,Fusion vertebral,M43
+570,MIocardiopatía dilatada isquémica,I42
+571,POLIPECTOMÍA endometrial HISTEROSCÓPICA,0UB
+572,DEFICIT DE ACIDO FOLICO,E53
+573,drenaje torácico izquierdo,0H9
+574,Biopsia de arteria temporal,03C
+575,distocia de hombro,O66
+576,bicorial biamniotica,O30
+577,Hidrocortisona,992
+578,lèrgica a Penicil,V14
+579,PEG parto,O99
+580,radiografia de torax,BW0
+581,ateromatosis calcificada aortoilíaca,I70
+582,ADENOCARCINOMA ENDOCERVICAL,C53
+583,Adenocarcinoma endometrioide,C54
+584,AAS,327
+585,Radiografia toràcica,BW0
+586,asma extrinseca,493
+587,déficit vit.D,E55
+588,Infección qx,T81
+589,obesidad part,649
+590,ABSCESO VAGINAL,616
+591,vhc parto,O98
+592,sd .constitucional,R63
+593,profilatica ovario,183
+594,HTA part,401
+595,HISTERECTOMIA,0UT
+596,catéter arterial,03H
+597,Vértigo de Meniere,H81
+598,diarreica,R19
+599,Carcinome de endometrio,182
+600,DTT od,200
+601,esterilidad,N97
+602,frenectomia lingual,405
+603,HIPOPOTASEMIA,E87
+604,40 semanas rn,Z3A
+605,anemia neoplasia,D63
+606,Diverticulosis,K57
+607,Aplasia post-quimioterapia,T45
+608,tumorectomía mama derecha,0HB
+609,Eco ABD,BW4
+610,Ex fumador,V15
+611,Necrobiosis lipoidica,L92
+612,"Hermana, cáncer de mama",Z80
+613,Amenaza de parto inmaduro,644
+614,ne SNG,3E0
+615,fisura anal,K60
+616,tit,09N
+617,acidosis respiratòria,E87
+618,Cesària ant anteparto,648
+619,B00.2,646
+620,HIPOTIROIDISMO,244
+621,polimialgia reumatica,725
+622,tumorectomia mama DERECHA,0HB
+623,DTT bilateral,099
+624,celiaca parto,K90
+625,cirugía bariátrica part,O99
+626,esofagitis cronica,K20
+627,hipoglucèmia,251
+628,hidratación,E86
+629,OBESIDAD,E66
+630,Ecografías obs,887
+631,Intolerancia a la Lactosa parto,E73
+632,Hepatitis B Crónica,B18
+633,ECO obs,887
+634,LINFADENECTOMIA Paraaortica,07T
+635,caida d,E88
+636,Ex-prematuro,V13
+637,salpinguectomía bilateral,0UT
+638,Enfermedad de Graves,E43
+639,VENTOSA,10D
+640,ERC 3,N18
+641,crisis convulsiva,R56
+642,albúmina iv,E75
+643,Hidrocefalia,G91
+644,HEMATURIA,R31
+645,Vitiligen,709
+646,Carcinoma intraductal mama derecha,C50
+647,prurito part,L29
+648,ILE) por Trisomía 21,O35
+649,Pielonefritis aguda por E. Coli,N10
+650,IMC: 47,V85
+651,STUI,599
+652,Prostatectomía,Z90
+653,Historia de radio,Z92
+654,Trombocitopenia part,649
+655,Grupo sanguíneo: A Rh +,Z67
+656,rPBF,656
+657,Miopia part,648
+658,quemadura 2 cuello,T20
+659,Perineoplastia,541
+660,"GS: B , Rh:+",Z67
+661,Sdme ansioso,300
+662,GS. O+,Z67
+663,T85.730A,K85
+664,Madden der,0HT
+665,edema escrotal,374
+666,Hernia hiatal,K44
+667,anti D,O36
+668,covid historia,Z86
+669,Ex-hábito enólico,F10
+670,Hepatitis B,B18
+671,Gastritis cronica,K29
+672,hta irc terminal,N18
+673,anti D,O36
+674,fórceps,10D
+675,VE,02R
+676,Metrorragia del segundo trimestr,O43
+677,EXPANSOR mama DERECHA,0HH
+678,NEOPLASIA MALIGNA DE PROSTATA,C61
+679,Talasemia minor parto,D56
+680,divertículo uretral,N36
+681,QUISTECTOMIA DERECHA VÍA LAPAROSCÓPICA,0UB
+682,STC bilateral,Z96
+683,Migranya hemiplègica,G81
+684,Amigdalitis aguda,J03
+685,derivada de Residencia,Z59
+686,mastectomia ahorradora de piel,V45
+687,Estreñimiento crónico,564
+688,leucopenia,288
+689,o72.1,O70
+690,Vive solo,V60
+691,Ca. epidermoide de laringe,J38
+692,heparina,3E0
+693,SAHS,327
+694,isquemia crónica grado IV,440
+695,SALPINGITIS,N70
+696,Síndrome del túnel carpiano,G56
+697,TUMORECTOMÍA mama izq,0HB
+698,CA MAMA IZQUIERDA,C50
+699,disqueratosis congénita,757
+700,gemelos anteparto,651
+701,leiomiomas,889
+702,Rectorragia,569
+703,Derrame pleural,J90
+704,carcinoma lobulillar infiltrante,852
+705,historia polipo colon,V12
+706,pródromos de parto,655
+707,esofagitis,K20
+708,IMC:41,V85
+709,Apendicectomía,0DT
+710,j9600,J96
+711,Alérgica a Nolotil,Z88
+712,Desgarro II,0KQ
+713,Biopsia endometrio,0UB
+714,Hematoma de pared abdominal postquirúrgico,998
+715,adenocarcinoma endometrioide,C54
+716,Historia Carcinoma tiroides,Z85
+717,Linfadenectomía aórtica,405
+718,Transtorno depresivo,F32
+719,Disuria,R30
+720,endometritis puerperal,O86
+721,b Negativo,Z67
+722,zika parto,O98
+723,POlIPO ENDOMETRIAL,0UB
+724,fibromialgia part,O99
+725,Seroteràpia,3E0
+726,PROTESIS TOTAL DE RODILLA IZQUIERDA cementado,Z96
+727,itu E. Coli,B96
+728,graves,242
+729,parotidectomia superficial,068
+730,ESTENOSIS DE URETRA,N35
+731,carcinoma lobulillar,852
+732,biopsia selectiva ganglio centinela,401
+733,HISTERECTOMIA TOTAL SIMPLE,0UT
+734,podàlica,O32
+735,vuelta de cordón,O69
+736,HISTERECTOMÍA,0UT
+737,Herpes Zoster,B02
+738,Hipertensió irc,403
+739,Protesis mamarias,Z98
+740,HTA iRC 5 icc,I50
+741,Trastorno adaptativo mixto ansioso-depresivo,F43
+742,agenesia renal,Q60
+743,Fractura acuñamiento vertebral D7,S22
+744,CARCINOMA COLOIDE,D01
+745,Microprolactinoma,827
+746,Sigmoidectomía,V45
+747,Historia de qt,Z87
+748,HISTERECTOMIA abdominal,684
+749,RVU congenito,Q12
+750,blee,V09
+751,linfadenectomia,405
+752,Hipotiroidisimo parto,E03
+753,Cos estrany faringe,935
+754,esteatosis hepática parto,K76
+755,discectomía L5-S1,M51
+756,itu,599
+757,Gastritis crónica,K29
+758,Apendicectomia laparoscòpica,0DT
+759,Ansiedad Generalizada part,O99
+760,Arrítmia paroxística,I48
+761,Alergia a la penicilina,V14
+762,Cierre de ductus percutáneo con amplatzer al año de vida,0FV
+763,Multiparidad,659
+764,neoplasia de mama ucs,C50
+765,EVENTRACION,536
+766,Gestación bicorial / biamniótica,O30
+767,IRC agudizada,N17
+768,Dolor neuropático,338
+769,aplasia,284
+770,Malaltia pulmonar obstructiva crònica,496
+771,Anemia enfermedad renal,D63
+772,laringits moderada,I27
+773,cuidado de traqueostomía,Z43
+774,Prostatismo,N40
+775,obesitat part,649
+776,cesareas previas,O34
+777,IMC 34,Z3A
+778,Hipoparatiroidismo parto,E89
+779,ADENOCARCINOMA IN SITU,814
+780,Ecografia vies urinàries,BT4
+781,hta icc irc,I13
+782,ile por trisomía 21,O35
+783,claudicacion familiar,Z63
+784,Lumbociática crónica,724
+785,Obesidad Mórbida parto,278
+786,infección de vías urinarias,599
+787,COLECCIÓN INTRABDOMINAL,L02
+788,da lap,0UT
+789,rinovirus,B34
+790,CONIZACIÓN CERVICAL,672
+791,Desnutrición,263
+792,cARCINOMA MAMA IZQUIERDA,C50
+793,FISTULA URINARIA,N36
+794,carcinoma ductal infiltrante de mama derecha,C50
+795,FACO + LIO od,08R
+796,talasemia minor,D56
+797,multigravida añosa,O09
+798,34+6 semanas,Z3A
+799,neoplasia mama bilateral,C50
+800,Alergia a los huevos,Z91
+801,41 sg,Z3A
+802,anexectomía izquierda LAP,0UT
+803,Hiperreactividad bronquial,J98
+804,obesidad parto,278
+805,Histerectomia vaginal,0UT
+806,Ex- Fumadora,Z87
+807,historia AITs,Z86
+808,Anèmia ferropènica,280
+809,NEOPLASIA DE MAMA BILATERAL,174
+810,E88.09,A09
+811,Obesidad mórbida parto,278
+812,hosp`,E84
+813,Drenajes pleurales,340
+814,desgarro g.II,0HQ
+815,celulitis postseptal,L03
+816,ca endometrioide,838
+817,Historia de ADENOCARCINOMA DE PRÓSTATA,Z85
+818,gestación tubárica derecha,O00
+819,Fibrilacion auricular permanente,I48
+820,Dolor epigástrico,R10
+821,ENDOMETRITIS PUERPERAL,O86
+822,gastritis parto,O99
+823,Traqueostomizado,V44
+824,APENDICITS AGUDA,K35
+825,Bronquitis aguda Infección por Rhinovirus,J20
+826,cuerpo extraño en CAE,E91
+827,"0 , Rh: Positivo",Z67
+828,Síndrome intestino corto,K91
+829,desaturación,P28
+830,Levetiracetam,3E0
+831,Esterilidad,N97
+832,Infarto talámico,K76
+833,Agudesa visual,R44
+834,Diverticulosis. Colónica,K57
+835,Bronquitis,466
+836,R60.1,R80
+837,Deteriroro cognitivo,F09
+838,Anamia puerperal,O90
+839,CANCER DE MAMA bilateral,C50
+840,Grupo y Rh: A +,Z67
+841,Reflux gastroesofàgic,K21
+842,Exprematuro,V13
+843,protesis mama derecha,0HR
+844,ERGE,K21
+845,DESGARRO II GRADO,0KQ
+846,Esplenomegalia,R16
+847,Hipermenorrea,626
+848,romboencefalitis,348
+849,Mioma parto,218
+850,"Disfàgia, fase oral",R13
+851,NBZ,3E0
+852,PUNCIÓN DURAL posparto,349
+853,decaiment,780
+854,Asma greu,614
+855,anemia microcítica hipocroma,280
+856,úter miomatós,D25
+857,37+6 semanas,Z3A
+858,Fistula traqueoesofágica,Q39
+859,Ateromatosis aortoilíaca,440
+860,insuficiencia valvular aortica,I08
+861,Historia de adenocarcinoma de próstata,Z85
+862,HIPOTIROIDISMO 3T,D64
+863,cifosis,M40
+864,empeoramiento de la función renal,N17
+865,Corioamnionitis parto,658
+866,Anemia aguda,D62
+867,Miomatosis,H57
+868,Migraña crónica,R05
+869,38+3 semanas,Z3A
+870,Varices esofàgiques,I85
+871,Linfadenectomia axilar,405
+872,c772,C77
+873,Esquizofrenia Paranoide crónica,F20
+874,Mastalgia,724
+875,cá endocérvix,180
+876,ANTIBIOTICO,3E0
+877,anticoagulacion,V58
+878,Electromiograma,4A0
+879,Anemización,D62
+880,Podálica,O32
+881,ANEXECTOMÍA BILATERAL LAPAROSCÓPICA,0UT
+882,Nalgas puras,O32
+883,febre,780
+884,Mioma intramural parto,D25
+885,dolor ciatico,M54
+886,utero bicorne part,Q51
+887,Aborto diferido,632
+888,Asma parto,648
+889,HIPOGLUCEMIA rn,P70
+890,Diarrea,R19
+891,TC-Toracoabdominal,BW2
+892,abceso mama,174
+893,SARM,B86
+894,Dermatitis atopica parto,L20
+895,Inestabilidad de la marcha,R26
+896,expansor mamario,859
+897,Lumbalgias,724
+898,Pancreatitis cronica,K85
+899,hemoperitoneo,K66
+900,Linfocele,I89
+901,Infarto isquémico,I25
+902,Fibrilación auricular persistente,I48
+903,Hipotiroidisme,244
+904,Hepatits aguda,573
+905,Diabetis mellitus secundària,250
+906,coxartrosis SECUNDARIA,M19
+907,K83.09,E83
+908,sondaje,Z96
+909,drenaje abceso amigdala,0C9
+910,cardiopatía hipertensiva irc,404
+911,Artropatía psoriásica,L40
+912,Desgarro vaginal,0UQ
+913,Fisura palatina,276
+914,intolerancia lactosa parto,E74
+915,Mastitis puerperal,O91
+916,anti-.D,3E0
+917,absecso postquirurgico,L76
+918,Rinitis crónica,J31
+919,nutrición enteral por sonda nasogástrica,3E0
+920,Artritis Reumatoide parto,M06
+921,ciprofloxacino,3E0
+922,Ecografía 1t,BY4
+923,supradescoagulación,V58
+924,quiste ovario derecho,N83
+925,FIBROADENOMA mama izq,D24
+926,color : teñido,O77
+927,Biopsia renal dreta,0TB
+928,prolactinoma,827
+929,Neumonía,486
+930,Desgarro grado 2,O70
+931,caida casual en su domicilio,Y92
+932,ARSA,B86
+933,ANEMIA pp,O90
+934,alergia frutos secos,Z91
+935,endoscopia digestiva alta,K92
+936,Cordón umbilical largo parto,Q21
+937,Síndrome de Noonan,Q87
+938,Trastorno límite de la personalidad,F60
+939,Protesi maluc,855
+940,J20.5,J21
+941,CISTECTOMÍA RADICAL ABIERTA,07T
+942,Colecistitis aguda colelitiasis,K80
+943,neumonia covid,J12
+944,Nefropatía IgA,N03
+945,medicamento,V45
+946,RMN cerebro,889
+947,Fuma parto,648
+948,Mioma subseroso part,D25
+949,64891,O26
+950,otitis media serosa,381
+951,Alergia a PLV,Z91
+952,broncodilatadora,939
+953,Implantes peritoneales,C78
+954,ansiedad parto,648
+955,TIROIDECTOMÍA TOTAL,064
+956,Hirsutismo facial,L68
+957,desgaroo de II grado,O70
+958,HIPERTENSIÓN ARTERIAL,401
+959,Anemia macrocítica,280
+960,Radiografía de pelvis,BR0
+961,corticoideo,992
+962,Telemetria,4A1
+963,Retirada de barra de Nuss,2W6
+964,GsRh: O +.,Z67
+965,colecistitis aguda litiásica,574
+966,protesis parcial cadera izquierda,Z96
+967,hta irc 4,I12
+968,HERNIA DISCAL L4-L5 DERECHA,M51
+969,GS materno: A-,Z67
+970,taquicardia parto,O99
+971,Radiografía de craneo,BN0
+972,canalización de vía periférica,05H
+973,ECO,887
+974,HELLP,O14
+975,Macroglobulinemia de Waldestron,C88
+976,Prematuridad 1750,P07
+977,HIPERTIROIDISMO,242
+978,bulimia nerviosa,F50
+979,hipotiroidismo parto,648
+980,rao postparto,O90
+981,Hipertensión IRC,N18
+982,Obesitat morbida parto,278
+983,Alergica a: codeína,Z88
+984,Otitis Media Seromucosa,381
+985,inmunoglobulina,991
+986,Enfermedad de Graves - Basedow,J18
+987,paracentesis,549
+988,QUISTECTOMIA ovario IZQUIERDA LAPAROSCOPICA,0UB
+989,Quiste tirogloso,Q89
+990,sacroileítis,M46
+991,Monocorial biamniotico,O30
+992,dtt,200
+993,hirsutismo,L68
+994,Linfadenectomia,405
+995,desgarro vaginal grado I,O70
+996,trombofilia,238
+997,contusión pulmonar,S27
+998,Insuficiencia renal crónica,585
+999,hemorrágia post parto,O72
+1000,Extraccion manual de placenta,10D
+1001,catéter tunelizado vena yugular izquierda,059
+1002,salpinguectomía,V45
+1003,siringomielia,G95
+1004,LEGRADO,690
+1005,invaginación intestinal,K56
+1006,Tabaco,F17
+1007,nerviosismo,R45
+1008,analgésico,992
+1009,Hipertensión Insuficiencia cardíca,I11
+1010,Gammapatia monoclonal,D47
+1011,ageusia,R48
+1012,CARCINOMA LOBULAR IN SITU DE MAMA IZQUIERDA,D05
+1013,historia IAM,412
+1014,CARÈNCIA DE VITAMINA D,E55
+1015,Ex- fumadora,Z87
+1016,deportivo,Y93
+1017,legrado obstetrico,690
+1018,tabaco parto,Z3A
+1019,Historia de hipertiroidismo,Z85
+1020,DISCECTOMÍA L4-L5,0SB
+1021,GSRh O positivo,Z67
+1022,Ooforectomia derecha,Z90
+1023,hipotiroidisme anteparto,648
+1024,portador Pseudomonas,041
+1025,uropatía obstructiva,N13
+1026,Gota,M10
+1027,Alergia a contrastes yodados,V15
+1028,Dacriocistorinostomia izq,0UT
+1029,eventracion,536
+1030,Fractura 4 partes húmero proximal derecho,812
+1031,Esofagogastroscopia,451
+1032,dolor perineal posparto,R10
+1033,Tuberculosis secuelas,B90
+1034,Liomioma uterí subserós,D25
+1035,ALERGICA A DOXICICLINA,V14
+1036,crisis comicial,G40
+1037,PTR IZQDA,Z96
+1038,ABORTADORA HABITUAL,646
+1039,Pneumonia,486
+1040,Alergia a piperacilina,Z88
+1041,Rinitis alérgica polen,J30
+1042,Macrocefalia,Q75
+1043,Trastorno dístimico,F34
+1044,Quiste cortical,N28
+1045,Legrado obstetrico,690
+1046,Amoxiclina,992
+1047,Celiaquia parto,K90
+1048,hematies,285
+1049,Ansiedad Generalizada part,O99
+1050,FRACTURA SUBCAPITAL FEMUR IZQUIERDO,S72
+1051,Anemia ferropenica,280
+1052,alergia a AINEs,Z88
+1053,Migrañas parto,346
+1054,Vitíligo part,L80
+1055,úlceras sacras grado II,O70
+1056,cardiopatia isquémica crónica,I25
+1057,Desgarro 1 grado,0HQ
+1058,BAG hepática,0FB
+1059,hiperparatiroidismo secundario,588
+1060,carcinoma lobulillar infiltrante,852
+1061,anexectomía bilateral,0UT
+1062,HERNIA DE HIATO,553
+1063,Antibioterapia intravenosa,3E0
+1064,CAÍDA,E88
+1065,síndrome constitucional,R63
+1066,Cataratas,H26
+1067,rinitis alérgica parto,O99
+1068,obesidad parto,278
+1069,hta IRC icc,C34
+1070,Hipotiroidismo secundario a Tiroidectomia,E89
+1071,Migraña con aura,G43
+1072,neoplasia de mama esquerre,174
+1073,síndrome febril,780
+1074,itu anteparto,599
+1075,MIOMA utero,218
+1076,DGA part,K21
+1077,V13.59,Z87
+1078,Anexectomia Bilateral Laparoscopia,0UT
+1079,nefrostomia izquierda,0T9
+1080,GS: 0+,Z67
+1081,Meralgia parestesica,G57
+1082,amikacina,3E0
+1083,ARTRITIS REUMATOIDE,M05
+1084,ILE por T21,655
+1085,Pell atòpica,L20
+1086,Ecoli,R10
+1087,Nefroureterectomía izquierda,Z93
+1088,Hipermetropía,H52
+1089,v1279,Z86
+1090,cervicobraquialgia,M54
+1091,Desgarro IIIC,0DQ
+1092,broncoespasmo,519
+1093,Fumadora puerperio,O99
+1094,30+4 semanas,Z3A
+1095,microhematuria,R31
+1096,celiaca parto,K90
+1097,Cesárea anterior,O34
+1098,endometriosis del tabique rectovaginal,N80
+1099,Fractura de radio distal izquierdo,S52
+1100,síndrome antifosfolípido parto,649
+1101,LINFADENECTOMIA PÉLVICA,405
+1102,DM tipus 1,E10
+1103,: 0 POSITIVO,Z67
+1104,CORDÓN CORTO parto,O69
+1105,ILE) por trisomía 21,O35
+1106,Condiloma,078
+1107,: O positivo,Z67
+1108,Biopsia pulmonar cerrada,542
+1109,pseudomona,B96
+1110,Miopia magna parto,H44
+1111,leucoencefalopatía isquémica crónica,I67
+1112,urticaria,L50
+1113,Asma part,493
+1114,Sigmoidectomía,V45
+1115,Infección de orina,N39
+1116,Utero bicorne,Q51
+1117,cistectomía radical lap,07T
+1118,desgarro IIIa,0DQ
+1119,primigravida anteparto,642
+1120,Osteoartropatía degenerativa,M12
+1121,h fractura,V15
+1122,aborto diferido,632
+1123,omentectomía,0DB
+1124,Obesidad mórbida part,649
+1125,pna posparto,N10
+1126,Anemia 2,D64
+1127,bronquiectasias,J47
+1128,derrame articular rodilla,M17
+1129,Exéresis piel cuero cabelludo,S00
+1130,craneotomía y extirpacion,109
+1131,PODALICA,O32
+1132,quiste dermoide ovario izquierdpo,N83
+1133,bocio,E04
+1134,Anexectomía bilateral,0UT
+1135,Hiperemesis gravídica,O21
+1136,c775,C77
+1137,n mama,C50
+1138,tumorectomía mama izquierda,0HB
+1139,anemia mixta,D64
+1140,prótesis mecánica mitral,Z95
+1141,Antibioticoterápia,3E0
+1142,obesidad,E66
+1143,0017,Z3A
+1144,SEPTOPLASTIA,09S
+1145,41semanas,Z3A
+1146,intolerancia a la lactosa part,O99
+1147,seroalbúmina,273
+1148,Hiperparatiroidismo secundario,588
+1149,": 0 , Rh: Positivo",Z67
+1150,desgarro I,O70
+1151,Cirrosis biliar primaria,K74
+1152,Duplicitat renal,Q63
+1153,Broncodilatadores,939
+1154,ANTIINFLAMATORIO,992
+1155,INFECCIÓN DE HERIDA QUIRÚRGICA,998
+1156,VULVECTOMÍA SIMPLE,0UT
+1157,Colitis Ulcerosa part,O99
+1158,FRACTURA TRIMALEOLAR DE TOBILLO IZQUIERDO,S82
+1159,H RNPT,0UT
+1160,cefalea,R51
+1161,Hipotiroidismo part,648
+1162,Historia de Quimitoerapia,Z92
+1163,Útero polimiomatoso,D25
+1164,hemorroides internas,K64
+1165,enol esporadico,F10
+1166,dehiscencia ferida ext,998
+1167,BRUE,426
+1168,Hematíes,285
+1169,Prolapso total,0TU
+1170,endometritis,N71
+1171,Desgarro de II,O70
+1172,anafilaxia,R34
+1173,déficit de vitamina D,E55
+1174,38.5 semanas,Z3A
+1175,derrame pleural maligno,J91
+1176,Abuela materna cáncer de mama,Z80
+1177,ceserea,10D
+1178,Hipotiroidismo secundario a tiroidectomía,E89
+1179,Retraso cognitivo,F06
+1180,RE positivo,Z17
+1181,versión cefàlica externa,10S
+1182,hipotiroidismo PARTO,648
+1183,ECO abdominal,BW4
+1184,hemofilia B parto,O99
+1185,Trasplante renal,V42
+1186,TEGD,BD1
+1187,beta talassemia parto,D56
+1188,Fx subtrocanterea femur izquierdo,S72
+1189,atrofia renal,N26
+1190,hipotiroidismo subclínico,E02
+1191,Polimialgia reumática,725
+1192,acenocumarol,H93
+1193,A postitivo,N39
+1194,Miopía,H52
+1195,Absceso mamario izquierdo,N61
+1196,eco obs,887
+1197,Rx clavícula izq,BP0
+1198,NEFRECTOMÍA RADICAL LAPAROSCÓPICA DERECHA,0TB
+1199,Diabetes gestacional part,O24
+1200,HTDA,F90
+1201,Cistadenoma mucinoso,847
+1202,alfa talasemia parto,O99
+1203,enfermedad renal crónica,585
+1204,recambio de Expansor mama,V52
+1205,Tc abdominal,BW2
+1206,Rubéola: no inmune,O98
+1207,part,10E
+1208,Amenza de parto prematuro,O60
+1209,Vía venosa periférica,I87
+1210,LINFADENECTOMIA PARAAORTICA,07T
+1211,G40.001,G40
+1212,Diebetes,M94
+1213,hipotirodismo part,O99
+1214,SG: 38+3,Z3A
+1215,SÍNDROME ANSIOSO-DEPRESIVO,300
+1216,Rinitis Alergica parto,O99
+1217,compresión esofágica,T18
+1218,INSUFICIENCIA RENAL CRONICA,585
+1219,Neoplasia oclusiva de ángulo esplénico,C18
+1220,Ex enolismo,F10
+1221,linfadenectomia AXILAR,405
+1222,Grupo sanguíneo:A positivo,Z67
+1223,mtx ganglio abdominal,196
+1224,40 +0 sg,Z3A
+1225,resección transuretral de próstata,185
+1226,Colpoplastia anterior,705
+1227,Desgarro IIIa,0DQ
+1228,DISFONIA,R49
+1229,Dolor pélvico,R10
+1230,historia Parto pretérmino,O09
+1231,retención placentaria,O73
+1232,insuficiencia cardíaca de predominio izquierdo,428
+1233,Cuerpo extraño CAE,E91
+1234,quemadura 3 muslo derecho,T24
+1235,Demencia tipo Alzheimer,G30
+1236,Biopsia esofagica,0DB
+1237,hepatitis B part,O98
+1238,Obesidad (,E66
+1239,asma parto,648
+1240,SAHoS,327
+1241,CCHH,302
+1242,Cavernoma cerebral,912
+1243,divertículo vesical,N32
+1244,Neumonia COVID parto,U07
+1245,cromopertubación,3E1
+1246,hipoglicemias,E16
+1247,Grupo sanguineo: 0+,Z67
+1248,via periferica,Y84
+1249,intolerancia oral,R63
+1250,Bronquiolitis aguda,J21
+1251,Anemia aguda hemorrágica,D62
+1252,litiasis renal,592
+1253,Litiasis renales,592
+1254,marihuana parto,F12
+1255,tinitus,0KQ
+1256,pólipo cervix parto,N84
+1257,Cistoscopia,0TJ
+1258,Hidratación,E86
+1259,colangioRM,K83
+1260,PTR d,Z96
+1261,vive sola,Z60
+1262,Hematúria macroscòpica,599
+1263,Rinitis alérgica parto,O99
+1264,psoriasis,L40
+1265,Divertículos,562
+1266,659.41,O09
+1267,Gonartrosis derecha,M16
+1268,desproporción pélvico-fetal,O33
+1269,hipotiroidisme parto,O99
+1270,Estimulación oxitocínica,734
+1271,NTP,3E0
+1272,Hernia umbilical parto,O99
+1273,Nudo verdadero de cordón,O69
+1274,Cataratas bilateral,366
+1275,hipertransaminasemia,R74
+1276,alivio de expulsivo,O63
+1277,hiperlaxitud ligamentosa,M24
+1278,Fusobacterium necrophorum,R78
+1279,Ulcera duodenal,532
+1280,Candida piel,L08
+1281,disuria,R30
+1282,ITU sonda vesical,T83
+1283,Prostatectomia radical,0VT
+1284,Ectasia piélica congenita,Q27
+1285,demencia parkinson,G31
+1286,polipo de vesicula biliar,K82
+1287,ECOtV,887
+1288,Vive en Residencia,Z59
+1289,biopsia del gangli sentinella,401
+1290,Rx torácica,BW0
+1291,cólico nefrítico,N23
+1292,IMC 30,Z68
+1293,acidosi mixta,E87
+1294,extracción de banda gástrica lap,S30
+1295,Colecistitis aguda,K81
+1296,fractura meseta tibial izquierda,S82
+1297,ductus,Q25
+1298,pseudomixoma peritoneal,C78
+1299,celulitis preseptal,L03
+1300,Hepatitis C part,B18
+1301,drogas parto,O99
+1302,angiopatía amiloide,I68
+1303,Rubeola : NEGATIVO,Z22
+1304,cCHH,302
+1305,v1272,Z87
+1306,anticoagulación,V58
+1307,Hipermetropía,H52
+1308,Restrenyiment,K59
+1309,estenosi esofàgica,T18
+1310,Grupo sanguíneo A Rh positivo,Z67
+1311,Intolerante a la Lactosa parto,E73
+1312,CESÁREA ANTERIOR,O34
+1313,fluidoterapia,991
+1314,Ruptura prematura de membranas,O42
+1315,O Rh negativo,Z67
+1316,Varicel,B01
+1317,5845,N17
+1318,CATARATA CORTICAL,H47
+1319,adenomiosi,617
+1320,hiperplasia benigna de próstata,600
+1321,Restrenyiment crònic,K59
+1322,Ecografías,887
+1323,aborto tardio,634
+1324,Fumdora,305
+1325,Bloqueo AV de primer grado,I44
+1326,Espondiloartrosis,M47
+1327,vía púbilca,Y92
+1328,hipogammaglobulinemia,D80
+1329,ooforectomia derecha,Z90
+1330,VULVECTOMÍA PARCIAL,716
+1331,Fractura peroné distal izquierdo,S52
+1332,Carcinoma epidermoide de cérvix,180
+1333,déficit de proteína C,D68
+1334,TUMORACIÓN,800
+1335,Infección del tracto urinario,N39
+1336,Deshidratación hipernatrémica,E86
+1337,NST sospechoso,T76
+1338,A Rh negativo,Z67
+1339,síndrome de Marfan,Q87
+1340,quiste cortical renal,N28
+1341,Madden Izquierdo,0HT
+1342,corticoterapia,3E0
+1343,dilatación aórta ascendente,441
+1344,Hipotension ortostatica,I95
+1345,Enfermedad indiferenciada del tejido conectivo,M35
+1346,candida vaginal,B37
+1347,Cólico nefrítico derecho,N23
+1348,Sd ansioso,300
+1349,oxitòcica,3E0
+1350,88.45,N17
+1351,Rinoconjuntivitis alergia,H10
+1352,Talasemia minor parto,D56
+1353,Colitis ulcerosa part,O99
+1354,Barrera idiomàtica total,Z60
+1355,Vasculopatía periférica,443
+1356,anti D,O36
+1357,ALERGIAS: SERACTIL,V14
+1358,Microlitiasis renal,592
+1359,ca mama bilateral,C50
+1360,ANEXECTOMÍA BILATERAL LAP,0UT
+1361,paratiroidectomía izquierda,068
+1362,lca rodilla derecha,M23
+1363,CARCINOMA INVASIVO,850
+1364,Cirugia bariatrica,O99
+1365,Polineuropatía dm,357
+1366,legrado obst,690
+1367,Grupo sanguíneo materno: A Positivo,Z67
+1368,limfopenia,D72
+1369,Alergia a voltaren,Z88
+1370,Síndrome de Rett,F84
+1371,anexectomía bilateral laparoscópica,0UT
+1372,biòpsia de gangli,401
+1373,Papiloma mama derecha,C50
+1374,marcapasos VVI 1,5A0
+1375,infeccion herida quirurgica,998
+1376,Transplantada renal,V42
+1377,v1365,Z87
+1378,Retinopatia diabetica,362
+1379,Neoplasia de colon historia,V10
+1380,Síndrome ansioso-depresico,300
+1381,ABSCESO LABIO MAYOR,N90
+1382,adenocarcinoma de ovario,C54
+1383,Gammagrafía ósea,CP1
+1384,Radiografía de cráneo,BN0
+1385,itu puerperal,648
+1386,pna 3t,N10
+1387,GS: A Rh +,Z67
+1388,Wolff Parkinson White,I45
+1389,HTPulmonar,I27
+1390,protesis mamas,E87
+1391,Carcinomatosis,801
+1392,cistitis,N30
+1393,27 sem,Z3A
+1394,pti parto,D69
+1395,fibrinógeno,302
+1396,hipotiroidismo 2t,O99
+1397,Transfusión de 3 CCHH,302
+1398,ALERGIA AC. ACETILSALICÍLICO,Z88
+1399,PFC,302
+1400,Manchester,0JQ
+1401,Antibiótico,3E0
+1402,insuficienciarespiratoria hipercapnica crónica,J96
+1403,sutura clítoris,0UQ
+1404,Neo mama h,174
+1405,hipotermia,T68
+1406,perforación timpánica,H72
+1407,Escherichia coli,B96
+1408,Adenocarcinoma de Endometrio,C54
+1409,fractura pilón tibial derecho,S82
+1410,Déficit Vit D part,O99
+1411,consumo crónico de alcohol,F10
+1412,Linfadenectomía paraaórtica,07T
+1413,Anemia part,285
+1414,sindrome de brugada,I49
+1415,eco doppler tsa,B34
+1416,itu parto,646
+1417,Rotura prematura de membranas,O42
+1418,HISTERECTOMIA TOTAL LAPAROSCÓPICA,684
+1419,no progresión de parto,O62
+1420,obesitat parto,O99
+1421,Cushing,255
+1422,Sondaje vesical permanente,0T9
+1423,Dermatitis seborreica,L21
+1424,varices esofagicas,I85
+1425,CPAP,Z99
+1426,Clindamicina,992
+1427,Fibrilación auricular,I48
+1428,Fosfomicina,3E0
+1429,miomas intramurales parto,D25
+1430,33+6 semanas,Z3A
+1431,balon de Bakri,0W3
+1432,FÍSTULA URETRAL,N36
+1433,Hipotiroïdisme,244
+1434,Osteopènia,733
+1435,Apendicectomía,0DT
+1436,ITU por E.coli,B96
+1437,Neuritis òptica,H46
+1438,rge parto,O99
+1439,absceso mama,N61
+1440,sng rn,3E0
+1441,prostatectomía radical laparoscópica asistida por robot,8E0
+1442,neumonectomia,V45
+1443,anti-D.,O36
+1444,hipotiroidismo part,648
+1445,NEOPLASIA DE MAMA IZQUIERDA,174
+1446,Hidrosadenitis supurativa,L73
+1447,Salpinguectomía Bilateral,0UT
+1448,CSI,I25
+1449,HIPOFOSFATEMIA,E20
+1450,Colonoscopia biopsia,452
+1451,Mioma subseroso parto,O34
+1452,aminiocentesis,751
+1453,fre lingual,141
+1454,Varón,V27
+1455,40 SG,Z3A
+1456,hiponatermia,R06
+1457,vasculopatía diabetica 2,250
+1458,trisomía,O35
+1459,CPAP,Z99
+1460,historia familiar neoplasia colon,Z80
+1461,Historia de anastomosis,Z87
+1462,dicopatia lumbar,722
+1463,CANCER DE MAMA bilateral,C50
+1464,implantes peritoneales,C78
+1465,G40.409,G40
+1466,LTB 2,0UL
+1467,Alergia a melocotón,Z91
+1468,antibiótico iv,3E0
+1469,Pielonefritis aguda por E Coli,B96
+1470,Staphylococcus lugdunensis,B95
+1471,ch enolica,F10
+1472,B27.90,Z3A
+1473,hta irc,I12
+1474,amilodosis renal,N29
+1475,ESTENOSIS AÓRTICA congenit,Q26
+1476,Arritimia ventricular,I49
+1477,Dermatitis eccematosa,691
+1478,TLP,0UL
+1479,estancamiento pondoestatural,783
+1480,obesidad parto,278
+1481,hemiparesia izquierda,G81
+1482,Enfermedad de Crohn,K50
+1483,FIBROMATOSIS DE FASCIA PLANTAR,M72
+1484,LEIOMIOMA,889
+1485,Bricker,426
+1486,XARELTO,Z79
+1487,ALÉRGICA A PENICILINAS,Z88
+1488,EPILEPSIA,345
+1489,multigravida,659
+1490,DOLOR EXTREMIDADES,M79
+1491,HEMOCROMATOSIS,E83
+1492,celiaquía parto,K90
+1493,desprendimiento prematuro de placenta,641
+1494,historia TBC,Z87
+1495,Prematuridad 1500,P07
+1496,degeneración lumbosacra,J33
+1497,Urticaria topica,L50
+1498,metástasis pulmonares,197
+1499,Escoliosis,737
+1500,Neutropenia autoinmune,D70
+1501,Nódulo pulmonar solitario,R91
+1502,Colección pared abdominal,L02
+1503,IPLV,V45
+1504,Grupo sanguíneo: A +,Z67
+1505,"0, Rh: Positivo",Z67
+1506,Epidermiolisis bullosa,Q81
+1507,fumadora parto,F12
+1508,Desgarro III,O70
+1509,GS materno B+,Z67
+1510,obesidad parto,278
+1511,ansioso depresivo,300
+1512,miomas,218
+1513,Cardiopatía isquémico,I25
+1514,C67.9,C64
+1515,SALPINGUECTOMÍA IZQUIERDA LAPAROSCOPIA,0UT
+1516,No progresión de parto,O62
+1517,Grupo sanguíneo 0 negativo,Z67
+1518,HTA ERC 3,I12
+1519,Hemangiomas,912
+1520,HISTERECTOMÍA lap,0UT
+1521,acidosis perinatal,E87
+1522,DUPLICIDAD RENAL,Q63
+1523,WPW parto,I45
+1524,Alergia a contrastes yodados,V15
+1525,GRUPO SANGUINEO A,Z67
+1526,Infección respiratoria de vías altas,J06
+1527,mastectomía derecha,854
+1528,Apendicectomñia laparoscópica,0DT
+1529,retinopatía diabetica 2,250
+1530,biopsia duodeno,451
+1531,cardiopatia isquèmica,I25
+1532,Astigmatismo,H52
+1533,Anexectomía derecha,0UT
+1534,Migraña sin aura parto,G43
+1535,o3432,Z3A
+1536,arritmias,I49
+1537,omeprazol,3E0
+1538,apendicectomia incidenta,471
+1539,Reflujo Gastroesofágico,530
+1540,oxitócica,3E0
+1541,MASTECTOMIA IZDA,0HT
+1542,IG,09S
+1543,amputacion supracondilea derecha,Z89
+1544,Mioma intramural part,D25
+1545,hta irc 6,D64
+1546,Fibrilación auricular permanente,I48
+1547,Caída,E88
+1548,ANTI-D,3E0
+1549,Extrasistoles ventriculares,I49
+1550,Madre Rh negativo,Z67
+1551,Taquicardias,R00
+1552,AdenoAmigdalectomía,0CT
+1553,Vejiga Neurogena,N31
+1554,DIABETES GESTACIONAL dieta,O24
+1555,Secundípara,O09
+1556,Exéresis quiste ovárico lap,620
+1557,Hiperparatiroidismo secundario a déficit de vit D,E21
+1558,inducció,3E0
+1559,Anèmia ferropènica,280
+1560,hernia discal lumbar,M51
+1561,caída de altura,R29
+1562,Desgarro Iº :,0HQ
+1563,Prevotella bivia,Q51
+1564,M1 ósea,C79
+1565,neo mama izquierda,C50
+1566,Situación transversa,652
+1567,migrañas parto,346
+1568,transaminitis,R74
+1569,cuerpo extraño esofago,0DC
+1570,Prótesis total de rodilla izquierda,Z96
+1571,Enfermedad de Crohn,K50
+1572,Ligadura tubárica bilateral,0UL
+1573,mastectomia bilateral,0HT
+1574,Adenocarcinoma endometrial,C54
+1575,Síndrome de piernas inquietas,G25
+1576,Eritema nodoso part,L52
+1577,"Grupo sanguíneo materno: A, Rh: Positivo",Z67
+1578,quiste ovario izq,N83
+1579,rehidratación,E86
+1580,Ateromatosis calcificada,I70
+1581,fecalomas,B95
+1582,Convulsiones febriles simples,R56
+1583,Trastorno Ansiedad Generalizada,F41
+1584,prurigo,L29
+1585,laringuectomia,0CB
+1586,IMC 35,V85
+1587,Desbridamiento muslo derecho,S70
+1588,amniocentesis,751
+1589,Bronquiectasias,J47
+1590,dermatitis atopica parto,L20
+1591,PÉRDIDA DE BIENESTAR FETAL,656
+1592,42 semanas,Z3A
+1593,Miopía,H52
+1594,A. reumatoide,M05
+1595,Alergia aspirina,Z88
+1596,20 semanas,Z3A
+1597,prótesis cadera,V43
+1598,Anexectomía izquierda,0UT
+1599,PORTADOR DE ESTREPTOCOCO GRUPO B,Z22
+1600,deformidad dentofacial,524
+1601,ECO-ABDOMINAL,BW4
+1602,Punción folicular,0UD
+1603,Desgarro perineal de 1º grado,O70
+1604,Adenitis mesentérica,I88
+1605,Ateromatosis calcificada aortoilíaca,I70
+1606,hepaticas,K76
+1607,sangrado uterino anómalo,N93
+1608,N06.0,Z90
+1609,HPV parto,B97
+1610,adenopatía supraclavicular,R59
+1611,anexectomía bilateral lap,0UT
+1612,engrosamiento endometrial,N85
+1613,IAM hsitoria,412
+1614,COLECISTECTOMIA LAPARASCÓPICA,0FT
+1615,Hashimoto part,O99
+1616,amputación supracondilea izquierda,Z89
+1617,polipo cervix parto,N84
+1618,Hipertensión Insuficiencia cardíaca,I11
+1619,Tc de Craneo,870
+1620,41 setmanes,Z3A
+1621,Policitemia vera,D45
+1622,Amniorexis,109
+1623,PROLAPSO ÚTERO,N81
+1624,Exantema viral,R21
+1625,Síndrome emético,F50
+1626,linfangioma quístico en apex pulmonar derecho,J98
+1627,Aguas TEÑIDAS,O77
+1628,ADHESIOLISIS,0DN
+1629,Neoplasia endometrial,C54
+1630,atrofia Vagina,0UQ
+1631,Cesárea rn,P03
+1632,40 + 4 SG,Z3A
+1633,ne sng,3E0
+1634,Fibromialgia part,O99
+1635,Neumonia,486
+1636,Fracaso de Inducción,O61
+1637,Problema social grave,Z63
+1638,histerectomia,0UT
+1639,Historia de AIT,Z86
+1640,biopsia Colon transverso,0DB
+1641,desgarro vaginal grado I,O70
+1642,Nefroureterectomia derecha,0TT
+1643,disúria,R30
+1644,ALERGIA AINES,Z88
+1645,Epilepsia generalizada,345
+1646,utero septo,752
+1647,Colelitiasi,574
+1648,Lesión vesical,C67
+1649,íleo paralítico postquirurgico,K91
+1650,Neoplasia de ovario,183
+1651,Claudicación intermitente,I70
+1652,s. antifosfolípido,D68
+1653,Hipertiroidismo,242
+1654,EXPAnSOR mama izquierda,0HH
+1655,GSRh:A positivo,Z67
+1656,Transaminitis,R74
+1657,Síndrome de intestino corto,K91
+1658,G93.2,G93
+1659,E16.0,Z3A
+1660,histerectomía vaginal,0UT
+1661,DIARREA,R19
+1662,Útero bicorne parto,Q51
+1663,Obeso,E66
+1664,Pólipo endometrio,0UB
+1665,Deshidratació rn,P74
+1666,V12.52,Z86
+1667,SINTROM,Z79
+1668,retirada cateter DOBLE J IZQ,598
+1669,SÍNDROME DE HIPERESTIMULACIÓN OVÁRICA,N98
+1670,diu,0UH
+1671,gemelar podálica,O32
+1672,Charcot Marie-Tooth parto,O99
+1673,Ecografía Tv:,BU4
+1674,fumadora part,F12
+1675,Eco obst,BY4
+1676,ENGROSAMIENTO ENDOMETRIAL,N85
+1677,Madden izq,07T
+1678,Abdominalgia en gestante,O34
+1679,Coxartrosis bilateral,M16
+1680,hta,401
+1681,TC abd,BW2
+1682,peritonectomia,0DB
+1683,retraso psicomotor,R41
+1684,anemia microcitica e hipocromica,280
+1685,válvula de derivación ventriculoperitoneal,V45
+1686,histerectomia abdominal 2,684
+1687,Sarcoidosis,D86
+1688,Flutter,09N
+1689,Hemodiálisis,Z99
+1690,OMS bilateral,Z96
+1691,Episotomía,0W8
+1692,0 positivo,Z67
+1693,SAOS,327
+1694,diabética gestacional,O24
+1695,patada,E96
+1696,aneurisma cerebral,I67
+1697,hipercolesterolèmia,E78
+1698,34,Z3A
+1699,pródromos,O62
+1700,fibroma,881
+1701,neumonia,486
+1702,micosis fungoide,C84
+1703,conizacion,0UB
+1704,transversa,O32
+1705,Acúfenos,H93
+1706,coledocolitiasi,R10
+1707,estenosis Mitral,Q23
+1708,38sg,Z3A
+1709,Convulsions febrils complexes,R56
+1710,hernioplastia umbilical malla,0YU
+1711,Bricker,426
+1712,colapso pulmonar,J98
+1713,Alergia Yodo.,V15
+1714,H70.001,O70
+1715,Historia de ITUs de repetición,Z87
+1716,mastectomía radical modificada,V45
+1717,Hipernatremia,276
+1718,historia neoplasia renal,Z85
+1719,Fumadora 2t,O99
+1720,SALPINGUECTOMÍA BILATERAL VIA LAPAROSCOPICA,0UT
+1721,Hipotiroidismo part,648
+1722,Infección urinaria,N39
+1723,gastritis,K29
+1724,liquido teñido,O77
+1725,37 semanas,Z3A
+1726,hipotroidismo part,E03
+1727,PTI part,D69
+1728,24+6 semanas,Z3A
+1729,gastritis parto,O99
+1730,Síndrome de Apert,I27
+1731,pneumònia bacteriana,J13
+1732,FRACTURA BASICERVICAL FEMUR IZQUIERDO,S72
+1733,Ecocardiograma,887
+1734,Derrame pericardico cronico,I31
+1735,Listesis L4-L5.,M51
+1736,Adenopatía cervical,M47
+1737,bronquiolitis aguda vrs,J21
+1738,Fumadora part,F12
+1739,Carcinoma ductal infiltrante mtx,850
+1740,GRUP: A +,Z67
+1741,qT,Z92
+1742,Meningitis secuela,T75
+1743,odinofagia,R13
+1744,rt,Z92
+1745,40+1semanas,Z3A
+1746,Exeresis piel nasal,0HB
+1747,NEFROPATIA DIABETICA,583
+1748,ANEXECTOMÍA IZQUIERDA POR LAPAROSCOPIA,0UT
+1749,lavados gástrica,0W9
+1750,trasplante de córnea,Z94
+1751,septoplastia endoscópica,09S
+1752,Legrado Aborto,10D
+1753,Presbiacúsia,H91
+1754,Desgarro I.,0HQ
+1755,hipercolesterolemia part,E78
+1756,quemadura 3 mano izquierda,T23
+1757,Fallo inducción,659
+1758,Portador DAI,Z22
+1759,Desgarro 1,0HQ
+1760,Hipovitaminosis D,E55
+1761,Biopsia medula osea,413
+1762,HISTERECTOMÍA TOTAL laparoscopica,684
+1763,Escolisis,Y92
+1764,mioclonia,G25
+1765,retenció urinària,R33
+1766,linfadenectomía paraaórtica,07T
+1767,Hipotiroidismo getacional,O99
+1768,Diverticulosis sigmoidea,K57
+1769,fumadora puerperio,O99
+1770,Aguas meconiales,O77
+1771,Desgarro grad 2,0KQ
+1772,vaccum,10D
+1773,NEOPLASIA VESICAL,C67
+1774,LINFADENECTOMIA AXILAR IZDA,07T
+1775,leucocitosi part,D72
+1776,rectorragia,569
+1777,ASMA parto,648
+1778,trapezectomia izq,0HT
+1779,Hipertension parto,O16
+1780,PARTO,10E
+1781,antiobioterapia,3E0
+1782,H. hiato,0B9
+1783,aborto completo,634
+1784,Enteritis rádica,558
+1785,rao posparto,O90
+1786,Osteopenia,733
+1787,Vacuna,B08
+1788,Rosácea parto,L71
+1789,esclerosis múltiple parto,G35
+1790,miopia parto,H52
+1791,anèmia 2t,D64
+1792,Anemia pp,O90
+1793,hashimoto parto,O99
+1794,TAC craneofacial,B02
+1795,Sd nefrótico,N23
+1796,hiperkalemia,E87
+1797,Estenosis esofágica,750
+1798,HISTEROSCOPIA QUIRURGICA,0UB
+1799,INHIBICIÓN DE LA LACTANCIA,O92
+1800,LEGRADO OBSTÉTRICO,690
+1801,38+4 semanas,Z3A
+1802,TRASTORN DEPRESSIU,311
+1803,stent fármacoactivo,Z95
+1804,parto 41 semanas rn,Z3A
+1805,GsrH A positivo,Z67
+1806,Hallux Valgus pie izquierdo,M20
+1807,pieloplastia,558
+1808,ne sng,3E0
+1809,Alopecia androgénica,L64
+1810,hipotiroidismo part,648
+1811,FIV,O09
+1812,Síndrome metabólico parto,O99
+1813,Insuficiencia Renal Crónica estadio III,I12
+1814,Alergia Tinte,Z88
+1815,Desgarro perineal de 1º grado,O70
+1816,Rx toraco abdominal,BW0
+1817,8 sg,O99
+1818,Hipotiroidismo Parto,648
+1819,25 sem,Z3A
+1820,enteropatía,K65
+1821,itu part,N39
+1822,feto,O36
+1823,deshidratada,E86
+1824,27 semnaas,Z3A
+1825,enfermedad de dos vasos,H34
+1826,ESTERILIZACIÓN,Z30
+1827,Miopia magna parto,H44
+1828,G12.0,L12
+1829,Pirazolonas,Z88
+1830,SAG positivo,O99
+1831,Reposición hidroelectrolítica,3E0
+1832,tumorectomia mama d,0HB
+1833,Colitis ulcerosa parto,648
+1834,absceso de glándula de bartholino,N75
+1835,Metrorragia III trimestre,O46
+1836,Alzheimer,F02
+1837,HTA gestacional parto,O99
+1838,Biopsia hepática,0FB
+1839,:A positivo,Z67
+1840,ligadura tubárica,0UL
+1841,punción folicular,0UD
+1842,les parto,O99
+1843,FORAMINOTOMÍA,00N
+1844,Desgarro: II,O70
+1845,adrenalina IM,E27
+1846,historia linfoma,Z85
+1847,Déficit vit B12 part,O99
+1848,S. agalactiae,B95
+1849,absceso vulvar,N76
+1850,itu posparto,O90
+1851,Epilepsia focal parto,G40
+1852,0 Positivo,Z67
+1853,HTA. ERC icc,I13
+1854,HTA iRC 5 icc,I50
+1855,salpinguectomia geu izq lap,10T
+1856,Hipertensión IRC,N18
+1857,déficit factor XIII parto,D68
+1858,"Fallida respiratòria aguda, amb hipòxia",J96
+1859,déficit de Acil-CoA deshidrogenasa de cadena media,E71
+1860,asma parto,648
+1861,dehiscencia herida,998
+1862,CONIZACIÓN CERVICAL CON ASA DE DIATERMIA,0U5
+1863,Megaurèter,N28
+1864,rcfi radio izquierdo,0PS
+1865,Nasofibrolaringoscopia,314
+1866,Una circular,O69
+1867,Institucionalizada,Z59
+1868,Adenoflegmo,617
+1869,Epicondilitis,M77
+1870,penicilina,V14
+1871,Cefalea crónica,R51
+1872,distócico 2,0KQ
+1873,fluidoterapia,991
+1874,desproporción pelvico cefálica,O33
+1875,Miomectomía por laparoscopia,0UB
+1876,Miocardiopatia,I42
+1877,Antibiótico,3E0
+1878,PTR rodilla derecha,S80
+1879,GC,O24
+1880,CMV,02H
+1881,MASTECTOMÍA IZQUIERDA,0HT
+1882,ANEXECTOMÍA DERECHA lap,0UT
+1883,Grupo y Rh materno: A +,Z67
+1884,Abdominalgia inespecifica,R10
+1885,paladar fes,749
+1886,ideas autolíticas,G90
+1887,O positivo.,Z67
+1888,gastrostomía,0D1
+1889,Alergica a sulfamidas,Z88
+1890,b positivo,Z67
+1891,Obesitat morbida,278
+1892,Ecografia abdomina,BW4
+1893,fumadora puerperio,O99
+1894,adhesiolisis ovari,N83
+1895,Policitemia,D75
+1896,Vitiligo,L80
+1897,mioma anteparto,218
+1898,RPM,O42
+1899,CARCINOMA DUCTAL INFILTRANTE DE MAMA DERECHA,C50
+1900,vaginitis,N76
+1901,foraminotomía,00N
+1902,Esteatosis hepatica,571
+1903,HEMORROIDE,K64
+1904,Artrosis,715
+1905,Proteus mirabilis,041
+1906,anticoagulante,V58
+1907,sangrado postparto,666
+1908,Enol ocasional,305
+1909,Disfàgia orofaríngia,R13
+1910,DGA1,O24
+1911,Eco doppler eeii,887
+1912,fuamdora 2t,Z3A
+1913,parto gemelos,651
+1914,Litiasis renal izquierda,0TF
+1915,celiaca parto,K90
+1916,Historia de Carcinoma renal,Z85
+1917,Acidosis,E87
+1918,esófago de Barrett,K22
+1919,carcinoma intraductal,850
+1920,K. Pneumoniae,041
+1921,estancamiento pondoestatural,783
+1922,SAG : Positivo,O99
+1923,cataratas,H26
+1924,Gammagrafía pulmon,CB1
+1925,Retraso de crecimiento intrauterino,O36
+1926,anemia 2,D64
+1927,35+2 semanas,Z3A
+1928,mtx ganglionar cervical,196
+1929,FRACTURAS COSTALES MÚLTIPLES IZQUIERDAS,S22
+1930,colestasi,K83
+1931,hipotir part,O34
+1932,Escleros multiple parto,O30
+1933,paraparesia,G82
+1934,punción dural,O74
+1935,Covid19 negativo,Z20
+1936,Síndrome de Apnea-Hipopnea del Sueño grave,G47
+1937,NEOPLASIA MALIGNA DE ENDOCERVIX,C53
+1938,HISTERECTOMÏA TOTAL,0UT
+1939,accidente,X58
+1940,postquimioterapia,3E0
+1941,poliquistosis HEPÁTICA,Q44
+1942,reflujo gastro-esofágico,530
+1943,Cardiopatia isquèmica crònica,I25
+1944,Hipercolesterolemia parto,E78
+1945,Ferinject,992
+1946,MASTECTOMIA bilateral,0HT
+1947,Grupo A +,Z67
+1948,bronquitis crónica,J42
+1949,Transtorono de ansiedad,F41
+1950,Insuficiencia renal crónica,585
+1951,Chagas parto,B57
+1952,Adenomectomía retropúbica,0CT
+1953,Carcinoma Ductal Infiltrante,850
+1954,GS: O Rh positivo,Z67
+1955,deficit proteina s part,O99
+1956,reposición hidroelectrolítica,3E0
+1957,ca ovari,183
+1958,Hipotiroidisme part,244
+1959,RECIEN NACIDO,Z37
+1960,Mioma,218
+1961,asma part,493
+1962,DIVERTICULITIS AGUDA,K57
+1963,Esquizofrenia,F20
+1964,hernia inguinal derecha,0YU
+1965,GS: B positiu,Z67
+1966,ICTUS ACM IZQUIERDA,M94
+1967,páncreas divisum,0F8
+1968,40 + 3,Z3A
+1969,V50.42,Z40
+1970,Epoc aguditzat,J44
+1971,exfumadora,Z87
+1972,carcinoma coloide,D01
+1973,vulvectomia,0UT
+1974,Carcinoma ovario bilateral,C56
+1975,Fibromas,R50
+1976,derrame pericárdico,I31
+1977,reside sola,Z60
+1978,monorrena qx,998
+1979,40 +0 SG,Z3A
+1980,biopsia renal izq,0TB
+1981,estenosis de uretra,N35
+1982,POLIPOSIS NASOSINUSAL,471
+1983,TVP femoro-poplitea izq,I82
+1984,gemelar BI-BI,O30
+1985,Historia de paratiroides,Z85
+1986,EPILEPSIA PARCIAL,O99
+1987,qt historia,Z92
+1988,desgarro perineal de segundo grado,O70
+1989,feto grande para edad getacional,O36
+1990,Diabetes Gestacional,O24
+1991,AMENAZA DE PARTO PREMATURO,644
+1992,sangre oculta en heces,R15
+1993,18 sem,Z3A
+1994,fibroleiomioma,889
+1995,kiwi,10D
+1996,linfadenectomia pélvia,405
+1997,Histerectomía vaginal,0UT
+1998,Colitis ulcerosa PARTO,648
+1999,DCR OI,H35
+2000,cesáreas anteriores,O34
+2001,Grupo sanguíneo materno: A+,Z67
+2002,Colestasis gravídica,576
+2003,estafilorrafia,275
+2004,Diabetes insípida,E23
+2005,GS O negativo,Z67
+2006,varices posparto,O90
+2007,Madre RH negativo,Z67
+2008,Emfisema,J43
+2009,Fibromialgia,M79
+2010,EXTRACCIÓN ESSURE,10D
+2011,otalgia derecha,H92
+2012,trombocitopenia parto,O99
+2013,ile,10A
+2014,obesidad puerperal,Z68
+2015,fibrilación auricular crónica,I48
+2016,INSTILACIÓN PERIOPERATORIA DE MMC,3E0
+2017,40.5 semanas,Z3A
+2018,Alérgica a penicilina,Z88
+2019,Metástasis pulmonar bilateral,S27
+2020,salpingitis aguda,N70
+2021,Oclusión intestinal,K56
+2022,trasplante renal,V42
+2023,neoplasia mamaria bilateral,174
+2024,csi,I25
+2025,ferinjet,A37
+2026,Intolerància a la lactosa,E73
+2027,HISTERECTOMIA total LAPAROSCÓPICA,684
+2028,multigravida anteparto,O99
+2029,alergia polen,Z91
+2030,antibiticoterapia,3E0
+2031,Adherencia parto,O99
+2032,Canalització via perifèrica,05H
+2033,Historia de traumatismo craneoencefalico,S06
+2034,Trastorno adaptativo,F43
+2035,distócia,660
+2036,Desnutrici,263
+2037,Hipotiroisimo parto,E03
+2038,neoplasia mamaria der,C50
+2039,procidencia de cordón,O69
+2040,N15.9,Z91
+2041,rinovirus,B34
+2042,Convulsion febril,R56
+2043,recién nacido,Z37
+2044,TAC cerebral,B02
+2045,ECO testicular,Q53
+2046,NST patológico,O76
+2047,HISTERECTOMIA TOTAL lap,0UT
+2048,VIN III,233
+2049,endometriosis,617
+2050,tumorectomía mamaria derecha,0HB
+2051,Anorexia nerviosa parto,F50
+2052,Intolerancia a la lactosa parto,E73
+2053,ECO abdomen,BW4
+2054,Condromalacia rotuliana bilateral,M22
+2055,QT,Z92
+2056,obesidad anteparto,278
+2057,fractura cranial,S02
+2058,Anexectomia bilateral laparoscópica,0UT
+2059,Rx abdomen,881
+2060,anemia macrocitica por deficit de folato,D52
+2061,colon irritable parto,K58
+2062,Mastitis crónica,N70
+2063,cerclaje cervical,0UV
+2064,neoplasia de mama derecha,C50
+2065,etilismo,F10
+2066,DMAE,09N
+2067,Charcot Marie-Tooth parto,O99
+2068,weil izquierdo,0Q8
+2069,hTA gestacional anteparto,642
+2070,esplenomegàlia,R16
+2071,testes en ascensor,Q55
+2072,SNG,3E0
+2073,estenosis carotidea bilateral,I65
+2074,torticollis congènita,Q76
+2075,Salbutamol,3E0
+2076,diabetes gestacional ANTEPARTO,648
+2077,Ileo paralitico qx,997
+2078,doble anexectomia lap,0UT
+2079,Hepatitis C crónica,B18
+2080,neumonía,486
+2081,TUMORECTOMIA,852
+2082,colelitiasis,K80
+2083,COVID: Negativo,Z20
+2084,HERNIA UMBILICAL,K42
+2085,GEU tubárico,O00
+2086,asma 3t,J45
+2087,hta irc,I12
+2088,Ecografía cervical,887
+2089,carcinoma endometrioide,C54
+2090,Colecistitis aguda colelitias,K81
+2091,Cosanguinidad,Z84
+2092,Fumadora parto,F12
+2093,ESTENOSIS esofágica,750
+2094,Colestasis parto,576
+2095,Hipotiroidismo PARTO,648
+2096,Prolapse rectal,K62
+2097,ulcus duodenal,K26
+2098,Sd ansioso depresivo,F41
+2099,rpbf,656
+2100,quiste paraovárico derecho,N83
+2101,TPSV,427
+2102,CoV2 historia,Z86
+2103,h avc,I87
+2104,Cistoadenoma seroso de ovario bilateral,N83
+2105,OXITÓCICA,3E0
+2106,poliposis nasal,471
+2107,BSGC,402
+2108,Faringitis crónica,J31
+2109,DESVIACION SEPTAL,J34
+2110,desgarro grado 2º,0KQ
+2111,turbinoplastia,J34
+2112,VMNI,Z99
+2113,40 +6,Z3A
+2114,Litiasis renal parto,N20
+2115,micoplasma,Q18
+2116,vce,10S
+2117,caquexia,R64
+2118,FRACASO DE INDUCCION,O61
+2119,hpv,079
+2120,O2 domiciliario,Z99
+2121,Sangrado pp,O72
+2122,Colestasis,272
+2123,ca de endometrio,182
+2124,historia Ca mama,V10
+2125,o negativo,Z67
+2126,Dexametasona,3E0
+2127,Mioma anteparto,218
+2128,TAC toraco,BW2
+2129,CIN I parto,10E
+2130,Parto 41 semanas rn,Z3A
+2131,Ferroterapia,992
+2132,Epicondilitis codo derecho,M77
+2133,ASma,J45
+2134,Convulsions febrils atípiques,780
+2135,MICROTIA,Q17
+2136,tep,Z94
+2137,"Trastorno Esquizoafectivo, tipo bipolar",F25
+2138,Alcohol ocasional,F10
+2139,cesareas anteriores,O34
+2140,Hepatopatia crónica,K76
+2141,Microcefàlia,Q02
+2142,sifilis parto,O98
+2143,epidural,3E0
+2144,Sobreinfección respiratoria,519
+2145,- D.Mellitus,E11
+2146,Aborto tardío,634
+2147,NEOPLASIA MALIGNA DE OVARIO DERECHO,C56
+2148,extraccion catarata izquierda,0T9
+2149,Hipertension,401
+2150,diabetes gestacional rn,O24
+2151,v148,Z88
+2152,itu e.coli,B96
+2153,Linfadenectomía pélvica,405
+2154,Bicitopenia,D69
+2155,Asma parto,648
+2156,mioma,218
+2157,urbason,992
+2158,dificultad respiratoria rn,786
+2159,TRASTORNO ANSIOSO DEPRESIVO,F41
+2160,antibótica,3E0
+2161,prednisona,3E0
+2162,Divertículos duodenal,K26
+2163,Dolor y distensión abdominal,R10
+2164,hiperplasia benigna de próstata,600
+2165,Hipertiroidismo parto,O99
+2166,hematoma en herida quirúrgica,T81
+2167,Angor pectoris,I20
+2168,plasma,990
+2169,maduracion pulmonar,3E0
+2170,Staphylococcus epidermidis,B95
+2171,EA,09N
+2172,anticoagulado,Z79
+2173,Crisis comiciales,G40
+2174,anexectomía bilateral por laparoscopia,0UT
+2175,acné conglobata,L70
+2176,Escoliosis idiopática,M41
+2177,part prematur,O60
+2178,hemorroides internas,K64
+2179,hiperinsulinismo congénito,251
+2180,Carcinoma Seroso,844
+2181,enterobacter cloacae,041
+2182,BAV completo,I44
+2183,podàlica 1,O32
+2184,herpangina,789
+2185,neuralgia del trigemino,G50
+2186,Nefrolitiasis izquierda,0TF
+2187,Migraña con aura,G43
+2188,eco doppler tsa,B34
+2189,laceraciones en labios,0UQ
+2190,Prolapso de cordon,O69
+2191,tumorectomía mamam derecha,0HB
+2192,fumadora part,F12
+2193,DRENAJE DE ABSCESO DE MAMA IZQUIERDA,0H9
+2194,Gardnerella vaginalis,041
+2195,historia paro cardiaco,Z86
+2196,Febricular part,R50
+2197,lavados vesicales,3E1
+2198,Óbito fetal,O36
+2199,Asma part,493
+2200,Alérgica a penicilinas,Z88
+2201,vomitos,R11
+2202,Ecografia abdominal,887
+2203,VHC+,Z21
+2204,Fibroadenoma mama derecha,D24
+2205,Apnea Obstructiva del sueño,327
+2206,Esofagitis eosinófila,K20
+2207,IM ia,424
+2208,Pseudomonas,041
+2209,Grupo A +.,Z67
+2210,febre 2,780
+2211,naloxona,F10
+2212,adenocarcinoma mucinoso,814
+2213,o30042,J42
+2214,Miopia parto,H52
+2215,Hipotiroidismo,244
+2216,Mastectomia total izq,0HT
+2217,linfadenectomia pelvica,405
+2218,adenitis cervical,961
+2219,hernia hiato,K44
+2220,41 sem,Z3A
+2221,Convulsión febril tipica,R56
+2222,Padres separados,Z62
+2223,migraña parto,648
+2224,Broncoaspiración,507
+2225,Útero bicorne parto,Q51
+2226,taquicardia parto,O99
+2227,Distrofia muscular de Thomsen,G71
+2228,Brucelosis historia,Z86
+2229,adenocarcinoma endometrial,C54
+2230,Escoliosis,737
+2231,QUISTE ANEXIAL IZQUIERDO,N83
+2232,Pielonefritis aguda rn,P39
+2233,bronquitis rinovirus,J20
+2234,parto 41 semanas,Z3A
+2235,ABSCESO DE MAMA DERECHA,N61
+2236,retinopatía diabética,362
+2237,foramen oval,Q21
+2238,intubación,960
+2239,COLOSTOMÍA,Z93
+2240,Traqueostomizada,V44
+2241,rao posparto,O90
+2242,DISLIPEMIAS,E78
+2243,Moraxella catarrhalis,041
+2244,Fumadora 3T,O99
+2245,linfocitosis,D72
+2246,Deshidratación,E86
+2247,Sinusitis maxilar izquierda,473
+2248,Broncoespasmo,519
+2249,Sindorme ansioso depresivo,F41
+2250,Síndrome d'Ehlers-Danlos,I27
+2251,Adenoma adrenal derecho,227
+2252,extraccion de restos,10D
+2253,Historia de Litiasi renal,Z87
+2254,htp,416
+2255,Úlceras gástricas parto,O99
+2256,Cifoscoliosis,Q76
+2257,Anti-d,3E0
+2258,Staphylococcus hominis,041
+2259,endometriosis parto,D25
+2260,fuma,305
+2261,fallo renal agudo,N17
+2262,Hemoperitoneo post punción folicular,568
+2263,Ecografía renal,887
+2264,embassament pleural,J90
+2265,Anexectomía derecha lap,0UT
+2266,Ca de Mama Izquierda,C50
+2267,síndrome de marfan,Q87
+2268,CIN I,N87
+2269,válvula mecanica,H02
+2270,Mastectomía bilateral,0HT
+2271,dolicosigma,M40
+2272,HIPERTENSIÓN,401
+2273,ANEXECTOMIA BILATERAL LAPAROSCÓPICA,0UT
+2274,hipotiroidismo part,648
+2275,depresion parto,648
+2276,resección ileocólica,Z90
+2277,celulitis eid,L03
+2278,INJERTO CRESTA ILIACA,M76
+2279,PNA 3t,N10
+2280,Fibrilacion Auricular Paroxistica,I48
+2281,ca mama der,C50
+2282,Q61.4,Z53
+2283,coagulopatia,D68
+2284,diabetes insipida,E23
+2285,Adenocarcinoma seroso,844
+2286,DOBLE SALPINGUECTOMÍA LAPAROSCÓPICA,0UT
+2287,Artritis psoriasica,L40
+2288,Enfermedad de von Willebrand,286
+2289,CIRROSI HEPÀTICA,K74
+2290,Analgésicos,3E0
+2291,Rosácea parto,L71
+2292,biopsia selectiva de gangli sentinella,401
+2293,Obesitat mòrbida,278
+2294,covid negativo,Z20
+2295,Aborto tardío,634
+2296,asma alergica,493
+2297,Colocación de malla umbilical,06H
+2298,CATÉTERES DOBLE J BILATERALES,598
+2299,Trastorno ansioso-depresivo,F41
+2300,ADK pròstata,C61
+2301,Rpm,O42
+2302,AngioTAC torácico,B32
+2303,BSGC,402
+2304,arcinoma ductal infiltrante,850
+2305,Quistectomía Ovario izq laparoscopia,0UB
+2306,rehidratación,E86
+2307,LAM,109
+2308,Insuficiencia renal aguda,N17
+2309,Síndrome constitucional,R63
+2310,Obesidad mórbida parto,278
+2311,ROTURA MENISCo EXTERNo rodilla izq,S81
+2312,Bronquitis aguda VRS positiva,J21
+2313,historia muerte neonato,Z37
+2314,40.2,Z3A
+2315,facoemulsificación derecho,G81
+2316,Sangrado post amigdalectomía,998
+2317,PERINEOPLASTIA,541
+2318,quiste folicular ovari,620
+2319,Enfisema pulmonar,492
+2320,implantes dentales,08R
+2321,Retirada de prótesis,0UP
+2322,Trabeculectomía OD,0WB
+2323,Recambio de expansor mama izquierda,V52
+2324,Historia de AdenoCa de próstata,Z85
+2325,Anemia ferropénica anteparto,648
+2326,HPL,Z94
+2327,Insuficiencia renal crónico estadio III,I12
+2328,retención placentaria.,O73
+2329,obesidad mórbida part,649
+2330,Grupo 0 NEGATIVO,Z67
+2331,Bronconeumonía,J18
+2332,ANEMIA PUERPERAL,O90
+2333,Radiografíade tórax,BW0
+2334,NEFROSTOMIA IZQUIERDA,0T9
+2335,DISLIPÈMIA,E78
+2336,Ca de mama uc,174
+2337,hipergammaglobulinemia,D80
+2338,baloncesto,Y93
+2339,acidosi metabòlica,E87
+2340,histeroscopia quirurgia,0UB
+2341,Grupo materno B positivo,Z67
+2342,lèrgia penicil,B48
+2343,Marcapasos,Z95
+2344,buf sistòlic,R01
+2345,metrorragia postmenopaúsica,627
+2346,Histeroscopia Quirúrgica,0UB
+2347,Ecografía vía urinaria,BT4
+2348,Tabaco parto,Z3A
+2349,Talasemia minor part,O99
+2350,Nebulización,3E0
+2351,síndrome ansioso-depresivo parto,F41
+2352,HEPATITIS CRÓNICA VHC,B18
+2353,hta irc 6 icc,I50
+2354,hernia umbilical,K42
+2355,Re positivos,V86
+2356,S. aureus,B95
+2357,Alérgico a metamizol,Z88
+2358,O2 DOMICILIARIO,Z99
+2359,Artropatia lumbar,Z98
+2360,METRORRAGIA,626
+2361,ca mama izq cse,C50
+2362,Fibrilación auricular persistente,I48
+2363,Artritis Reumatoide parto,M06
+2364,proctitis,K62
+2365,adenosis mama derecha,D24
+2366,iot,0BH
+2367,Aborto séptico incompleto,O03
+2368,Administración de QUimioterapia,3E0
+2369,Riesgo Social,Z65
+2370,anexectomía bilateral vía laparoscópica,0UT
+2371,fallo de inducción.,659
+2372,38.6 semanas,Z3A
+2373,Grupo sanguíneo 0 Rh positivo,Z67
+2374,deshidratación,E86
+2375,Alergías alimentos,Z91
+2376,Celiaquía part,K90
+2377,fuamdora parto,10E
+2378,Deficit de factor VII,D68
+2379,Pneumònia,486
+2380,Paraplejia,G82
+2381,sangrado post quirurgico,998
+2382,quiste ovario der,620
+2383,Electromiograma,4A0
+2384,HBA,426
+2385,Trastorno esquizoafectivo bipolar,F25
+2386,Pseudoartosis de escafoides derecho,S43
+2387,migraña part,D68
+2388,Alérgica a Dexketoprofeno,3E0
+2389,residencia,Z59
+2390,Atrofia renal,N26
+2391,alergia aas,Z88
+2392,Microlitiasis renales,592
+2393,expansor MAMA IZQUIERDA,0HH
+2394,obesidad parto,278
+2395,Hipertiroidismo parto,O99
+2396,Tía materna cáncer de mama,V10
+2397,CATARATA OI,08R
+2398,piometra,N71
+2399,39 +0 semanas,Z3A
+2400,Alergias medicamentosas: Nolotil,V14
+2401,A .: NEGATIVO,Z67
+2402,Hipoparatiroidismo parto,E89
+2403,Desgarro grado 1,0HQ
+2404,Intolerància osteosíntesi,733
+2405,Tiroiditis de Hashimoto,245
+2406,Histerectomía,0UT
+2407,Hipertrigliceridemia,272
+2408,mola parcial,O01
+2409,Metrorragia post-parto,O72
+2410,Pleurodesis,R07
+2411,cmv,02H
+2412,Quiste de Bartholino,N75
+2413,Insuficiencia tricuspidea,I07
+2414,asma part,493
+2415,Feto muerto anteparto,O36
+2416,Versión cefálica externa,10S
+2417,Corioamnionitis,O41
+2418,vrs,079
+2419,antibioticos,3E0
+2420,anemia posparto,648
+2421,QUISTE SEBÁCEO,L72
+2422,vertigo posicional,H81
+2423,BGN,O24
+2424,LINFADENECTOMIA PARAAÓRTICA,07T
+2425,Celiaquia parto,K90
+2426,ptr bialteral,Z96
+2427,soplo sistólico,R01
+2428,Cesárea iterativa,O34
+2429,Hernia inguinal derecha incarcerada,550
+2430,migrañas part,G43
+2431,Ex fumadora,Z87
+2432,TORACOCENTESIS,109
+2433,vm 1,5A1
+2434,GEU derecho,0UT
+2435,lc 13 mm,Z87
+2436,gonartrosis derecha,M16
+2437,Obesidad PART,649
+2438,artritis,M19
+2439,Sjogren parto,O99
+2440,Anemia part,285
+2441,FUMADORA,305
+2442,Punción amigdalar,475
+2443,Espondilitis Anquilosante,720
+2444,LITIASIS VESICAL,N21
+2445,Hipertrofia prostática benigna,N40
+2446,Trauma dent,E92
+2447,Hipertrofia amigdalar,474
+2448,desbridamiento pierna izquierda,S80
+2449,Diabetes mellitus tipo I,E10
+2450,Esofagitis grado A,K20
+2451,reacción eritematosa,995
+2452,historia carcinoma basocelular,V10
+2453,candidiasis vaginal parto,B37
+2454,IMC 36,Z68
+2455,Mioma PARTO,218
+2456,Fibril·lació auricular,427
+2457,Fimosi,640
+2458,Analgésia,992
+2459,Fiebre,R50
+2460,Herpes Zoster parto,O98
+2461,Fototerapia,6A6
+2462,Fisura anal,K60
+2463,Estreñimiento,K59
+2464,parálisis facial,351
+2465,cistoprostatectomía radical laparoscopica,0VT
+2466,Quistectomia ovario derecho,652
+2467,Malaltia inflamatoria pélvica,614
+2468,Hipertiroidismo parto,O99
+2469,hepáticas,K76
+2470,ITUs a repetición,Z87
+2471,Cotiledón aberrante,O43
+2472,desprendimiento parcial de placenta,O45
+2473,pielonefritis de repetición,V13
+2474,LLA,204
+2475,Migraña,G43
+2476,gestación gemelar,651
+2477,Demencia Senil,G30
+2478,febril 2,780
+2479,histerectomía total lap,0UT
+2480,hepatomegàlia,K76
+2481,SONDA NASOGASTRICA,0D9
+2482,micrognatia,Q18
+2483,von Willebrand parto,O99
+2484,Espondiloartrosis,M47
+2485,ecografía renal,887
+2486,GS A +,Z67
+2487,RECEPTORES DE ESTRÓGENOS: NEGATIVOS,Z17
+2488,Blefaritis crónica,H01
+2489,fiebre postparto,O86
+2490,34+1 semanas,Z3A
+2491,bacterioides fragilis,R78
+2492,gestación gemelar bicorial biamniótica,O30
+2493,Hipertensión arterial irc,403
+2494,Historia de TROMBOFLEBITIS,Z86
+2495,obesidad parto,278
+2496,coartacio aortica,Q25
+2497,metrorragia postmenopausia,627
+2498,faringoscopia,291
+2499,anemia ferropénica part,D50
+2500,ESTENOSIS LUMBosacra,M48
+2501,Alergica a Ibuprofeno,Z88
+2502,atelectàsia,J98
+2503,linfadenectomia axilar izda,07T
+2504,GsRH: O positivo,Z67
+2505,VARÓN,V27
+2506,Protrusión discal,722
+2507,Linfadenectomia pélvica,405
+2508,TC abdominal,BW2
+2509,parkinson,332
+2510,restes ovulars,O03
+2511,ADENOCARCINOMA MUCINOSO,814
+2512,Nòduls pulmonars migratorios,518
+2513,aLÈRGIES AINEs,Z88
+2514,hmd,0UT
+2515,amniocentesi,751
+2516,HIPERTROFIA ADENOAMIGDALAR,474
+2517,A POSITIVO,Z67
+2518,Bronquitis VRS,J20
+2519,Adenopatías laterocervicales,R59
+2520,Silla de ruedas,Z99
+2521,Alergia a Penicilinas,Z88
+2522,Cáncer de mama bilateral,C50
+2523,Nefrectomía radical dreta laparoscópia,0GT
+2524,GSRH: O (+),Z67
+2525,HIPOACUSIA,H91
+2526,40+1 semanas,Z3A
+2527,MIELOPATÍA CERVICAL,M47
+2528,Urocultivo,N39
+2529,Útero miomatoso,D25
+2530,Fibrilació auricular,427
+2531,parto estacionado,O62
+2532,Gestación ectopica,O00
+2533,Parto,10E
+2534,Síndrome Ansioso- Depresivo,300
+2535,fuma parto,648
+2536,LINFADENECTOMÍA PARA-AÓRTICA,07T
+2537,Hellp,O14
+2538,presentación de pie,O32
+2539,Cesárea anterior,O34
+2540,hta ICC,I50
+2541,GS: O (+),Z67
+2542,MACROSOMÍA FETAL,O36
+2543,Cancer de mama,174
+2544,Deterioro de la función renal,N17
+2545,IRenal crónica,R05
+2546,Espondilitis anquilosante,720
+2547,IMC 37,Z68
+2548,miomatosis uterina,218
+2549,PCR-SARS-COV-2: negativo,Z20
+2550,GS 0 Positivo,Z67
+2551,Grupo sanguíneo materno: 0 rh positivo,Z67
+2552,Palpitaciones,R00
+2553,hemihipoestesia,R20
+2554,Paràlisi cerebral,G80
+2555,metrorragias,626
+2556,Trastorno depresivo/adaptativo,309
+2557,quiste seroso ovárico derecho,N83
+2558,ANEXECTOMÍA BILATERAL lap,0UT
+2559,ECOGRAFÍA DE ABDOMEN,BW4
+2560,radiografa cadera izquierda,BQ1
+2561,Parche hemático,3E0
+2562,cefalea postpunción dural,O74
+2563,utero miomatoso,D25
+2564,insuficiencia renal aguda,N17
+2565,Ecografía : Feto,BY4
+2566,Bradicardia fetal,O76
+2567,anemia postparto,O90
+2568,bronquiolitis VRS positiva,J21
+2569,Enfisema centrolobulillar,J43
+2570,Gestación BC/BA,V91
+2571,cambio de sonda de gastrostomía,972
+2572,MIOMECTOMIA POR LAPAROSCOPIA,0UB
+2573,pérdida de consciencia,S06
+2574,Amniorrexis: artificial,109
+2575,hipertrigliceridemia,272
+2576,hipertrofia miometrial difusa,621
+2577,Grupo sanguíneo materno AB+,Z67
+2578,Hipertensión arterial,401
+2579,Sangrado postconización,N99
+2580,strip II grado,O70
+2581,nasofibrolaringoscopia,314
+2582,VIH,V08
+2583,VHB,B18
+2584,Síndrome intestino irritable,564
+2585,proteïnúria,R80
+2586,Diabetes mellitus I,250
+2587,Histerectomía total,0UT
+2588,polipo endometrio,0UB
+2589,CARCINOMA INTRADUCTAL,850
+2590,ecografia torácica,BH4
+2591,Hipercalciuria,R82
+2592,GS: O +,Z67
+2593,ECO gemelos 2t,BY4
+2594,41 +4 semanas,Z3A
+2595,EMESIS GRAVIDICA,O21
+2596,accidente de moto,X58
+2597,mtx adk,814
+2598,Esofagitis eosinofilia,K20
+2599,Dolor toràcic no especificat,R07
+2600,MICROCIRUGIA LARINGEA,0CB
+2601,Rotura uterina PARTO,Q51
+2602,Virus hepatitis B,B18
+2603,colelitiasis,K80
+2604,770.89,P39
+2605,Nódulos tiroideos,241
+2606,distocia de rotación,O64
+2607,Hipotiroïdisme,244
+2608,Sepsis,038
+2609,HipotiroidiSMO PART,648
+2610,Hipopotasemia,E87
+2611,sutura desgarro,0HQ
+2612,Amniorrexis espontánea 1,658
+2613,SINUSITIS MAXILAR IZQUIERDA,473
+2614,Resonancia magnética cerebro,B03
+2615,residencia,Z59
+2616,GEU izquierda,O00
+2617,Fractura 1/3 medio Clavícula Derecha,S42
+2618,anemia Puerpera,O90
+2619,om,278
+2620,intoxicación enólica,F10
+2621,ILE) por trisomía,O35
+2622,deposiciones diarreicas,R19
+2623,Gemelar anteparto,651
+2624,depresivo,F32
+2625,salpinguectomía izquierda,0UT
+2626,oxigeno crónico domiciliario,Z99
+2627,epiléptica tonico-clonicos,G40
+2628,podalica 2,O32
+2629,miomas intramurales,D25
+2630,35+5 semanas,Z3A
+2631,ca urotelial,N36
+2632,Hipertensión Insufiencia renal crónica estadio 3,I12
+2633,amniorrexis espontánea,658
+2634,S.Aureus,B95
+2635,deficit factor v,D68
+2636,Hallux valgus der,M20
+2637,Hierro,3E0
+2638,PTC Izquierda,Z96
+2639,leucocitosi,288
+2640,cierre de gastrostomía,Z43
+2641,retención de membranas,O73
+2642,Hernia inguinal izquierda recidivada incarcerada,550
+2643,Colecistectomía laparoscópica,0FT
+2644,crisis asmàtica,J45
+2645,Malaltia de Crohn,K50
+2646,RE positivo,Z17
+2647,Hipercolesterolemia,E78
+2648,anexectomía izquierda 2,0UT
+2649,"Grupo sanguíneo: A, Rh POSITIVO",Z67
+2650,Colitis ulcerosa pancolitis,556
+2651,laminectomía,01N
+2652,Hipotiroididmo part,O99
+2653,cpap 1,5A0
+2654,28 SEM,Z3A
+2655,GS O (+),Z67
+2656,Anexectomía bilateral laparoscópica,0UT
+2657,hemoptisis,R04
+2658,DLp,E78
+2659,Disfonia,R49
+2660,Urocultivo positivo,N39
+2661,Rotura Prematura de Membranas 1,O42
+2662,infarto placentario,O43
+2663,Grupo sanguíneo materno: B Rh,Z67
+2664,Anexectomía bilateral por laparoscopia,0UT
+2665,IAM,412
+2666,miomectomia,0UB
+2667,Glicemia basal alterada,R73
+2668,Alergia a AINES,Z88
+2669,617.0,N80
+2670,Endometriosis trompa,617
+2671,BRD+HBAI,I45
+2672,RTU prostática,C61
+2673,varices,I83
+2674,CATETERISMO ureteral IZQUIERDO,0TJ
+2675,Policitemia Vera,D45
+2676,Neurofibromatosis tipo I,Q85
+2677,Desgarro II grado,0KQ
+2678,preeclampsia gravedad,O14
+2679,Alergias: parietaria,Z88
+2680,Radiografía abdomen,BW0
+2681,dislipémica,272
+2682,Microcirugia laringe,0CB
+2683,TC toràcica,BW2
+2684,Sindrome de Noonan,Q87
+2685,Dispepsia,K30
+2686,Adenofibroma seroso,844
+2687,cordón corto parto,O69
+2688,Amputación supracondilea,Z89
+2689,Rubeola : NEGATIVO,Z22
+2690,recambio de catéter doble j izquierdo,0T9
+2691,COXARTROSIS DCHA,M16
+2692,rpm prematuro,O42
+2693,a pòs,Z67
+2694,Tendinitis de Quervain,M76
+2695,condiloma vagina,D07
+2696,Nefrolitiasis,592
+2697,Crisis convulsivas rn,R56
+2698,Glaucoma bilateral,H40
+2699,granuloma,L98
+2700,Polipectomía endometrial,0UB
+2701,Hernia discal part,O99
+2702,augmentine,3E0
+2703,punción lumbar,033
+2704,HemIcolectomía,V45
+2705,HIPOTIROIDISMO parto,648
+2706,MAO,09N
+2707,AngioTC toracico,B32
+2708,Diverticulosis colónica,K57
+2709,Perforación timpanica,H72
+2710,Feto pequeño para edad gestacional,P05
+2711,metrorràgia 2t,O46
+2712,Condilomas parto,O98
+2713,Bocio multinodular parto,O99
+2714,traqueoscopia,314
+2715,medicamento,V45
+2716,Trastorno depresivo,F32
+2717,Polipnea rn,R06
+2718,Trastorno autista,F84
+2719,Ductus arterioso permeable,Q25
+2720,fad,901
+2721,xarelto,Z79
+2722,queilorrinoplàstia,194
+2723,caída por las escaleras,W10
+2724,preeclampsia grave,O14
+2725,Alérgica a ibuprofeno,Z88
+2726,hernioplastia inguinal bilateral,0YU
+2727,desgarro perineal,O70
+2728,profiláctica ovario,V50
+2729,cocaina parto,F12
+2730,c541,N13
+2731,K21.9,J21
+2732,hidrocefalia,G91
+2733,OLigoamnios,O41
+2734,sv jose,0T9
+2735,Ecografía testicular,887
+2736,Ulceració vulvar,N76
+2737,Anemización severa,E43
+2738,Cateterismo ureteral izquierdo,0TJ
+2739,Ecocardiografía,887
+2740,legrado obstetrico evacuador,10D
+2741,Artrodesis,Z98
+2742,ECO 2,BY4
+2743,Anemia pOSPARTO,648
+2744,nalgas,10D
+2745,37+5 SEMANAS,Z3A
+2746,GS:AB+,Z67
+2747,les parto,O99
+2748,vaginitis parto,N76
+2749,Gammagrafia,CP1
+2750,prótesis de cadera derecha,Z96
+2751,cdis,O24
+2752,40 +5 semanas,Z3A
+2753,vòmit,R11
+2754,Retirada de cerclaje cervical,0UP
+2755,Rx tòrax,BW0
+2756,Estenosis aórtica,424
+2757,IMC 46,V85
+2758,Se extrae coagulo,10D
+2759,gentamicina,992
+2760,Dextrocàrdia,Q24
+2761,rotavirus,A08
+2762,Colitis de probable etiologia infecciosa,009
+2763,Deficit acido folico,E53
+2764,Esterilidad,N97
+2765,EXPANSOR mama bilateral,C50
+2766,Carcinoma in situ mamella,D05
+2767,Trastorno de conducta,F91
+2768,desgarro 1,0HQ
+2769,multipara,O09
+2770,CoVid part,O60
+2771,hemofilia B parto,O99
+2772,lipodistrofia,272
+2773,DM 1 parto,E10
+2774,CATETER VENOSO CENTRAL,02H
+2775,Gammagrafía pulmonar,CB1
+2776,MIOMATOSO,218
+2777,ABORTO TARDÍO,634
+2778,OSTEOPOROSI,733
+2779,Tabaquismo parto,F17
+2780,Asperger,R47
+2781,"Grupo sanguíneo: 0, +",Z67
+2782,Legrado obstétrico evacuador,10D
+2783,talassemia minor part,O99
+2784,oblicua,278
+2785,Alergico a penicilina,Z88
+2786,Deterioro cognitivo ligero,F09
+2787,leiomiomas intramurales,D25
+2788,Incontinencia fecal y urinaria,R32
+2789,v12.59,Z86
+2790,colitis ulcerosa,556
+2791,ALERGIA PENICILINA,V14
+2792,podálica gemelos,10D
+2793,re -,V86
+2794,Pneumònia NEUMOCOCO,J13
+2795,PTR izq cementada,0SR
+2796,diverticulosis parto,K63
+2797,rectorragia post-polipectomía,E87
+2798,GS AB (+),Z67
+2799,Anemia feropenica,D50
+2800,Migrañas con aura part,O99
+2801,TAC-TAP,BW2
+2802,quemadura 10,Z3A
+2803,INSUFICIENCIA AORTICA,I35
+2804,Mioma part,218
+2805,Dolor toracic atipic,R07
+2806,ascitis,R18
+2807,Canal lumbar estrecho,724
+2808,tto,3E0
+2809,RE NEGATIVOS,V86
+2810,Tos,R05
+2811,COLOCACIÓN DE MALLA PARA INCONTINENCIA TIPO ATOMS,T83
+2812,HIERRO IV,3E0
+2813,hta irc 6,D64
+2814,Hipercolesterolèmia parto,E78
+2815,prótesis mamaria,Z98
+2816,quistes de Naboth,N88
+2817,Depresion y ansiedad,F41
+2818,RGE part,K21
+2819,Microcefalia,Q02
+2820,retraso pondoestatural 2,R62
+2821,reconstrucción mamaria,N64
+2822,alprazolam,3E0
+2823,cervix corto,O26
+2824,Trastorno Adaptativo con Ansiedad,F43
+2825,hta irc icc,C34
+2826,Tacto rectal,Z90
+2827,Asma bronquial leve,466
+2828,Litiasis ureteral derecha,0TC
+2829,Trastorno depresivo con síntomas psicóticos,F33
+2830,cefalea post punción lumbar,O74
+2831,fiebre posparto,O86
+2832,Adenopaties retroperitoneals,785
+2833,38.3 semanas,Z3A
+2834,Aplastamientos vertebrales,733
+2835,Fumador,305
+2836,deterioro cognitivo severo,F09
+2837,fallo induccion,659
+2838,anexectomia esquerra lap,0UT
+2839,Diabetes Gestacional rn,O24
+2840,Hipoacussia neurosensorial bilateral,H90
+2841,bronquiolitis aguda,J21
+2842,Cateterización de arteria radial izquierda,039
+2843,STC bilateral,Z96
+2844,salpinguectomia,V45
+2845,CPRE esfinterotomia,00N
+2846,utero bicorne part,Q51
+2847,Papiloma intracanalicular,850
+2848,dolor abdominal,R10
+2849,PRESÍNCOPES,R55
+2850,Dinamica uterina,661
+2851,Desgarro grado 2,O70
+2852,obstrucción carotídeo y vertebral derecho,I65
+2853,DESPROPORCIÓN PELVICO-CEFÁLICA,O33
+2854,mtx. ósea,196
+2855,Sd ansioso parto,O99
+2856,angio tac toracico,BW2
+2857,HIPOTIROIDISMO 3T,D64
+2858,Cardiopatia isquémica,I25
+2859,laparoscópica-robótica,174
+2860,Anemia ferropenica part,D50
+2861,RN vivo,V27
+2862,DM anteparto,648
+2863,miomatoso,218
+2864,MALADAPTACIÓN PULMONAR,P22
+2865,: 0 RH positivo,Z67
+2866,Deficit de vit d,E55
+2867,cst,10D
+2868,Traqueomalàcia congènita,Q32
+2869,i resp cronica,J96
+2870,Prótesis de ambas rodillas,Z96
+2871,Rinovirus,B34
+2872,AFASIA,R47
+2873,insuficiencia mitral,I34
+2874,Circular prieta,O69
+2875,ALERGIA pENICILINA,V14
+2876,INSUFICIENCIA RESPIRATORIA crónica,J96
+2877,tac torax,BW2
+2878,metástasis axilares,196
+2879,pòlips gàstrics,K31
+2880,Hipogonadismo hipogonadotropo,E29
+2881,tabaco,F17
+2882,Rizartrosis bilateral,M18
+2883,rádica,518
+2884,21 semanas,Z3A
+2885,historia GEU,Z92
+2886,Absceso postoperatorio,E87
+2887,colestasis,272
+2888,Hipotiroidismo 2t,O99
+2889,hemorragia postparto,666
+2890,Preeclampsia leve.,O14
+2891,diarrea crónica,K52
+2892,melanoma,C43
+2893,RE POSITIVO +++,Z17
+2894,lactancia artificial,O92
+2895,NO DESEA LACTANCIA,O92
+2896,Gestante de 40,O48
+2897,TUMORECTOMÍA mama derecha,0HB
+2898,alergia Penicilina,V14
+2899,Escleros multiple parto,O30
+2900,Anorexia nerviosa,F50
+2901,ÓSEAS,198
+2902,Hipertension gestacional,O13
+2903,adenoidectomia yamigdalectomia,0CT
+2904,Extabac,Z87
+2905,HISTERECTOMIA,0UT
+2906,cervicalgia posparto,O86
+2907,Aborto incompleto,O03
+2908,Urolitiasis,592
+2909,poliuria,R35
+2910,IT,I07
+2911,desgarro perineal de segundo grado,O70
+2912,tiroiditis de Hashimoto,245
+2913,655.03,O35
+2914,Hiperprolactinemia parto,E22
+2915,re+,V86
+2916,EA,09N
+2917,Grupo sanguíneo: B positivo,Z67
+2918,MIoma,218
+2919,IMC: 41,V85
+2920,sd poliglandular,E31
+2921,Trastorno adaptativo parto,F43
+2922,Grupo sanguíneo: 0 +,Z67
+2923,MIOMA,218
+2924,Finegoldia,B95
+2925,FÍSTULA DE LCR,G96
+2926,Historia de SARS Cov 2,Z86
+2927,ALERGICO A PENICILINA,Z88
+2928,Colestasis part,646
+2929,Nódulo tiroideo part,E04
+2930,Dilatación pelvis renal,Q61
+2931,ECO TV,BU4
+2932,carcinoma invasivo,850
+2933,Nebulitzacions,3E0
+2934,Monitorizacion fetal,4A1
+2935,MIOMA vagina,D07
+2936,alcohol parto,O99
+2937,SGB+,648
+2938,CISTOPROSTATECTOMÍA RADICAL lap,0VT
+2939,les parto,O99
+2940,: 0 positivo,Z67
+2941,exeresis piel nasal,0HB
+2942,Rx parrilla costal,BP0
+2943,anexectomia bilateral laparoscopica,0UT
+2944,Alergias medicamentosas: nolotil,V14
+2945,depresiva,F32
+2946,Esófago de Barrett,K22
+2947,itu E.faecalis,N39
+2948,rpm 1,O42
+2949,fracuta,V15
+2950,prematuridad 1750,P07
+2951,RE: positivo,Z17
+2952,EEG,4A0
+2953,portador de DAI,V45
+2954,Apgar1,4A1
+2955,valvula dederivació ventriculo-peritoneal,V45
+2956,abortadora habitual,646
+2957,ENDOMETRIOSIS PROFUNDA DE OVARIO IZQUIERDO,N80
+2958,hemibloqueo anterior,426
+2959,a pos,Z67
+2960,12 sem,Z3A
+2961,Sutura vaginal,0UQ
+2962,febril qx,R50
+2963,A : NEGATIVO,Z67
+2964,COLECISTECTOMÍA Lap,V12
+2965,Desgarro PERINEAL II,O70
+2966,anorexia nerviosa parto,F50
+2967,PTR izquierda cementada,0SR
+2968,ceftazidima,992
+2969,Historia de Fractrura,Z87
+2970,COVID parto,O60
+2971,SPBF,656
+2972,vaginosis bacteriana,616
+2973,herniorrafia inguinal derecha,0YQ
+2974,Pirosis,787
+2975,Esteatosis hepática,571
+2976,Histerocopia quirúrgica,0UB
+2977,soplo inocente,R01
+2978,Sd de Blackfan Diamond,D61
+2979,Amigdalitis aguda no especificada,J03
+2980,tos,R05
+2981,imc 41,V85
+2982,HBP,N40
+2983,Hemitiroidectomia,V12
+2984,ERC,N18
+2985,hipotiroidismo qx part,E89
+2986,ANEXECTOMIA BILATERAL LAP,0UT
+2987,Distimia,300
+2988,Hipotiroidismo part,648
+2989,ILE por Trisomia,O35
+2990,Alergia Nolotil,V14
+2991,polimicrogiria frontal bilateral,Z96
+2992,Descompensacio ascitica,0W9
+2993,Esofagitis eosinofílica,K20
+2994,PTI part,D69
+2995,herpes simple,B00
+2996,Ependimoma ventriculo,844
+2997,estimulacion oxitocínica,734
+2998,bsGC,402
+2999,disfuncion renal,N17
+3000,Nefropatía diabetica,583
+3001,trastorno ventilatorio restrictivo,J44
+3002,Historia de Colicos renales de repetición,Z87
+3003,Alergica a plantas,V15
+3004,GSRH:O positivo,Z67
+3005,Artritis Reumatoide,M05
+3006,febril posparto,O86
+3007,Alergica AMOXICILINA,Z88
+3008,augmentine,3E0
+3009,meniscectomía derecha,0SB
+3010,Anemia macrocítica,280
+3011,IVE,F10
+3012,trastorno ansioso depresivo,F41
+3013,Mastectomia derecha,854
+3014,Hermana cáncer de mama,V16
+3015,Monorrena quirugica,Q60
+3016,Protesis de rodilla bilateral,Z96
+3017,ca mama bilaterl,C50
+3018,Tumorectomía mama bilateral,0HB
+3019,Sdm depresivo,F32
+3020,Hipogonadismo hipergonadotropo,E29
+3021,ALERGIA pirazolona,Z88
+3022,eventración paraumbilical,L02
+3023,Podálica,O32
+3024,ABORTO INCOMPLETO,O03
+3025,Ecografía obstétrica,887
+3026,neo mucinosa,848
+3027,36,Z3A
+3028,desgarro 1 grado,0HQ
+3029,distensión abdominal,R14
+3030,Hipoglucemias,251
+3031,ecografia obs,887
+3032,Klebsiella oxytoca,B96
+3033,RX Tórax,BW0
+3034,pescado,Z91
+3035,celiaquia parto,K90
+3036,Trastono adaptativo,F43
+3037,Aborto tardio,634
+3038,fotofobia,F40
+3039,Radiografía cervical,BR0
+3040,Alérgica claritromicina,Z88
+3041,reflux gastroesofàgic,K21
+3042,strip I,O70
+3043,"GsRh, A positivo",Z67
+3044,caída accidental,V15
+3045,Tos ferina,A37
+3046,ANEXECTOMÍA BILATERAL,0UT
+3047,carcinoma endometroide,C54
+3048,Cataracta senil inespecificada,H25
+3049,ampicilina,3E0
+3050,sutura vesical,0TQ
+3051,hipertrofia endometrial,N85
+3052,h Fractura,V15
+3053,Asma alergica,493
+3054,Nódulo pulmonar,518
+3055,Litiasis Renal,592
+3056,Vaginosis,616
+3057,cateter arterial,03H
+3058,Grupo 0 +,Z67
+3059,laceración en horquilla vaginal,O71
+3060,Nefrectomía radical dreta laparoscópia,0GT
+3061,HIDROCEFALIA OBSTRUCTIVA,G91
+3062,ductus arterioso persitente,747
+3063,"Artrosi secundària, espatlla dreta",M19
+3064,Dermatitis seborreica parto,L21
+3065,Corticoterapia,3E0
+3066,conización part,O34
+3067,artropatía,M12
+3068,sgb parto,O99
+3069,CARCINOMA RENAL DE CÉLULAS CLARAS,831
+3070,Tumor vesical,D49
+3071,seroma cesrea,O90
+3072,condropatía femoralinterna grado III,T24
+3073,BiPAP,5A0
+3074,CMV parto,O98
+3075,UHN izquierda,O00
+3076,METRORRAGIA POSTIVE,O72
+3077,alergia a los acaros,Z91
+3078,SEPTOPLASTIA,09S
+3079,Rm cerebral,889
+3080,Linfadenectomia axilar derecha,07T
+3081,Infección Respiratoria,519
+3082,Prematuridad 36,Z3A
+3083,antibiótico,3E0
+3084,obesidad mórbida,278
+3085,RAM,109
+3086,LT,0UL
+3087,absceso mamario,N61
+3088,RE NEGATIVO,Z67
+3089,290.3,Z3A
+3090,SGB,O99
+3091,mutacion protombina,649
+3092,Alérgica a Penicilinas,Z88
+3093,Atrofia renal izquierda,N26
+3094,ALERGIA A PENICILINA,Z88
+3095,Shock Séptico,A41
+3096,Hiperglicemia,R73
+3097,vídeo EEG,4A1
+3098,control posparto,O90
+3099,embarazo cronológicamente prolongado,O48
+3100,Cardiopatia isquémica,I25
+3101,Discopatía degenerativa L5-S1,M51
+3102,tce sin pc,S06
+3103,Hemofilia,D66
+3104,Disfagia,R13
+3105,GS O rh positivo,Z67
+3106,insuficiencia cardiaca biventricular,I50
+3107,Bradicardia sinusal,R00
+3108,Polipectomia mediante histeroscopia quirúrgica,0UB
+3109,Asma parto,648
+3110,Fiebre rn,778
+3111,arritmia benigna,I49
+3112,Gonartrosis D,M17
+3113,MIOMA anteparto,218
+3114,661.43,O36
+3115,Amenorrea: 41,O48
+3116,Protesis de cadera dcha .,V43
+3117,Talla baja,R62
+3118,bipolar,F31
+3119,H11.001,O09
+3120,radiografia rodilla bilateral,BQ0
+3121,ictericia neonatal,P59
+3122,HTA irc 3b,N18
+3123,Sincope,R55
+3124,duodenoscopia,K29
+3125,espondiloartrosis lumbar,M47
+3126,Quimioterapia,3E0
+3127,sonda vesical,0T9
+3128,sangrado posparto,O72
+3129,Traqueotomía,V44
+3130,asma anteparto,648
+3131,doble J derecho,0T9
+3132,HBP,N40
+3133,barrera idiomática,Z60
+3134,Diástasis de recto,M62
+3135,miomas part,D25
+3136,desgarro 3 grado,0DQ
+3137,RM medular,889
+3138,CDI MD,850
+3139,Ligadura tubarica,0UL
+3140,anemia microcítica e hipocromica,280
+3141,escoliosis parto,648
+3142,Radiografía de tórax y abdomen,BW0
+3143,Anemia ferropenica part,D50
+3144,anemia ferropenica parto,D50
+3145,multirresistente,Z16
+3146,CISTOADENOMA SEROSO,844
+3147,NACO,801
+3148,Vertigen i mareig,R42
+3149,laringitis,J04
+3150,Cirrosis hepática,K74
+3151,quistectomia ovarica lap,652
+3152,S. Aureus,B95
+3153,port a cath,E87
+3154,Diabetes Gestacional,O24
+3155,Apneas del sueño,G47
+3156,hipomagnesemia,E83
+3157,Escoliosis lumbar,M41
+3158,sutura episiotomia,0W8
+3159,"Grupo sanguíneo: O, Rh: POSITIVO",Z67
+3160,Nódulo pulmonar,518
+3161,Neutropenia,D70
+3162,CISTOPROSTATECTOMÍA RADICAL lap,0VT
+3163,Aborto,10A
+3164,ecografia cadera izq,BQ4
+3165,ein,807
+3166,Aminiocentesis,751
+3167,Transfusión de 1 CH,302
+3168,MC/BA,V91
+3169,onfalitis rn,P59
+3170,Amenaça part prematur,O60
+3171,cicatricial,709
+3172,Hematoma de pared abdominal,S30
+3173,salpinguectomía bilateral laparoscópica,0UT
+3174,dermatitis dishidrótica,692
+3175,Metrorragia anemizante,N92
+3176,distonía larínge,478
+3177,hipotiroidisme part,244
+3178,Madden izquierda,0HT
+3179,III plano OA,O63
+3180,TC CEREBRO SIN/CON CONTRASTE,B02
+3181,tumoración,800
+3182,Colitis ulcerosa,556
+3183,gastritis crónica part,O99
+3184,Hemangioma hepático,228
+3185,Gastritis crónica,K29
+3186,MIGRANYA,G43
+3187,mareos,R42
+3188,Lupus eritematoso sistémico,M32
+3189,Psoriasis,L40
+3190,Down,758
+3191,Hipertrigliceridemia parto,E78
+3192,Tumorectomía mama derecha.,0HB
+3193,herniorrafia umbilical,0WQ
+3194,oxígeno,939
+3195,Incidentaloma suprarrenal izquierda,D35
+3196,Retención placentaria,O73
+3197,Anexectomía derecha laparoscopia,0UT
+3198,Cva,801
+3199,levetiracetam,3E0
+3200,Hemicolectomia,V45
+3201,ca Mama izquierda,C50
+3202,rinitis,J31
+3203,Ca.endometrio,C54
+3204,57.22,0WQ
+3205,TRISOMIA,O35
+3206,deposiciones líquidas,R19
+3207,Dostinex,0UJ
+3208,Se administra gammaglobulina anti D,656
+3209,TC-toracoabdominal,BW2
+3210,Déficit Proteína S parto,O99
+3211,cistectomía radical lap,07T
+3212,Absceso tuboovarico,614
+3213,RESTOS PLACENTARIOS,O73
+3214,VASECTOMIA,Z30
+3215,Miocardiopatía dilatada isquémica,I42
+3216,Desgarros I grado,O70
+3217,hta irc 4,I12
+3218,ceftriaxona,3E0
+3219,Nefrocalcinosis,L94
+3220,obesidad morbida parto,278
+3221,DOBLE ANEXECTOMÍA,07B
+3222,Riñón en herradura,Q63
+3223,Podálica anteparto,652
+3224,historia de neumonias,Z87
+3225,ca mama bialteral,C50
+3226,disartria,R47
+3227,amigdalectomía,0CT
+3228,Depresión mayor,F32
+3229,HIPERACTIVIDAD VESICAL,0T9
+3230,CIN 1 parto,N87
+3231,queratocono,H18
+3232,Anemia de transtornos crónicos,285
+3233,Adherencias part,O99
+3234,DA lap,0UT
+3235,Crohn parto,O99
+3236,hallux valgus bilateral,M20
+3237,arteria umbilical única,O69
+3238,SOP parto,E03
+3239,mioma subseroso part,D25
+3240,endometritis aguda,N70
+3241,DA,0UT
+3242,estenosis laringea,J38
+3243,Déficit factor VII parto,O99
+3244,deficit Vit D parto,O99
+3245,Migrañas PARTO,346
+3246,Radiografia de tòrax,BW0
+3247,angio tac torax,BW2
+3248,faldon abdominal,BW4
+3249,ECOGRAFIA TRANSVAGINAL,BU4
+3250,úlcera gástrica parto,O99
+3251,resección gástrica,3E0
+3252,Carcinoma endometrio,C54
+3253,Hidrosalpinx,N70
+3254,Trombosis historia,V12
+3255,COVID parto,O60
+3256,Leucemia linfoide aguda,204
+3257,Reflux gastroesofàgic,K21
+3258,ca Mama bilateral,C50
+3259,Colestasis gravídica part,646
+3260,"Contusió de pulmó, bilateral",S27
+3261,Síndrome depresivo mayor,F32
+3262,coma,R40
+3263,Retención de DIU,Z97
+3264,Fibriliación auricular,I48
+3265,cigarrillos,F17
+3266,historia ait,Z86
+3267,antibiótcio,3E0
+3268,FIBROMA,881
+3269,parkinsonismo vascular,G21
+3270,Gen Protrombina part,O99
+3271,edoxaban,BW0
+3272,ECOGRAFÍA UROLÓGICA,BT4
+3273,PARACETAMOL,3E0
+3274,IMC 29,Z3A
+3275,Rinitis perenne,J31
+3276,Leucopenia neonatal,288
+3277,LITIAIS RENAL,N23
+3278,cordon largo,O69
+3279,V15.82,Z91
+3280,Quiste Hemorrágico Derecho,N83
+3281,LITIASIS RENAL,592
+3282,Migrañas con aura part,O99
+3283,obesidad mórbida part,649
+3284,quiste sacro,K76
+3285,ANTIBIÓTICA,3E0
+3286,carcinoma seroso de alto grado,844
+3287,cesrea,10D
+3288,ostoporosis,M81
+3289,enfermedad pélvica inflamatoria,N73
+3290,pàrt,10E
+3291,diverticulosis sigmoidea,K57
+3292,PCR COVID: NEGATIVO,Z20
+3293,NO PROGRESIÓN DE PARTO,O62
+3294,Neoplasia urotelial,812
+3295,Hipoacusia neurosensorial derecha,H90
+3296,trastorno adaptativo,F43
+3297,estreñimiento,K59
+3298,Polimicrogiria,742
+3299,déficit factor VIII,D68
+3300,Dermatitis Atópica parto,L20
+3301,Anorexia nerviosa parto,F50
+3302,Colonoscopia,452
+3303,SPECT cerebro,B02
+3304,nefropatía IgA.,N03
+3305,Carcinoma invasivo,850
+3306,historia Ictus iquémico,Z86
+3307,biopsia Mama derecha,0HB
+3308,Coriamnionitis anteparto,658
+3309,INSUFICIENCIA MITRAL,I34
+3310,historia Pólipo colon,V12
+3311,Alergia a metamizol,Z88
+3312,Mioma utero,218
+3313,Radiografía de torax,BW0
+3314,Ansiedad,300
+3315,Hernia hiato,K44
+3316,historia RETINOBLASTOMA,Z86
+3317,tea,0LQ
+3318,TAC torácico,BW2
+3319,doble anexectomía,07B
+3320,36 semanas,Z3A
+3321,Historia de Guillain-Barré,Z87
+3322,estenosis aci,I35
+3323,Biopsia cervical:,0UB
+3324,atelectasia,J98
+3325,CÓLICO RENAL DERECHO,N28
+3326,SGB POSITIVO,O99
+3327,poliposis colonica,K63
+3328,insuficiencia venosa parto,O99
+3329,dolor abdominal anteparto,648
+3330,endometriomas ováricos,N80
+3331,LINFADENECTOMIA AXILAR,405
+3332,distocia de hombros,O66
+3333,IC descompensada,491
+3334,Gentamicina,992
+3335,Alérgico a clindamicina,Z88
+3336,Hipertensión intracraneal idiopática,G96
+3337,quiste renal,N28
+3338,ovario poliquístico parto,O99
+3339,legrado obstétrico evacuador,10D
+3340,Luxación congénita de cadera,Q65
+3341,cdi mtx,850
+3342,celiaquía part,K90
+3343,ITU de repetición parto,O26
+3344,reba,V86
+3345,sarcoidosis parto,D86
+3346,colecistectomía laparoscópica,0FT
+3347,depresivo,F32
+3348,hepatica,K76
+3349,Litiaisi renal,C64
+3350,Amputación supracondilea izquierda,Z89
+3351,Otitis mitjana aguda,382
+3352,quistes hepáticos,K76
+3353,RM dorsal,BR0
+3354,Mastectomía izquierda,0HT
+3355,Amenaza de aborto,O20
+3356,"GRUPO SANGUINEO B, Rh Positivo",Z67
+3357,Grupo sanguineo 0+,Z67
+3358,cdis mama der,C50
+3359,Urticaria crónica,L50
+3360,Historia de stent,Z95
+3361,candidiasis vaginal part,B37
+3362,Criptorquídia esquerra,V43
+3363,Quiste simplerenal,N83
+3364,cortis,992
+3365,sutura vagina,184
+3366,SCA,801
+3367,Klebsiella pneumoniae,041
+3368,ex-Pretermino,V13
+3369,COXATROSIS DERECHA,M16
+3370,Enfermedad de Steinert,D47
+3371,laceracion en labio,0UQ
+3372,biopsias colón,0DB
+3373,DPC,V45
+3374,Puérpera,Z39
+3375,dematitis atópica parto,L20
+3376,Adherencias parto,O99
+3377,amigdalitis a repetición,J03
+3378,Lumbalgia parto,244
+3379,Asma,J45
+3380,Adenoflemón,617
+3381,nefrectomía parcial izquierda laparoscópica,0TT
+3382,fiebre rn,778
+3383,retinopatia diabetica,362
+3384,carcinoma urotelial papilar,813
+3385,v5041,Z40
+3386,Ulcera duodenal,532
+3387,alfa-talassemia part,O99
+3388,Enolismo,F10
+3389,mordedura de perro,W54
+3390,35 sem,659
+3391,hernioplastia umbilical con colocación de malla,0YU
+3392,c61,B90
+3393,bulimia nerviosa parto,F50
+3394,Ca endometri,C54
+3395,PTR izqda,Z96
+3396,33,P07
+3397,"E.Coli,",B96
+3398,Neumonia COVID parto,U07
+3399,ligadura tubárica derecha,O00
+3400,recambio de Expansor,859
+3401,ITU,599
+3402,Radiografía de Abdomen,BW0
+3403,Retención de placenta,O73
+3404,Quilotórax,J94
+3405,Sínd Lynch,Z15
+3406,Ca. epidermoide,Q81
+3407,fibrilación auricular permanente,I48
+3408,Bulimia nerviosa parto,F50
+3409,Tabac part,F10
+3410,covid parto,O60
+3411,Micosis fungoide,C84
+3412,279.06,B27
+3413,Transtorno ansioso-depresivo,F41
+3414,depresion,311
+3415,anemia puerperal,O90
+3416,multipara añosa,O09
+3417,glaucoma,H40
+3418,BOCIO INTRATORÁCICO,E04
+3419,Sind. mielodisplasico,998
+3420,Esferocitosis congénita,D58
+3421,65501,O35
+3422,obesitat 3t,E66
+3423,neumotórax rn,J93
+3424,cesáre,10D
+3425,Varices pélvicas,I86
+3426,lavado gástrico,0W9
+3427,Alteración visual,H53
+3428,marcapàs,Z95
+3429,Fumadora part,F12
+3430,ile por trisomía,O35
+3431,extracción manual placentaria,10D
+3432,bronquiectasia,J47
+3433,DA laparoscópica,0UT
+3434,diabetes mellitus tipo 1,E10
+3435,anti-D jose,O26
+3436,Sobrepeso parto,E66
+3437,Fibrosis quística,E84
+3438,Hipotiroidisimo part,O99
+3439,diverticulitis,K57
+3440,Desgarro vaginales,O71
+3441,recambio de catéter doble j izquierdo,0T9
+3442,Psoriasis part,O99
+3443,Glaucoma,H40
+3444,VULVECTOMÍA RADICAL,0UT
+3445,HISTERECTOMIA total LAPAROSCÓPICA,684
+3446,Anemia ferropenica part,D50
+3447,Ex-prematura,V13
+3448,Insuficiencia cardiaca,I50
+3449,anexectomía bilateral por Laparoscopia,0UT
+3450,Insuficiencia Mitral parto,O99
+3451,Hiperreactvidad bronquial,J98
+3452,dinamica uterina irregular,O62
+3453,cirugia profilactica ovario,652
+3454,"Desgarro I ,",0HQ
+3455,ciclo de quimioterapia,3E0
+3456,diazepam,3E0
+3457,VM 3,D07
+3458,FPI,D69
+3459,alergia contrastes yodados,V15
+3460,oxitocinica,3E0
+3461,desgarro grado 1.,0HQ
+3462,retencion placentaria,O73
+3463,microangiopatía trombótica,M31
+3464,Bloqueo av 1 grado,I44
+3465,Historia de quimio,Z92
+3466,"Grupo sanguíneo A, Rh negativo",Z67
+3467,IC,428
+3468,DESNUTRICIÓN,263
+3469,cistectomía radical laparoscópica,0TT
+3470,Hipertensión arterial -Insuficienta renal crónica,I12
+3471,cin 1 parto,N87
+3472,prolactinoma,827
+3473,Drenaje torácico,B32
+3474,histerectomia lap,0UT
+3475,malformación arteriovenosa cerebral,Q28
+3476,Annexectomia dreta,654
+3477,celiaca parto,K90
+3478,Historia de tromboflebitis,Z86
+3479,circuncision,0VT
+3480,sindrome Nefrotico,N04
+3481,Pólipos endometriales,0UB
+3482,Urticaria,L50
+3483,Pielonefritis Aguda,N10
+3484,rn mort,Z37
+3485,O30.032,H33
+3486,amenorrea primaria,N91
+3487,Hernia discal L5-S1,M51
+3488,podalica 2,O32
+3489,antibiotico,3E0
+3490,aneurisma de aorta torácica ascendente,I71
+3491,histerectomía lap,0UT
+3492,teratoma ovario izq,D27
+3493,Histerectomía total abd,0UT
+3494,ca mama izqu,C50
+3495,OSTEOPENIA,733
+3496,desgarro vaginal,0UQ
+3497,Úlcera estómago,K25
+3498,acalasia,530
+3499,Limfadenectomia axilar,405
+3500,Sindrome depresivo,F32
+3501,sincope,R55
+3502,anticoagulació,V58
+3503,gastritis crónica atrófica,K29
+3504,Prótesis de cadera izquierda,Z96
+3505,Flemo parafaringi,K56
+3506,prótesis mano derecha,2W3
+3507,hiperprolactinemia,E22
+3508,salpinguectomía geu izq lap,10T
+3509,Oxigenoteràpia,3E0
+3510,rciu anteparto,656
+3511,hepatoblastoma,155
+3512,pesario cervical,961
+3513,Quist esplènic,D73
+3514,deficit factor VII parto,O99
+3515,discopatía degenerativa lumbar,M51
+3516,alergias: níquel,Z91
+3517,NEOPLASIA VESICAL cara lateral,C67
+3518,Induccion médica de parto,O34
+3519,endometriosis ovario,617
+3520,Mtx hepáticas,V42
+3521,Bulbitis erosiva,H73
+3522,RTU-Vesical,V45
+3523,Adherencias pélvicas,658
+3524,Abdominalgia,G43
+3525,RX de pelvis,BR0
+3526,Nefrostomía percutánea derecha,0T9
+3527,Grupo sanguíneo materno: O Rh: Positivo,Z67
+3528,BOLSA ROTA,O42
+3529,diabética,250
+3530,Hernias lumbares,M51
+3531,DOLOR PÉLVICO CRÓNICO,R10
+3532,recambio de expansor,859
+3533,TAC abd,BW2
+3534,carcinoma papilar tiroides,193
+3535,GsRh; O positivo,Z67
+3536,Enfermedad Behcet,648
+3537,vía pública,Y92
+3538,degeneración lumbar,M40
+3539,mareo,R42
+3540,EXTRACCION MANUAL placenta,10D
+3541,Antibioticoterapia,3E0
+3542,Acidosis perinatal,E87
+3543,Escoliosis part,M41
+3544,sospecha de pérdida de bienestar fetal,656
+3545,S.aureus,B95
+3546,HISTORIA PERSONAL DE QUIMIOTERAPIA ANTINEOPLASICA,Z92
+3547,Cefalea migrañosa,346
+3548,345.00,Z3A
+3549,accidnet d,X58
+3550,inhibicion lactea,O92
+3551,Síndrome adherencial,M35
+3552,Cardiopatía fetal,O35
+3553,obesidad exógena,E66
+3554,Vitíligo,L80
+3555,perineorrafia,0WQ
+3556,lloc,E84
+3557,gemelar monocorial biamniotico,O30
+3558,Pólipo endometrial,0UB
+3559,grietas pezon posparto,O86
+3560,Déficit neurológico,R41
+3561,infeccion ptc,T81
+3562,tged,BD1
+3563,Placenta: retenida,O73
+3564,angiomas hepáticos,D18
+3565,Insuficiència venosa crònica,I87
+3566,Cuerpo extraño,E91
+3567,Equimosis espontànies,R23
+3568,Divertículosis colónica,K57
+3569,no progresión del parto,O62
+3570,Diabetes gestacional,O24
+3571,utero bicorne,Q51
+3572,Biopsia renal esq,0TB
+3573,Leiomiomas,889
+3574,migraña part,D68
+3575,bebe alcohol,F10
+3576,"Grupo A+,",Z67
+3577,Hipotiroidismo quirúrgicas parto,O99
+3578,preeclampsia leve,O14
+3579,angina crónica estable,I20
+3580,Hidrocele testicular bilateral,Q53
+3581,E. Coli,B96
+3582,SOP PARTO,E03
+3583,Síndrome ansioso-depresivo parto,F41
+3584,Otitis Mitjana crónica,H65
+3585,anti D jose,O26
+3586,ca Mama derecha,C50
+3587,Barro biliar,K83
+3588,Weil,10A
+3589,sialorrea,527
+3590,zika parto,O98
+3591,Litiasis renal,592
+3592,Circular,O69
+3593,playa,E96
+3594,psoriasis parto,O99
+3595,salpinguectomía bilateral vía laparóscopica,0UT
+3596,Alergia al ibuprofeno,V14
+3597,incontinencia fecal,R15
+3598,COLITIS ULCEROSA,556
+3599,Depresion,311
+3600,Grupo 0 POSITIVO,Z67
+3601,Hipereactividad Bronquial,J98
+3602,Úlcera gástrica,K25
+3603,hiperaldosteronismo primario,E26
+3604,Sobrepeso,E66
+3605,litiasis ureteral,592
+3606,lipoma en antebrazo izquierdo,S50
+3607,ecografías abdómino-renal,BW4
+3608,gastroscopia con biopsia,441
+3609,INSUFICIENCIA CARDIACA,I50
+3610,Mastectomia tipo Madden mama derecha,07T
+3611,Ansiedad y depresión,F41
+3612,podalica,O32
+3613,S. marcescens,B96
+3614,neoplasia pancreática,C26
+3615,angina de esfuerzo,I20
+3616,Alteración de transaminasas,R74
+3617,ELONGACION CERVICAL,N88
+3618,S82.62XA,Q64
+3619,intolerancia gluten parto,O99
+3620,Hipotiroidismo parto,648
+3621,insulina,Z79
+3622,Hepatitis crónica VHC,B18
+3623,colecistectomía laparoscópica,0FT
+3624,uretrografia retrògrada,BT4
+3625,anemización,D62
+3626,cirrosis biliar,K74
+3627,ANEXECTOMÍA IZQUIERDA,0UT
+3628,ADHERENCIAS,568
+3629,Rechazo de la ingesta,R63
+3630,Ureterocele congènit,Q62
+3631,K91.0,K91
+3632,CA escamoso de cérvix,C53
+3633,SAHOS,327
+3634,eco 1t,BY4
+3635,alergia a PENICILINA,Z88
+3636,Soplo cardíaco,785
+3637,Atresia esofàgica,750
+3638,Flemon dentario,522
+3639,Prurito sine materia,L29
+3640,Apendicitis aguda,K35
+3641,sulfonilureas,V14
+3642,taquicardia parto,O99
+3643,III plano OIIA,O63
+3644,extrasístoles ventriculares,I49
+3645,asma parto,648
+3646,Rubeola No inmune,D64
+3647,Enfisema,J43
+3648,Madden izq,07T
+3649,donación de médula ósea,Z52
+3650,prótesis auditiva,855
+3651,40+5 sg,Z3A
+3652,SINTROM,Z79
+3653,prematuro 2000,P07
+3654,b9689,Z31
+3655,Ecografía transfontanelar,887
+3656,acenocumarol,H93
+3657,Refluxe gastroesofàgic,K21
+3658,alergia a tramadol,Z88
+3659,síndrome de hiperestimulación ovárica,N98
+3660,biopsiade ganglio centinela,401
+3661,hemitiroidectomía derecha,Z90
+3662,salpingectomía bilateral,0UT
+3663,75.4,Z86
+3664,Deficit Proteina S parto,O99
+3665,cefuroxima,992
+3666,Cuadros sincopales,R55
+3667,poliquistosis hepatorrenal,Q61
+3668,hábito enólico,F10
+3669,Trastorno obsesivo compulsivo,F42
+3670,ALERGIAS: CEFUROXIMA,Z88
+3671,rUBEOLA NO INMUNE,D64
+3672,Duodenitis,K29
+3673,obesidad parto,278
+3674,Grupo A+ Rh,Z67
+3675,prótesis invertida de hombro derecho,0RR
+3676,golpe contra muro,W22
+3677,gemelar monocorial biamniótica,O30
+3678,Colangio - RMN,BW2
+3679,DISTOCIA DE HOMBROS,O66
+3680,Intolerancia a la Lactosa,E73
+3681,Mioma PARTO,218
+3682,excision ovario derecho lap,0UT
+3683,Adherencias part,O99
+3684,GSRh O +.,Z67
+3685,Esteatohepatitis alcoholica,K70
+3686,varices pp,O90
+3687,Enterococcus,B95
+3688,mioma subseroso,218
+3689,Salpinguectomía geu izq lap,10T
+3690,Trombectomía acm derecha,Z90
+3691,Rubeola NO INMUNE .,O98
+3692,Anemia carencial,285
+3693,carcinoma espinocelular,844
+3694,NEFROPATÍA DIABÉTICA,583
+3695,GS: A+,Z67
+3696,desgarro grado IIIB,664
+3697,Diverticulosis coli,K57
+3698,Lumbalgia crónica,724
+3699,gammaglobulina anti D,3E0
+3700,Miopía magna parto,H44
+3701,VIH part,O98
+3702,asma parto,648
+3703,adrenalina im,E27
+3704,Histerectomi,0UT
+3705,Plaquetopenia part,O99
+3706,RECONVERSIÓN A LAPAROTOMIA,Z53
+3707,Carcinoma de ovario,C56
+3708,Alergias: Iode-contrastos iodats,V15
+3709,aguas teñidas,O77
+3710,fractura maleolo peroneal derecho,S82
+3711,: B postivo,Z67
+3712,Gastritis parto,O99
+3713,acromioplastia izq,0HT
+3714,Grupo sanguineo: O (+),Z67
+3715,Policitemia vera,D45
+3716,Hidrosadenitis,L73
+3717,Linfadenectomía axilar izquierda,07T
+3718,Epilepsia focal,G40
+3719,MASTECTOMÍA MAMA DERECHA,0HT
+3720,Dèficit psicomotor,R41
+3721,lumbociatalgia,M54
+3722,Impedanciometria,4A0
+3723,hipoglucemia dm,250
+3724,GS 0 +,Z67
+3725,Hemangioma hepático,228
+3726,Herniorrafia umbilical,0WQ
+3727,Xoc sèptic 2,785
+3728,Hipotensión qx,I95
+3729,ECOGRAFÍA: Gestación gemelar,651
+3730,DTT,200
+3731,multiparidad,659
+3732,salpinguectomia derecha lap,0UT
+3733,enterovirus,079
+3734,Hipermetropia,H52
+3735,39 semanas,Z3A
+3736,Fumadora PART,F12
+3737,Fibromiàlgia,M79
+3738,colonoscopia,452
+3739,Suero fisiològic,3E0
+3740,cesarea ant anteparto,654
+3741,sinusotomia frontal bilateral,099
+3742,Ex-fumadora,Z87
+3743,40+3 SG,Z3A
+3744,Hipotiroidismo part,648
+3745,"Conjuntivitis atòpica aguda, ull no especificat",H10
+3746,Alérgica a polen,Z91
+3747,Esofagitis,K20
+3748,Sinus pilonidal,L05
+3749,migraña con aura parto,G43
+3750,Quistes hepáticos,K76
+3751,Prolapso de cúpula vaginal,N81
+3752,Grupo sanguínea: A Rh positivo,Z67
+3753,desnutrición,263
+3754,Hipertensión arterial Insuficiencia renal crónica,I12
+3755,sd .constitucional,R63
+3756,Obesidad mórbida part,649
+3757,dorsal ancho mama derecha,N61
+3758,port-a-cath,02H
+3759,desgarro iii,O70
+3760,Síndrome polimalformativo,H50
+3761,dolor abdominal,R10
+3762,FALTA DE PROGRESION,O62
+3763,Hipernatremia,276
+3764,DGA ANTEPARTO,648
+3765,hiperprolactinemia parto,E22
+3766,metatarsalgia,M77
+3767,orquiectomía izq,0VT
+3768,caída,E88
+3769,HIV +,Z21
+3770,Historia de Fractura,Z87
+3771,hh,K44
+3772,SAHS SEVERO,E43
+3773,E.coli,B96
+3774,presentación inestable,M25
+3775,Retraso psicomotor,R41
+3776,ECO obstétrica,887
+3777,sondatge vesical,579
+3778,Extrasístoles ventriculares,I49
+3779,TAC craneal,B02
+3780,- Padres consanguíneos,Z84
+3781,Adenopatía,785
+3782,Infección de herida quirúrgica,998
+3783,incontinenciaurinaria,R32
+3784,Rendu-Osler,V86
+3785,Anexectomia bilateral,0UT
+3786,hipotiroidismo,244
+3787,HPP,O72
+3788,Hipertensión arterial -Insuficienta renal crónica,I12
+3789,Trombocitemia Esencial,996
+3790,Amniocentesi,751
+3791,ureterohidronefrosis izquierda,0TC
+3792,nebulizados,3E0
+3793,angiodisplasia,K55
+3794,hiperhomocisteinemia,R74
+3795,Incontinecia urinaria,R32
+3796,vasculopatía diabetica,250
+3797,nevus melanocítico,D22
+3798,IUU,09N
+3799,Hipotiroidismo PARTO,648
+3800,Insuficiència mitral,I34
+3801,epoc con bronquitis aguda,J20
+3802,hernia umbilical malla,K42
+3803,placenta previa hemorragia,641
+3804,hiperMg,R06
+3805,nefrectomia,Z90
+3806,AC x FA paroxística,I48
+3807,Grupo AB negativo,Z67
+3808,nefroureterectomía izquierda laparoscópica,0TT
+3809,pérdida de bienestar fetal,656
+3810,cardiomegalia,I51
+3811,Akin,807
+3812,o9912,N12
+3813,Rubeola : NEGATIVA,O98
+3814,Otittis media aguda,382
+3815,pancreatitis crónica,K85
+3816,nalga,10D
+3817,Deslliurament manual de placenta,10D
+3818,a.e.,662
+3819,Historia de Accidente vascular transitorio,Z86
+3820,Retinopatia proliferativa,H35
+3821,Hipotiroididmo part,O99
+3822,GS: B positivo,Z67
+3823,polipo endocervical,N84
+3824,misoprostol Aborto,10A
+3825,: ex fumador,Z87
+3826,Oligofrenia,F20
+3827,Alergia Paracetamol,Z88
+3828,celiaquia part,K90
+3829,EPI,614
+3830,ca in situ,M54
+3831,mastectomía izquierda,0HT
+3832,colpoplastia anteriro,705
+3833,hta IRC 5,N18
+3834,gastritis crónica antral,K29
+3835,gemelar monocorial - biamniótica,O30
+3836,esplenectomía,Z90
+3837,: A positivo,Z67
+3838,Polipo endometrial,0UB
+3839,alergia al Nolotil,V14
+3840,obesidad part,649
+3841,Barrett,K22
+3842,Celulitis eii,L03
+3843,Plastia anterior fascial,0JQ
+3844,bacteremia,R78
+3845,Eco 2t,BY4
+3846,Hipovitaminosis B12.,266
+3847,EPIDIDIMITIS IZQUIERDA,D29
+3848,sepsis,038
+3849,Gestación gemelar anteparto,651
+3850,Asma part,493
+3851,RMN cerebro,889
+3852,Tabaquismo,F17
+3853,dolor abdominal crónico,338
+3854,strip grado II,O70
+3855,Tietze,M94
+3856,tto,3E0
+3857,furosemida,3E0
+3858,depresion parto,648
+3859,DESVIACIÓN SEPTAL,J34
+3860,tumorectomía mama der,0HB
+3861,tumorectomía,852
+3862,TC de adbomen,BW2
+3863,Espondilolistesis,M43
+3864,Desnutrición protéico-calórica,E44
+3865,Historia de adenocarcinoma gástrico,Z85
+3866,Infección vía urinaria,N39
+3867,VHC part,B18
+3868,Rpm,O42
+3869,Depresión rn,P28
+3870,Hipotiroidismo,244
+3871,HTA irc 6,D64
+3872,ALERGIA sulfamidas,Z88
+3873,Historia de Hemitiroidectomía,Z86
+3874,miomas parto,218
+3875,Estat de gastrostomia,Z93
+3876,transversa anteparto,652
+3877,Vive sola.,Z60
+3878,estenosis L5-S1,M51
+3879,nefrectomía derecha,0TT
+3880,Insuficiència renal aguda,N17
+3881,Teratoma quístico maduro,908
+3882,Partos,735
+3883,Sdr. Del Tunel Carpiano,G56
+3884,Tiroiditis parto,O99
+3885,TAC toràcic,BW2
+3886,taponamiento nasal,2Y4
+3887,Anemia posparto,648
+3888,carcinoma no microcítico,801
+3889,domicilio,E84
+3890,DIU,0UH
+3891,itu parto,646
+3892,hipotiroidismo puerperio,E03
+3893,epoc infección respiratoria,J44
+3894,herida incisa cuero cabelludo,S01
+3895,cesárea rn,P03
+3896,demencia vascular,F01
+3897,síndrome ansioso depresivo parto,300
+3898,DTT bilateral,099
+3899,Inmunoglobulinas,991
+3900,Hemangiomas hepáticos,D18
+3901,Necrosis Avascular de cadera derecha,M87
+3902,ILE por Trisomía,O35
+3903,psoriasis guttata parto,O99
+3904,síndrome ansioso depresivo part,O99
+3905,migrañas,G43
+3906,Epilèpsia temporal,G40
+3907,resección recto,Z90
+3908,Insuficiencia venosa crónica,I87
+3909,Muguet oral,112
+3910,Endometriomas ováricos,N80
+3911,Pneumònia bacteriana,J13
+3912,PROLAPSO UTEROVAGINAL,N81
+3913,salpingooforectomía bilateral,Z90
+3914,HTA ice,D50
+3915,hta irc terminal,N18
+3916,DLP,E78
+3917,40+0 SEMANAS,Z3A
+3918,tit,09N
+3919,Quistes tiroideos,Q89
+3920,Biopsias vesicales,0TB
+3921,TIROIDITIS,E06
+3922,Grupo Rh madre: A+,Z67
+3923,colon irritable parto,K58
+3924,Canalización de via periférica,05H
+3925,pólipo endometrial.,0UB
+3926,Atelectásias,J98
+3927,Manchester,0JQ
+3928,Rinoconjuntivitis alérgica,H10
+3929,cesárea anterior,O34
+3930,Esplenectomía,Z90
+3931,Mc cAll,0UQ
+3932,intolerancia a la lactosa parto,E73
+3933,fi,09S
+3934,sachse,302
+3935,ibuprofeno,Z88
+3936,NEOPLASIA VESICAL cara laterla,C67
+3937,Fumadora parto,F12
+3938,RCTG NO TRANQUILIZADOR,O76
+3939,parto gemelos,651
+3940,O positiv,Z67
+3941,Bypass gástrico,443
+3942,ansiedad 3t,D25
+3943,CIN 2,622
+3944,Alérgica a sulfamidas,Z88
+3945,Cordón largo,O69
+3946,Vasa previa,O69
+3947,Alergia ácaros,Z91
+3948,Retard psicomotor,307
+3949,Histerctomia,0UT
+3950,REBA,V86
+3951,Ca cérvix,180
+3952,Scarf izquierdo,O00
+3953,"Grupo sanguíneo: A, Rh: NEGATIVO",Z67
+3954,Legrado endometrial,0UB
+3955,INSTILACIÓN PREOPERATORIA DE MMC,3E0
+3956,Desgarro II.,0KQ
+3957,Migraña parto,648
+3958,neumonías de repetición,Z87
+3959,vejiga neurogena,N31
+3960,Líquido teñido de meconio,O77
+3961,multiparidad anteparto,659
+3962,Gardnerella,B96
+3963,Klebsiela pneumoniae,041
+3964,Irritabilitat,R45
+3965,quistes paratubárico,N83
+3966,tac abdominopelvico,880
+3967,infeccion pstraumatica,519
+3968,RMN pélvica,889
+3969,anemia puerperal,O90
+3970,DM 2 parto,O24
+3971,Anemia parto,648
+3972,antibiótica,3E0
+3973,fisura anal part,O99
+3974,Preeclampsia part,O14
+3975,Ecografía transvaginal,BU4
+3976,RX ABDOMEN,881
+3977,Aborto completo,634
+3978,Cuerpo lúteo ovario izquierdo,N83
+3979,Perthes,732
+3980,MIOCARDIOPATÍA HIPERTRÓFICA,425
+3981,Alergia a AMOXICILINA,Z88
+3982,Fistula recto vaginal,619
+3983,gea,558
+3984,HIPERLIPIDÈMIES,E78
+3985,esplenomegalia,R16
+3986,arritmia fetal,O76
+3987,Eco ABD,BW4
+3988,ALERGIAS: Amoxicilina,Z88
+3989,: Obito fetal,V23
+3990,Apgar,4A1
+3991,Inhibicion de lactancia,O92
+3992,ALERGIAS: METAMIZOL,Z88
+3993,INFECCIÓN RESPIRATORIA AGUDA,519
+3994,Ex-enolismo severo,E43
+3995,Teratoma Ovarico Derecho,D27
+3996,Celestone IM,3E0
+3997,Asma 3t,J45
+3998,colocación de PAC,V55
+3999,32.5 semanas,Z3A
+4000,Epilepsia generalizada,345
+4001,HIPERACTIVIDAD DEL DETRUSOR,N32
+4002,Vitíligo parto,L80
+4003,Fumadora 3t,O99
+4004,Grupo sanguíneo: A,Z67
+4005,Gestación tubárica derecha,O00
+4006,protusión discal L4-L5,M51
+4007,Metástasis óseas,198
+4008,LTB,0UL
+4009,mioma,218
+4010,Cesárea ant,654
+4011,Síndrome ansioso-depresivo parto,F41
+4012,Linfadenectomía axilar,405
+4013,PTC rodilla derecha,S80
+4014,sordomudo,389
+4015,Artritis psoriásica,L40
+4016,fumadora 3t,O99
+4017,Biopsia Renal,552
+4018,Insuficia renal crónica,585
+4019,Lumbociatalgia,M54
+4020,Apendicectomia incidental,471
+4021,hta ice,D50
+4022,Fiebre puerperal,O86
+4023,Carcinoma tubular,801
+4024,Adenocarcinoma in situ,814
+4025,quiste sebáceo,L72
+4026,ILE por Trisomia 21,O35
+4027,Historia de COVID19,Z86
+4028,fibroadenoma,901
+4029,Anexectomía bilateral LAPAROSCOPIA,0UT
+4030,Leiomioma uterino intramural,D25
+4031,CIN 1 parto,N87
+4032,cistoprostatectomía,Z90
+4033,mtx pulmona,197
+4034,.Mellitus,E11
+4035,mastectomía bilateral,0HT
+4036,Agenesia renal derecha,N26
+4037,Desgarro de segundo grado,O70
+4038,Urticaria crónica parto,O99
+4039,Ingesta accidental de cáustico,T61
+4040,pna,590
+4041,CARCINOMA EPIDERMOIDE,807
+4042,anexectomía bilateral,0UT
+4043,"Grupo sanguíneo: O, rh: positivo",Z67
+4044,Estreñimiento parto,K59
+4045,INR lábil,790
+4046,Polisomnografia,BB4
+4047,Crisis comiciales generalizadas,G40
+4048,Estenosis canal lumbar,M48
+4049,GSRH O+.,Z67
+4050,35+6 SEMANAS,Z3A
+4051,DISCECTOMÍA L4,0SB
+4052,quirúrgica,E87
+4053,"Grupo sanguíneo O, Rh positivo",Z67
+4054,Vaginosis bacteriana,616
+4055,40 + 5 semanas,Z3A
+4056,anquiloglosia,Q38
+4057,vaginits parto,N76
+4058,"O, negativo",Z67
+4059,anemia parto,648
+4060,sd antifosfolipido,D68
+4061,Artropatia degenerativa,715
+4062,Neumonia COVID parto,U07
+4063,migrañas sin aura parto,G43
+4064,acromioplastia dreta,0RQ
+4065,mtx ganglio paraortico,196
+4066,insuf resp aguda,J96
+4067,Linfadenectomia axilar,405
+4068,obsesidad,F60
+4069,FACO + LIO,08R
+4070,Ex-Fumadora,Z87
+4071,Gastroenteritis,558
+4072,Síndrome de apnea del sueño,G47
+4073,macrosóma rn,O36
+4074,Insuficiencia Pancreatica,K86
+4075,BSGC pélvico,07B
+4076,reflux gastroesofàgic,K21
+4077,Piel atópìca,L20
+4078,gota,M10
+4079,ALERGIA A BETALACTÁMICOS,Z88
+4080,Extrasistolia Ventricular,I49
+4081,absces escrotal,BV4
+4082,Sinusitis maxilar bilateral,473
+4083,colangioRM,K83
+4084,parkinsonismo vascular,G21
+4085,hiportiroidismo parto,244
+4086,Encefalopatía hepática,K76
+4087,Kejlland,10S
+4088,antecedente de parto prematuro,O09
+4089,HTA Enfermedad renal crónica estadio IIIA,I12
+4090,sarcoidosis,D86
+4091,angiomas,912
+4092,tac ABD,BW2
+4093,sgb,O99
+4094,Macroglobulinemia de Waldestrom,C88
+4095,Hipotiroidismo,244
+4096,GS:A positivo,Z67
+4097,Hallux Valgus iquierdo,M20
+4098,antibioterpia,992
+4099,deficit factor VII parto,O99
+4100,40+4 sg,Z3A
+4101,endometritis aguda,N70
+4102,Hipertensión gestacional,O13
+4103,sincope,R55
+4104,LEIOMIOMA DE UTERO,D25
+4105,GSRH:O positiu,Z67
+4106,HBPM,Z79
+4107,desproporción pelvico fetal,O33
+4108,Candidiasis vaginal parto,B37
+4109,disfunción renal,N17
+4110,ALERGIAS: ESTREPTOMICINA,Z88
+4111,deficit Vit D parto,O99
+4112,MIOMA SUBSEROSO,218
+4113,Radiografía columna lumbar,BR0
+4114,Tabaquismo part,O99
+4115,Ileostomia,Z93
+4116,carcinoma de cérvix,180
+4117,Absceso de glándula de Bartholino,N75
+4118,ooforectomía izquierdo,Z90
+4119,Quistes hepaticos.,K76
+4120,Hipertensión irc,N18
+4121,Turbinoplastia,J34
+4122,ligadura,0UL
+4123,cor pulmonale,416
+4124,Sèpsia greu,995
+4125,Hipertiroidismo part,D68
+4126,Febrícula,R50
+4127,canalitza via perifèrica,05H
+4128,PRostatectomia,Z90
+4129,Gestacion ectópica tubárica,O00
+4130,artrosis,715
+4131,Etilismo,F10
+4132,Hipercalciuria,R82
+4133,faringoamigdalitis bacteriana,J03
+4134,discectomía l5-s1,M51
+4135,mtx pulmonar bilateral,C78
+4136,cardiopatia isquemica,I25
+4137,absceso tuboovárico derecho,N70
+4138,BCBA,V91
+4139,antro,R11
+4140,Colangio - RMN,BW2
+4141,ATB,3E0
+4142,Soplo,E28
+4143,Déficit Vit D parto,O99
+4144,Grupo sanguineo materno: A Rh: positivo,Z67
+4145,atonia uterino pp,O72
+4146,Sobreinfección respiratoria,519
+4147,polipectomía endometrial,0UB
+4148,HIPERLIPIDEMIA,E78
+4149,Diverticulosis Colónica,K57
+4150,sop parto,E03
+4151,npt,3E0
+4152,Antibioterapia endovenosa,3E0
+4153,Trasplante cardíaco,T86
+4154,Infección crónica por VHC,070
+4155,atrofia pancreas,K86
+4156,Historia de meninigitis,Z86
+4157,HIPERTROFIA DE LAS AMIGDALAS,J35
+4158,ha Ca endometrio,C54
+4159,BRI,426
+4160,Historia de QMT,Z92
+4161,Se extrae coágulos,10D
+4162,IMC: 37.,Z68
+4163,dispepsia,K30
+4164,Herpes genital part,A60
+4165,40 +2,Z3A
+4166,Alérgica a AAS,Z88
+4167,rotura artificial membranas,109
+4168,7 sem,Z3A
+4169,miom asubseroso,D25
+4170,alergia nolotil,V14
+4171,rmn cadera,BQ0
+4172,TABAQUISMO,F17
+4173,Alergia a Clindamicina,V14
+4174,agorafobia,F40
+4175,macroglòssia,Q18
+4176,alergia a ibuprofeno,Z88
+4177,HIPERTESIÓN ARTERIAL,401
+4178,Trasplante bipulmonar,T86
+4179,Cefalea tensional,G44
+4180,migrañas sin aura,G43
+4181,Talasemia part,D56
+4182,Claudicación intermitente,I70
+4183,colocación de Port-a-Cath,860
+4184,desgarro tipo I.,756
+4185,Sagnat postamigdalectomia,998
+4186,trastorno extrapiramidal,G25
+4187,Accidente laboral,E92
+4188,litiasis vesical,N21
+4189,DOBLE SALPINGUECTOMÍA LAPAROSCOPIA,0UT
+4190,Ectima gangrenoso,L88
+4191,Desgarro III b,O70
+4192,crisis comicial,G40
+4193,Carcinoma Ductal infiltrante de mama derecha,C50
+4194,TumorECTOMIA mama derecha,0HB
+4195,Migraña part,D68
+4196,cytotec,3E0
+4197,biopsia ganglio,401
+4198,Historia neo renal,Z85
+4199,anemia fanconi,285
+4200,Macroglòssia,Q18
+4201,retencion placenta,O73
+4202,condilomas part,O98
+4203,inhibición de lactancia,O92
+4204,intertrigo candidiásico,B37
+4205,Gemelar Bicorial Biamniótica,O30
+4206,DÉFICIT ÁCIDO FÓLICO,E53
+4207,fuamdora,305
+4208,14 sem,R29
+4209,hipoTiroidismo part,648
+4210,Tiroidectomía,064
+4211,DA lap,0UT
+4212,MALADAPTACIÓN PULMONAR rn,P22
+4213,déficit leve de factor IX,D67
+4214,AL.LÈRGIES Ibuprofe,Z88
+4215,ictus,V12
+4216,dialisis,Z99
+4217,CEFALEA TENSIONAL,G44
+4218,AMC: penicilina,3E0
+4219,endometrioma Ovario D,N80
+4220,Fibrosis Quística,E84
+4221,paracetamol,3E0
+4222,cardiopatia HTA irc,I50
+4223,bronquitis aguda VRS positiva,J21
+4224,Extrasístoles,427
+4225,HTA irc 2,I12
+4226,Hèrnia de hiat,K44
+4227,BSGC derecho,0UT
+4228,AE,O63
+4229,Colporrafia anterior,705
+4230,Legrado obst,690
+4231,Osteopènia,733
+4232,Ex-fumador,Z87
+4233,Blefaroplastia bilateral,Z90
+4234,nevus,F10
+4235,Ansiedad / depresión,F41
+4236,Debilitat,R41
+4237,Hipertensión Insuficiencia cardíaca,I11
+4238,Síndrome de ovario poliquístico,E28
+4239,ECO TRANSVAGINAL,BU4
+4240,pna 3t,N10
+4241,metástasis ganglio axilar,196
+4242,LUGAR,Y92
+4243,COVID-19 negativos,Z20
+4244,mastoplastia de aumento,Z98
+4245,"A , Rh: Negativo",Z67
+4246,L81.5,R80
+4247,Grupo sanguíneo: A Rh positivo.,Z67
+4248,Alergias a Ibuprofeno,Z88
+4249,ansietat,F41
+4250,40+2,Z3A
+4251,Mastectomía de mama izquierda,854
+4252,Insulina,Z79
+4253,Bloqueo de rama izquierda,I44
+4254,Exantema,R21
+4255,Historia de Covid,Z86
+4256,Polipo endocervical,N84
+4257,hipotiroidismo pregestacional,O99
+4258,electrocardiograma,4A0
+4259,Taquicardia supraventricular,I47
+4260,sobrehidratación,E86
+4261,"Hemorràgia retinal, ull esquerre",H35
+4262,Oseltamivir,992
+4263,Adenocarcinoma endometrial de tipo endometrioide,838
+4264,Linfadenectomía pélvica derecha,405
+4265,HIPOTIR PARTO,D25
+4266,trastorno ansioso-depresivo,F41
+4267,cuadro adherencial,0DN
+4268,dinamica uterina,661
+4269,cuerpo extraño en faringe,T17
+4270,Trombocitopenia rn,287
+4271,Hipertrofia prostatica,N40
+4272,ha neoplasia de mama,C50
+4273,trombopenia parto,D69
+4274,33+2 semanas,Z3A
+4275,legrado Aborto,10D
+4276,linfadenectomía axilar derecha,07T
+4277,Alérgica a Nolotil,Z88
+4278,parada cardiorespiratoria,I46
+4279,Salbutamol,3E0
+4280,ESCOLIOSIS,737
+4281,Neoplasia epiglotis,848
+4282,inf resp,09N
+4283,alcohol parto,O99
+4284,Ecografía 3t gemelos,BY4
+4285,Carcinoma lobulillar in situ,852
+4286,infeccion herida cesárea,O86
+4287,Deshidratación hipernatremica,E86
+4288,EXPANSOR MAMA IZQUIERDA,0HH
+4289,axilares,196
+4290,sintrom,Z79
+4291,strip grado I,0HQ
+4292,ACXFA,I48
+4293,Radiografia de tórax,BW0
+4294,Neuralgia del trigémino,G50
+4295,hta irc 5,N18
+4296,Anexohisterectomía,Z90
+4297,sop,E28
+4298,acidosi,E87
+4299,bicorial/biamniótico,O30
+4300,ciprofloxacina,3E0
+4301,incontinencia urinaria,788
+4302,túnel carpiano bilateral,G56
+4303,Hipertoroidismo,L68
+4304,candidas parto,Q21
+4305,Fibrosis pulmonar,J84
+4306,KLIPPEL TRENAUNAY,A79
+4307,obesidad morbida,278
+4308,adenocarcinoma in situ,814
+4309,colitis ulcerosa parto,648
+4310,perforación vesical,K82
+4311,Biopsia esófago proximal,0DB
+4312,Diabetes mal controlada,250
+4313,carcinoma vulvar,D07
+4314,Flutter auricular,I48
+4315,N18.30,Z3A
+4316,Gripe A,J10
+4317,Clopidrogrel,Z79
+4318,prótesis mamaria bilateral,Z96
+4319,HTA irc 6,D64
+4320,HTA irc icc,C34
+4321,adenocarcinoma de endometrio,C54
+4322,ovario poliquístico parto,O99
+4323,GSRh: O (+),Z67
+4324,seroma de herida quirúrgica,T81
+4325,Stafilococo aureus MRSA,B95
+4326,Traqueostomia,V44
+4327,sinusopatía crónica maxilar,J32
+4328,FA paroxística,I48
+4329,hta icc,I50
+4330,Anemia ferropénica parto,D50
+4331,Adenoma tiroide,227
+4332,hidrocele derecho,603
+4333,eventracio,536
+4334,Prolpaso uterino Cistocele,618
+4335,serumteràpia,991
+4336,ALERGIAS: AAS,Z88
+4337,Rubeola no inmune,D64
+4338,RTU VEJIGA,Z90
+4339,metrorragia postmenopáusica,627
+4340,Ferinjet,A37
+4341,Registro patológico fetal parto,659
+4342,Apendicectomia laparoscópica,0DT
+4343,CESAREA ant,654
+4344,Macrosomía part,O36
+4345,HoLEP,0VB
+4346,piuria,R82
+4347,hemorroides,K64
+4348,Oxigeno,939
+4349,INFECCIÓN BRONQUIAL,466
+4350,FÒBIA,F40
+4351,HIPOPLASIA MAXILAR,M26
+4352,40+5 semana,Z3A
+4353,WPW,09N
+4354,hta irc icc,C34
+4355,ecocardiografía,887
+4356,induccción,3E0
+4357,cefalea,R51
+4358,Extracción manual placenta,10D
+4359,Migrañas sin aura parto,G43
+4360,40 +2 sem,Z3A
+4361,ASTIGMATISMO,H52
+4362,neuropatia diabetica,E11
+4363,antiepilepticos,G40
+4364,Trastorono de memoria,R41
+4365,21+3 semanas,Z3A
+4366,gestación gemelar,651
+4367,Adenocarcinoma de endometrio,C54
+4368,hepatitis alcóholica aguda,K70
+4369,absceso pulmon,I27
+4370,Celiaquia part,K90
+4371,gammaglobulina anti-D,3E0
+4372,cortis,992
+4373,hiperPTH secundario,E21
+4374,Colon irritable parto,K58
+4375,Cistoadenoma seroso de ovario bilateral,N83
+4376,Histerectomía total abd,0UT
+4377,esclerosis múltiple parto,G35
+4378,TVP derecha,V43
+4379,obesidad parto,278
+4380,CIV,Q21
+4381,colgajo boca,BW2
+4382,hematoquecia,K92
+4383,GCP,645
+4384,HTA irc 6,D64
+4385,Alergia acaros,Z91
+4386,eco abd,BW4
+4387,Grupo sanguíneo:O RH Negativo,Z67
+4388,Madre ca endometrio,C54
+4389,HISTERECTOMÍA VAGINAL,0UT
+4390,varices pélvicas,I86
+4391,rituximab,3E0
+4392,Ecocardiografías,887
+4393,Sonda nasogástrica,0D9
+4394,Oh,305
+4395,: O Positivo,Z67
+4396,Hallux valgus,M20
+4397,Absceso de Bartholino derecho,N75
+4398,Dolor epigàstric,R10
+4399,Haemophilus,J14
+4400,HTA irc,I12
+4401,Retencion placentaria,O73
+4402,neutropenia ciclica,288
+4403,caida casual,W19
+4404,biopsia cervix,0UB
+4405,Dolor FID,M79
+4406,Grupo sanguíneo materno: A positivo,Z67
+4407,Evisceración de laparotomía,T81
+4408,Riesgo de pérdida de bienestar fetal,O36
+4409,cistectomía radical laparoscópico,0TT
+4410,induccion,3E0
+4411,Revision Manual de cavidad,0UJ
+4412,alergia a varidasa,V14
+4413,Prematuro 1500,P07
+4414,Devolvulación endoscópica,0D1
+4415,: O POSITIVO,Z67
+4416,pesario vaginal,2Y4
+4417,Taquicardia sinusal,427
+4418,Ecografia de tórax,887
+4419,Desgarro perineal 3 grado,O70
+4420,anexectomía bilateral laparoscopica,0UT
+4421,quiste ovario,620
+4422,odinogafia,R13
+4423,ATRESIA ESOFÁGICA,750
+4424,LA meconial,O77
+4425,27+2 semanas,Z3A
+4426,cuerpo extraño esofagico,0DC
+4427,ECO via urinaria,BT4
+4428,hernia epigástrica malla,K43
+4429,Desgarro perineal Iº.,O70
+4430,retirada de prótesis,0UP
+4431,37+5 semanas,Z3A
+4432,Celiaquía parto,K90
+4433,Pneumotórax,J93
+4434,ex enol,F10
+4435,ANEXECTOMIA BILATERAL POR LAPAROSCOPIA,0UT
+4436,40 +0 semanas,Z3A
+4437,trastorno adaptativo ansioso,F43
+4438,miopía parto,H52
+4439,bypass aorto-coronario,V45
+4440,I67.6,Z87
+4441,historia iam,412
+4442,Desarrollo psicomotor,R45
+4443,esplenectomia,Z90
+4444,Urticaria crónica,L50
+4445,atrocentesis rodilla izquierda,S80
+4446,Desgarro vulvar,0UQ
+4447,Migraña parto,648
+4448,Hipotiroidismo part,648
+4449,Cesárea iterativa,O34
+4450,40+3,Z3A
+4451,plaquetas,302
+4452,hipoglucemia,251
+4453,Historia de quimioterápico,Z92
+4454,Hashimoto part,O99
+4455,henria inguinal izquierda,K40
+4456,Hipotiroismo parto,O99
+4457,Diabetes hiperglicemia,790
+4458,ECOGRAFIA ABDOMINAL/RENAL,BW4
+4459,epilepsia parto,G40
+4460,ferinject,992
+4461,Dolor lumbar,M54
+4462,NEOPLASIA vejiga,C67
+4463,ascitis neo,R18
+4464,HISTERECTOMÍA total abd,0UT
+4465,31+1 semanas,Z3A
+4466,CISTOPROSTATECTOMÍA RADICAL lap,0VT
+4467,34+2 semanas,Z3A
+4468,puncion dural posparto,349
+4469,Cirrosis hepática,K74
+4470,Endoscopia digestiva alta,K92
+4471,Historia de coronavirus,Z86
+4472,transtorno alimentario,F50
+4473,Miocardiopatía dilatada isquémica,I42
+4474,cesárea ant,654
+4475,Historia de Trombosis,V12
+4476,Z plastia,868
+4477,Tumoracion renal derecha,239
+4478,Antibioterpia,992
+4479,Radiografia de rodillas,BQ0
+4480,acidosis metabolica,E87
+4481,enolismo crónico,F10
+4482,oxigenoterapia domiciliaria,Z99
+4483,diarrea,R19
+4484,Migraña sin aura parto,G43
+4485,alfa talasemia,282
+4486,ECO abdomen,BW4
+4487,Quistes corticales renales,N28
+4488,bronquitis cronica,J42
+4489,ex alcoholica,F10
+4490,port a cath,E87
+4491,Deficit de Proteina S,O99
+4492,nefropatía lúpica,250
+4493,DEPRESIÓN,311
+4494,Gardenerella vaginales,041
+4495,UCE,174
+4496,lupus eritematoso,L93
+4497,Crisis hipertensiva,I16
+4498,Hermana ca mama,Z80
+4499,Ecografía reno-vesical,BT4
+4500,Bronquièctasi,J47
+4501,lipoma en antebrazo izquierdo,S50
+4502,colecistectomía,V12
+4503,Hepatitis C crònica,B18
+4504,EMO,4A0
+4505,ERC hta,N18
+4506,sanguíneo: 0+,Z67
+4507,ECO obs,887
+4508,deficit proteina s parto,O99
+4509,Alergias a Ciprofloxacino,Z88
+4510,Robot,8E0
+4511,enf alzehimer,F02
+4512,adenoma ciego,814
+4513,litiasis vesicales,N21
+4514,IUM,788
+4515,inyección higado,3E0
+4516,leucoma izq,H17
+4517,Tumorectomía MAMA DERECHA,0HB
+4518,Sobrecarga hídrica,E87
+4519,pielonefritis aguda,N10
+4520,dorsalgía,M54
+4521,Bacterièmia,R78
+4522,LES parto,O99
+4523,ALERGIAS: AINEs,Z88
+4524,Inserción velamentosa de cordon,O43
+4525,VRS,079
+4526,G24.8,Z3A
+4527,SOP parto,E03
+4528,vacunación triple vírica,B08
+4529,Hemiparèsia dreta,G81
+4530,Desgarro vulvar,0UQ
+4531,Desgarro perineal I,O70
+4532,NEOPLASIA DE MAMA DERECHA,C50
+4533,Nebulizaciones,3E0
+4534,vértigos,R42
+4535,Polihidramnios leve,O40
+4536,Salpingectomia bilateral,0UT
+4537,41+1 SG,Z3A
+4538,ureterohidronefrosis,591
+4539,Artrosi de genoll,M16
+4540,hernia inguinal bilateral,550
+4541,migrañas parto,346
+4542,Dismorfia septal,470
+4543,ALÉRGICA A AAS,Z88
+4544,Tabaco 2t,O99
+4545,linfadenectomia paraortica,405
+4546,Oxitocina,3E0
+4547,Cardioversió elèctrica,5A2
+4548,Tumoración ovárica izquierda,D27
+4549,Enfermedad renal crónica - Hipertensión arterial,I12
+4550,Hipotiroidismo quirúrgico parto,O99
+4551,ENTEROVIRUS,079
+4552,Sinus pilonidal,L05
+4553,Tumorectomía mama derecha,0HB
+4554,herida de labio,0UQ
+4555,ureteroscopia izq,0TJ
+4556,sindrome derpesivo part,O99
+4557,Alergia a PLV,Z91
+4558,Grupo sanguíneo materno 0 positivo,Z67
+4559,UCe,174
+4560,adenopaties laterocervicals,R59
+4561,Diabetes gestacional.,O24
+4562,FRACTURA SUBTROCANTEREA FEMUR DERECHO,S72
+4563,CIN I,N87
+4564,factor,I48
+4565,hiperhomocistinemia,R74
+4566,Punción dural posparto,349
+4567,Mioma uterino,218
+4568,etmoidectomia bilateral,09B
+4569,Hipotiroidismo Tiroidectomía PARTO,E89
+4570,ventosa fallida,O66
+4571,sedación,992
+4572,GRUPO SANGUINEO A POSITIVO,Z67
+4573,shock séptico 3,A41
+4574,Leiomiomas,889
+4575,Bronquitis aguda parainfluenza,J20
+4576,bronquiolitis aguda VRS positiva,J21
+4577,Hábito enólico,F10
+4578,amo,07D
+4579,Ecografía renovesical,BT4
+4580,Bronquitis aguda,J20
+4581,síndrome de abstinencia,F10
+4582,Historia de QT,Z87
+4583,HISTERECTOMÍA abdominal RADICAL,0UT
+4584,herniorrafia epigástrica,K43
+4585,BAL,Y93
+4586,Cesarea ant anteparto,654
+4587,renal parto,646
+4588,stent coronario,Z95
+4589,Hipotiroidismo partp,244
+4590,hematíes,285
+4591,Abceso periamigdalino derecho,J36
+4592,inducción,3E0
+4593,Desgarro I:,O70
+4594,obesidad part,649
+4595,cannabis part,F12
+4596,GS materno: B+,Z67
+4597,Ecografía uter,BU4
+4598,BLEE,V09
+4599,gemelar Monocorial - Biamniótico,O30
+4600,fibrosis mama derecha,N60
+4601,ÚTERO METROPÁTICO,626
+4602,Bicorial/Biamniótica,O30
+4603,ENFERMEDAD PULMONAR INTERSTICIAL DIFUSA,J84
+4604,Heces con sangre,R31
+4605,vive en residencia,Z59
+4606,Hipotiroidismo 3t,D64
+4607,maladaptación pulmonar,P22
+4608,VÉRTIGOS,R42
+4609,TC ABDOMINAL,BW2
+4610,RM HEPÁTICA,K74
+4611,Hipoacusia neurosensorial,H90
+4612,incompatibilidad rh,O36
+4613,PREECLAMPSIA,O14
+4614,Psoriasis invertida,L40
+4615,40 +3,Z3A
+4616,Fractura pertrocantérea cadera derecha,S72
+4617,demencia,290
+4618,legrado obstétrico,690
+4619,Historia de Meninguitis,Z86
+4620,itus de repetición,Z87
+4621,Insulinoterapia,3E0
+4622,hipertensión arterial renovascular,I15
+4623,esplenectomía laparoscópica,07T
+4624,protesis de rodilla,Z96
+4625,talassemia minor part,O99
+4626,nefroureterectomía izquierda laparoscopica,0TT
+4627,TRASTORNO DEPRESIVO MAYOR RECIDIVANTE,F33
+4628,Preeclampsia grave,O14
+4629,enol leve,S06
+4630,quistectomía ovario derecho lap,0UB
+4631,Leucèmia limfoide aguda en recaiguda,204
+4632,sd metabolica,E88
+4633,vhb parto,O98
+4634,ELONGACION HIPERTROFICA DEL CERVIX,N88
+4635,gastrostomia,0D1
+4636,Ca. de mama izquierda,C50
+4637,doble lesión mitral,I08
+4638,Leucoaraiosis,H35
+4639,Hipertrigliceridemia,272
+4640,sgb rn,Z20
+4641,oxiuros,09N
+4642,Encefalopatia,348
+4643,puncion accidental qx,998
+4644,mastectomia derecha,854
+4645,nefrostomías bilaterales,0T9
+4646,coronariografía 2,4A0
+4647,pares separats,G82
+4648,Gastritis,K29
+4649,Sd. Lynch,Z15
+4650,CI crónica,R05
+4651,Covid Parto,O60
+4652,Nódulo mamario,241
+4653,V14.6,Z88
+4654,Estenosi traqueal congenita,Q32
+4655,Colestasis,272
+4656,refluo gastroesofágico,K21
+4657,excision piel,L85
+4658,Claritromicina,992
+4659,Artropatía degenerativa generalizada,715
+4660,Hiperparatiroidismo primario,E21
+4661,catéter,E87
+4662,ondansetrón,3E0
+4663,protesis mama,E87
+4664,inestabilidad emocional,R26
+4665,Alergia NOLOTIL,V14
+4666,Hernia de hiato parto,K44
+4667,Salpinguectomia Derecha,0UT
+4668,Enolismo,F10
+4669,stent convencional,V45
+4670,estenosis subglótica,Q31
+4671,Colposacropexia,707
+4672,Amoxicilina,992
+4673,Insuficiència cardíaca,I50
+4674,Neoplasia mama izquierda,174
+4675,hemorroidectomía,K64
+4676,displasia renal,Q61
+4677,Hidrops vesicular,603
+4678,Anexectomía bilateral por laparoscopia,0UT
+4679,Lobectomía,147
+4680,flebitis historia,Z86
+4681,hipertrofia adenoidea,J35
+4682,Grupo A POSITIVO,Z67
+4683,onfalitis neonatal,P38
+4684,GASTROSTOMIA,0D1
+4685,evacuacion hematoma subdural,S06
+4686,Infecciones de orina de repetición,Z87
+4687,Empeoramiento de función renal,N17
+4688,Prótesis rodilla derecha,Z96
+4689,agenèsia renal,Q60
+4690,Lumbartrosis,M47
+4691,GSRH A positivo,Z67
+4692,DOBLE ANEXECTOMIA,07B
+4693,problemática social,Z63
+4694,Esteatosis,571
+4695,Ecografía torácica,BH4
+4696,fumadora,305
+4697,miocardiopatía,I42
+4698,Nefroureterectomía izquierda,Z93
+4699,Betametasona im,3E0
+4700,alteración de la memoria,R41
+4701,plaquetopenia,D69
+4702,GsRh O positivo,Z67
+4703,Absces coll,Y92
+4704,saf,327
+4705,Escoliosis part,M41
+4706,delirium,F22
+4707,hirschprung,Q43
+4708,Epilepsia vascular,G21
+4709,TC cerebral,B02
+4710,Pesario,0UH
+4711,Gea gastro-enteritis aguda,558
+4712,Neumonia,486
+4713,Mastectomía izquierda,0HT
+4714,NST sospecho,T76
+4715,Flegmó dentari,522
+4716,Ferropenia,275
+4717,intolerancia gluten parto,O99
+4718,Inhibición lactancia,O92
+4719,CIERRE DE PARED ABDOMINAL,2W6
+4720,SINUSITIS CRÒNICA,J32
+4721,Artritis reumatoide parto,M06
+4722,Fractura pertrocantérea fémur izquierdo,S72
+4723,Insuficiencia venosa periférica,459
+4724,AINEs,E93
+4725,transtorno ansioso depresivo part,O99
+4726,Globo vesical,788
+4727,Status convulsivo,R56
+4728,tromboembolismo pulmonar,I26
+4729,41 semanas cumplidas,O48
+4730,COLOCACIÓN DE DOBLE J IZQUIERDO,0T9
+4731,Artrosis de manos,M19
+4732,"Calazi, parpella inferior esquerra",L02
+4733,Alzeheimer,F02
+4734,Metrorragia postmenopausica,627
+4735,hernia discal,M51
+4736,Osteoporosis,M81
+4737,doble j bilateral,0T9
+4738,EV,I49
+4739,Pielonefritis aguda rn,P39
+4740,candida pell,B37
+4741,Derrame pleural,J90
+4742,39+5 semanas,Z3A
+4743,Doble uréter,Q62
+4744,Biopsia duodenal,441
+4745,Hipercolesterolèmia pura,E78
+4746,broncodilatadores,939
+4747,acne,L70
+4748,V15.51,Z91
+4749,hipotiroidismo parto,648
+4750,ANEXECTOMÍA IZQUIERDA,0UT
+4751,Reacción anafiláctica,T80
+4752,celiaquia,K90
+4753,hipertrigliceridèmia,272
+4754,alérgico a penicilina,Z88
+4755,PARADA CARDIACA,427
+4756,coletasis parto,K83
+4757,pódalica rn,10D
+4758,Hashimoto parto,O99
+4759,Pólipo endometrial,0UB
+4760,ecocardiografía transtorácica,B24
+4761,antibiotica,3E0
+4762,Historia de quemadura,Z87
+4763,Raquitismo,R23
+4764,quiste hepático,K76
+4765,Anemia feropénica,D50
+4766,amputación abdómino-perineal,2W3
+4767,bolsa rota pretérmino,O42
+4768,41 semanas rn,Z3A
+4769,Miopía parto,H52
+4770,HISTERECTOMÍA total,0UT
+4771,Alergia a la Penicilina,V14
+4772,Hemocultivo,790
+4773,perdida fuerza,R63
+4774,hipotiroidismo parto,648
+4775,Bradicardia,R00
+4776,linfadenectomia axilar,405
+4777,Carcinoma intraductal,850
+4778,Hiperhidrosis palmo-plantar,L74
+4779,anemia ferropénica 2t,D50
+4780,QUISTECTOMÍA OVÁRICA DERECHA lap,0UB
+4781,ALERGIAS METAMIZOL,Z88
+4782,LLC -B,982
+4783,Asma part,493
+4784,CARCINOMA DUCTAL IN SITU DE MAMA DERECHA,C50
+4785,Linfadenectomia iliaca,405
+4786,exenteración,R18
+4787,leiomiosarcoma,C55
+4788,GS: AB Rh positivo,Z67
+4789,anticoagulación,V58
+4790,exantema vírico,R21
+4791,Leucemia linfocítica crónica,C91
+4792,sueroterapia endovenosa,991
+4793,Prótesis total de rodilla derecha,Z96
+4794,Hernia inguinal derecha,0YU
+4795,bordetella pertussis,A37
+4796,registro cardiotocográfico sospecho,659
+4797,Desproporción pelvico-fetal,O33
+4798,Neurofibromatosis,Q85
+4799,Ureterohidronefrosis renal litiasis,592
+4800,ecografía obs,887
+4801,Trastorno ansioso-depresivo,F41
+4802,dpf,660
+4803,itu E. Coli,B96
+4804,Historia de TUBERCULOSIS PULMONAR,Z86
+4805,HISTERECTOMIA VAGINAL,0UT
+4806,PODÁLICA,O32
+4807,Anemia ferropéncia parto,D50
+4808,Trastorno límite de personalidad,F60
+4809,taquimiocardiopatía,A43
+4810,Celestone,3E0
+4811,Rinovirus,B34
+4812,fumadora anteparto,649
+4813,pancolitis ulcerosa,K51
+4814,síndrome ansioso depresivo part,O99
+4815,Meningioma,953
+4816,infecció del tracte urinari,N39
+4817,Desproporción Pélvico Cefálica,O33
+4818,esquizofrenia desorganizada,F20
+4819,uretroscopia,0T9
+4820,Cesarea anterior,O34
+4821,Ecografia transvaginal,BU4
+4822,: A positiu,Z67
+4823,exanguinotransfusión,E87
+4824,Fibromiàlgia,M79
+4825,varón,V27
+4826,Nòdul suprarrenal,227
+4827,MENISCectomia IZQUIERDA,0SB
+4828,mioma intramural parto,D25
+4829,Pródromos de parto,655
+4830,Incontinencia urinaria,788
+4831,Anexectomia derecha lap,0UT
+4832,Ovario poliquístico,256
+4833,Edemas en miembros inferiores,R60
+4834,mastectomía,854
+4835,Neurofibromatosis tipo II,Q85
+4836,Angio TaC torax,BW2
+4837,hiperaldosteronismo,E26
+4838,EcoABD,887
+4839,Obesitat morbida part,278
+4840,ECO ABDOMINAL,BW4
+4841,cistoscopia,0TJ
+4842,febril qx,R50
+4843,CARCINOMA INTRADUCTAL,850
+4844,Prematuridad 1000,P07
+4845,Ruptura prematura de membranas 2,O42
+4846,dolor toracico atipico,R07
+4847,Bipolar,F31
+4848,LLOC,E84
+4849,hemofilia A grave,D66
+4850,OTITIS MEDIA CRONICA SUPURADA,H65
+4851,Audiometria,F13
+4852,Procidencia de mano,O32
+4853,HIJO DE MADRE CON DIABETES GESTACIONAL,P70
+4854,44020,I70
+4855,Demencia por Cuerpos de Lewy,F02
+4856,Parálisis facial izquierda,G51
+4857,cesárea ant,654
+4858,Poliartrosis,M15
+4859,Historia de fracturas,Z87
+4860,MIOMECTOMIAS,0UB
+4861,GS: AB Rh:POSITIVO,Z67
+4862,insuficiencia mitral parto,O99
+4863,SALPINGECTOMÍA IZQUIERDA lap,0UT
+4864,adherencia intestinal,568
+4865,sALPINGUECTOMIA bilateral,0UT
+4866,covid Negatiu,Z20
+4867,Enfermedad carotídea,I72
+4868,41+1 sg,Z3A
+4869,ITU 2t,O23
+4870,hemiparèsia,G81
+4871,Páncreas ectópico,C25
+4872,hipotensión,I95
+4873,valvulopatía mitral,I08
+4874,gastrostomia,0D1
+4875,ILE por Trisomia 21,O35
+4876,Multípara añosa,O09
+4877,migraña parto,648
+4878,654.23,O26
+4879,quemadura 3 muslo izquierdo,T24
+4880,Ansioso depresivo,300
+4881,desgarro de I grado,756
+4882,miomectomía laparoscópica,0UB
+4883,Asma parto,648
+4884,acxfa,I48
+4885,extrasistoles supraventriculares,I49
+4886,HT,0UT
+4887,LITIASIS URETERAL PROXIMAL IZQUIERDA,0TC
+4888,Episiotomia,0W8
+4889,Hiportiroidismo parto,244
+4890,: B positivo,Z67
+4891,múltiples ITUs,659
+4892,migraña PART,D68
+4893,lupus eritematoso discoide parto,O99
+4894,Silla turca vacía,Z99
+4895,Ansioso-depresivo,F41
+4896,cefalea holocraneal,784
+4897,Hipertrofia benigna de prostata,600
+4898,Desbridamiento pierna derecha,S80
+4899,angiomiolipomas,912
+4900,RTU-PRÓSTATA,0VB
+4901,Pielonefritis obstructiva,N11
+4902,HTDA,F90
+4903,rx torax,BW0
+4904,40 .sem,O48
+4905,Alergia a ibuprofeno,Z88
+4906,linfadenectomía axilar izquierda,07T
+4907,Ecografías obs,887
+4908,efecto tardio mielitis viral,A52
+4909,Disforia de género,F64
+4910,oxitócina,3E0
+4911,cesarea,10D
+4912,CARCINOMA DUCTAL IN SITU,850
+4913,Dolor neoplasia,338
+4914,Incontinente urinaria,788
+4915,rpbf,656
+4916,esteatohepatitis,K76
+4917,Fibrilacion auricular,I48
+4918,POLIPO fosa nasal,471
+4919,Alergia PRIMPERAM,Z88
+4920,tumor maligno,C7A
+4921,Neoplasia de endometrio,C54
+4922,colecistectomíalaparoscópica,542
+4923,ca mama bialteral,C50
+4924,íleo paralítico postquirurgico,K91
+4925,Ureteroscopia,0TJ
+4926,Ecografia trasfontanelar,887
+4927,Hematoquecia,K92
+4928,Cesarea rn,P03
+4929,antibioterápia,3E0
+4930,DMNI,E11
+4931,BRAQUITERAPIA,3E0
+4932,AMENAZA DE ABORTO,O20
+4933,Enfermedad de Méniere,H81
+4934,túnel carpiano bilateral,G56
+4935,Endometriosis intestinal,617
+4936,hipercolesterolemia parto,E78
+4937,Rubeola NO INMUNE,D64
+4938,Insuficiencia renal crónica leve,585
+4939,Zika part,A92
+4940,expulsivo prolongado,O63
+4941,alergia a ácaros,Z91
+4942,Cadidiasis esofágica,T28
+4943,Hermana Ca. de mama,Z80
+4944,desgarro grado 1º,O70
+4945,absceso de mama,N61
+4946,Ansioso,300
+4947,Degeneración macular asociada a la edad,H35
+4948,O negatiu,Z67
+4949,rebuig de l'aliment,Z91
+4950,ex Tabaquismo,Z87
+4951,enfermedad de alzheimer,G30
+4952,LINFADENECTOMÍA PÉLVICA,405
+4953,trombopenia parto,D69
+4954,Desgarro parauretral,O71
+4955,HPT,Z94
+4956,desproporción pélvico fetal,O33
+4957,LINFADENECTOMÍA AXILAR DERECHa,07T
+4958,Nódulo tiroideo part,E04
+4959,utero miomatoso,D25
+4960,HP moderada,305
+4961,Prótesis total de cadera,Z96
+4962,Psoriasis en gota,L40
+4963,760.8,R74
+4964,Adenocarcinoma endometroide,C54
+4965,PCR COVID: Negativo,Z20
+4966,ANEXECTOMÍA IZQUIERDA POR LAPAROSCOPIA,0UT
+4967,madden IZQUIERDA,0HT
+4968,Diverticulos colon,K57
+4969,mioma uterino,218
+4970,pancitopenia,D61
+4971,celiaquia parto,K90
+4972,epoc infeccio resp,491
+4973,DISTRES RESPIRATORIO rn,R06
+4974,HIV part,Z21
+4975,Ansiedad anteparto,648
+4976,metrorragia parto,O67
+4977,arritmia cardíaca,I49
+4978,Eosinofilia,D72
+4979,Salpinguectomia esquerra,0UT
+4980,Hipertrofia amigdalar,474
+4981,forceps,10D
+4982,Retraso mental,R41
+4983,mastectomia derecha,854
+4984,Estreñimiento crónico,564
+4985,Adherencias parto,O99
+4986,intestino irritable,K58
+4987,fotofobia,F40
+4988,CA CERVIX,180
+4989,cytotecs rectal,3E0
+4990,Desgarro IIº,O70
+4991,condilomas parto,O98
+4992,Asma anteparto,648
+4993,Orzuelo,09N
+4994,coágulo intravesical,D68
+4995,K pneumoniae,B96
+4996,tratamiento betabloquante,3E0
+4997,enolismo,F10
+4998,DM 1 part,250
+4999,METRORRAGIA anteparto,641
+5000,37,Z3A
+5001,IMC 39,V85
+5002,40 +5 sg,Z3A
+5003,Artrosis generalizada,715
+5004,ANEXECTOMÍA IZQUIERDA 2,0UT
+5005,Neumonía COVID parto,U07
+5006,Fumadora part,F12
+5007,Gestacion gemelar,651
+5008,LINFADENECTOMÍA AXILAR DERECHA,07T
+5009,Neuroma de Morton pie derecho,L02
+5010,sobrepeso,E66
+5011,Alergia a VOLTARÉN,Z88
+5012,HTA ice,D50
+5013,Quiste epidídimo derecho,N83
+5014,Rx abdominal,881
+5015,histerectomia abdomial radical,0UT
+5016,Gonartrosis izquierda,M17
+5017,Eliquis,033
+5018,metatarsalgia izquierdo,M77
+5019,folicualr ovari,620
+5020,nodulo higado,E04
+5021,laparoscopia reconvertida,Z53
+5022,Retenció d'orina,R33
+5023,INSUFICIENCIA RENAL CRÓNICA AGUDIZADA,N17
+5024,Lobectomia,147
+5025,síndrome nefrótico,N04
+5026,Hipogammaglobulinèmia,D80
+5027,Politrauma,924
+5028,hernia dehiato,553
+5029,Mordedura perro,W61
+5030,insuficiencia cardiaca izquierda,428
+5031,neuroblastoma,194
+5032,miastenia gravis parto,O99
+5033,kjelland,10S
+5034,Bicorial biamniótica,O30
+5035,retraso mental grave,O99
+5036,40+6,Z3A
+5037,AL.LÈRGIES Àcars,V15
+5038,digestivo parto,646
+5039,Laparoscopia robótica,174
+5040,Acúfeno OD,H93
+5041,obesisdad,278
+5042,ANEXECTOMÍA IZQUIERDA LAPAROSCÓPICA,0UT
+5043,Sindrome Turner,Q96
+5044,nefrostomía bilateral,0T9
+5045,alèrgia penicilina,V14
+5046,ILE por trisomia 21,O35
+5047,antiemético,Z79
+5048,Enfermedad de membrana hialina,P22
+5049,FACO+`LIO OD,08R
+5050,Alérgica a Metamizol,Z88
+5051,Hematuria anemizante,R31
+5052,Catarata nuclear OD,H26
+5053,presentación transversa,652
+5054,metrotrexate im aborto,10A
+5055,Placenta oclusiva total,O43
+5056,infertilidad primaria,N97
+5057,Cordón corto,O69
+5058,Mioma cervical,N84
+5059,Restraso en el lenguaje,141
+5060,hipotir part,O34
+5061,biopsia gangli,441
+5062,ALERGIAS: PENICILINA,Z88
+5063,drenaje torácico,B32
+5064,anemia anteparto,285
+5065,Hipoalbuminemia,E88
+5066,Gastritis crónica parto,K29
+5067,GS: 0 Rh+,Z67
+5068,quemadura 2 mano derecha,0JB
+5069,amigdalectomía,0CT
+5070,Teratoma ovario izquierdo,D27
+5071,hipotiroidsimo 2t,O99
+5072,pericarditis constrictiva,I31
+5073,Hipotiroidimo 1t,E03
+5074,Hipertensión Enfermedad renal crónica,I12
+5075,gastroscopia,422
+5076,Adenoma suprarrenal derecho,227
+5077,insuficiencia cardiaca,I50
+5078,tumorectomia mama bilateral,0HB
+5079,Anexectomía izquierda,0UT
+5080,RTU-VEJIGA,Z90
+5081,rinitis alérgica part,J30
+5082,Grupo y Rh: A -,Z67
+5083,trombofilia parto,O99
+5084,absces cervical,180
+5085,eco abd,BW4
+5086,asma PART,493
+5087,rtu vesical,0TB
+5088,ECOGRAFÍA TV,887
+5089,Hipotiroidismo PARTO,648
+5090,catéter doble J izq,598
+5091,síncopes de repetición,Z87
+5092,neurofibromatosis,Q85
+5093,parto estacionado.,O62
+5094,diarreas,787
+5095,Sd de Bartter,E26
+5096,corticoide,992
+5097,Duplicidad renal,Q63
+5098,mtx hepatica,197
+5099,AB negativo,Z67
+5100,grietas pezones posparto,O86
+5101,Grupo sanguíneo: B+.,Z67
+5102,angioTC pulmonar,B32
+5103,rtu,V45
+5104,Ecocardiograma Doppler,887
+5105,arcinomatosis peritoneal,197
+5106,toracocentesis,109
+5107,fiebre intraparto,O75
+5108,prematura 2000,P07
+5109,asma parto,648
+5110,dfp,V45
+5111,RE+++,Z17
+5112,Apendicectomía Laparoscópica,0DT
+5113,colectomia,Z90
+5114,Úlceras gástricas parto,O99
+5115,Miopia Magna,H44
+5116,TVP,453
+5117,transplante medula,E87
+5118,debut dm 1,250
+5119,enfisema centrolobulillar,J43
+5120,NEUTROPENIA FEBRIL 1,288
+5121,Metrorragia part,O67
+5122,Podàlica,O32
+5123,Candidiasis del pañal,B37
+5124,CPAP 2,5A0
+5125,tac Toraco-abdominal,BW2
+5126,Eco TV,BU4
+5127,Grupo sanguíneo materno A NEGATIVO,Z67
+5128,FA permanente,I48
+5129,eco cerebro,B02
+5130,dislipidemia,E78
+5131,artropatia degenerativa,715
+5132,Endometriosis parto,D25
+5133,escoliosis Dorsolumbar,M41
+5134,GS: 0 positivo,Z67
+5135,Vulvectomía,0UT
+5136,Eco-doppler,887
+5137,fumadora part,F12
+5138,EVISCERACION DE LAPAROTOMIA,T81
+5139,Antecedente de neoplasia de mama,Z85
+5140,CÒLON IRRITABLE part,K58
+5141,utero septo parto,654
+5142,disfonías,R49
+5143,TAC rodilla derecha,M23
+5144,i aortica,747
+5145,toracoscópia,887
+5146,Historia de Fracturas,Z87
+5147,Grupo sanguineo materno O rh positivo,Z67
+5148,TBC historia,Z86
+5149,quistes renales,593
+5150,E10.22,J22
+5151,migrañas part,G43
+5152,CA MAMA IZQUIERDA CSI,C50
+5153,incompetencia cervical,N88
+5154,Escoliosis part,M41
+5155,biopsia de gangli sentinella,401
+5156,Alergia a ácaros,Z91
+5157,Alérgica a Torecan,Z88
+5158,induccio,3E0
+5159,candidiasis oral,B37
+5160,R44.0,R44
+5161,hta irc icc,C34
+5162,Desgarro I,O70
+5163,rx tx,BW0
+5164,nodulo tiroideo parto,O99
+5165,Apendicits aguda,K35
+5166,desgarro 1,0HQ
+5167,HIPERCOLESTEROLÈMIA,E78
+5168,Ansiedad parto,648
+5169,pti part,D69
+5170,candidiasis oral,B37
+5171,Alérgica a PENICILINAS,Z88
+5172,Rhinovirus,B34
+5173,Ictus h,V12
+5174,cistectomía radical laparoscópica,0TT
+5175,PICC,09N
+5176,gestación cronológicamente prolongado,O48
+5177,Biopsia piel pierna derecha,0HB
+5178,OCD,F42
+5179,SOP parto,E03
+5180,IVE fallido,O66
+5181,FACO+LIO OI,08R
+5182,atencion de traqueostomía,V44
+5183,Mioma part,218
+5184,hipotir PARTO,D25
+5185,Asmática,493
+5186,Edoxaban,BW0
+5187,cistoadenoma seroso,844
+5188,salpingectomía geu izq lap,0UT
+5189,Cesáreas ant anteparto,648
+5190,HDA,F90
+5191,Historia de itus de repetición,Z87
+5192,E Coli,B96
+5193,Trastorno adaptativo,F43
+5194,Canalización de vía perférica,05H
+5195,Bypass gástrico,443
+5196,6 semanas,Z3A
+5197,protesis mamas,E87
+5198,historia Trombosis venosa,V12
+5199,AMIGDALITIS CRONICA,J35
+5200,útero miomatoso,D25
+5201,Grupo sanguíneo: AB +,Z67
+5202,Herida labio inferior,873
+5203,ANEXECTOMIA BILATERAL,0UT
+5204,trombosis portal,I81
+5205,ca mama,C50
+5206,Obito fetal,O36
+5207,cesárea ant,654
+5208,Parálisis Cuerda vocal izq,J38
+5209,aciclovir,992
+5210,Von Willebrand part,O99
+5211,Exenolismo crónico,F10
+5212,H70.091,O70
+5213,Cames Inquietes,G25
+5214,cistoadenoma ovari,220
+5215,Alergia al huevo,Z91
+5216,Grupo sanguíneo: O Rh: NEGATIVO,Z67
+5217,"Insuficiència renal crònica, estadi II",585
+5218,alergia amoxicilina,Z88
+5219,anorexia nerviosa,F50
+5220,Hipotiroidsmo part,E03
+5221,RESECCIÓN ANTERIOR BAJA,Z90
+5222,colelitiasis parto,648
+5223,metrorragia 2T,O46
+5224,Hipogonadismo hipergonadotropo,E29
+5225,Enoxaparina,3E0
+5226,ANSIETAT,F41
+5227,episodios de ITU,F30
+5228,Angor estable,I20
+5229,Anexectomía bilateral lap,0UT
+5230,ILE por Trisomia 21,O35
+5231,Biopsia endometrio,0UB
+5232,hipotirodismo qx parto,O99
+5233,tratamiento inmunosupresor,3E0
+5234,litiasis vesicular,N21
+5235,anexectomia,V45
+5236,desgarro IIIA,0DQ
+5237,TRAQUEOSTOMÍA,V44
+5238,DOBLE ANEXECTOMA,0UT
+5239,Lumbalgia parto,244
+5240,PROLAPSO RECTAL,K62
+5241,Quiste parapiélico,N28
+5242,Enfermedad pulmonar obstructiva,J44
+5243,Ca Mama dreta,C50
+5244,historia neoplasia vesical,Z85
+5245,Síndrome ovario poliquístico,E28
+5246,Ádenopatías inguinales,L02
+5247,htp pulmonar,I27
+5248,adk,Z79
+5249,cSI,I25
+5250,Puérpera,Z39
+5251,CIN-III,233
+5252,Artrosis manos,M19
+5253,Ulcus bulbar,532
+5254,Litiasis renal parto,N20
+5255,Incontinencia,R15
+5256,Transtorno bipolar,F31
+5257,vph parto,B97
+5258,cannabis parto,O99
+5259,Apnea del sueño,G47
+5260,ANEXECTOMÍA IZQUIERDA lap,0UT
+5261,desgarro grado III,0DQ
+5262,Fractura isquiopubiana derecha,S32
+5263,oxitocíca,3E0
+5264,Insuficiencia renal crónica grado III,I12
+5265,Dexketoprofeno,3E0
+5266,ECOGRAFÍA ABDOMINAL,887
+5267,itu E. Coli,B96
+5268,laboral,O47
+5269,Insuficiencia Aortica,I35
+5270,Rubeola NO INMUNE,D64
+5271,ansiós,09N
+5272,Hernia hiato part,K44
+5273,puerperal,648
+5274,sd .constitucional,R63
+5275,Anexectomía derecha lap,0UT
+5276,Pielonefritis aguda anteparto,590
+5277,podálica gemelo,652
+5278,apneas,R06
+5279,alergia PENICILINA,V14
+5280,DM tipo 1 -,E10
+5281,40+5 setmanes,Z3A
+5282,estreñimiento crónico,564
+5283,Rubéola: NO Inmune,O98
+5284,"Grupo sanguíneo materno:0 , Rh: +",Z67
+5285,estenosis esofágica,750
+5286,bronquitis aguda rinovirus,J20
+5287,carcinoma infiltrante,850
+5288,RETINOPATIA DIABÈTICA,362
+5289,Hepatitis B. -,B18
+5290,Fibromialgia parto,O99
+5291,cesarea iterativa,O34
+5292,historia Linfoma no Hodgkin,Z85
+5293,ECO ABD,BW4
+5294,Púrpura trombocitopènica immunitària,D69
+5295,Rinitis parto,J31
+5296,GsRh:A positivo,Z67
+5297,sobreinfección respiratoria,519
+5298,ligadura tubarica,0UL
+5299,CARCINOMA UROTELIAL,812
+5300,MRSA,B95
+5301,osteoporosi,733
+5302,Hiperpotasemia,E87
+5303,labilidad emocional,R45
+5304,CPAP,Z99
+5305,Gestacion bicorial/biamniótica,O30
+5306,Hipertensió portal,K76
+5307,AIT h,0B9
+5308,Factor V de Leiden parto,O99
+5309,soporte vasoactivo,2W2
+5310,colostomia,Z93
+5311,Alergica a: ácaros,Z91
+5312,Anemia perniciosa,281
+5313,Crohn part,O99
+5314,Inducción de parto,O34
+5315,Ulcus antral,532
+5316,Dermatitis atopica,L20
+5317,Desgarro IV,O70
+5318,Ecografia cervical,887
+5319,ANEXECTOMIA DERECHA lap,0UT
+5320,Transtorno limite de la personalidad part,O99
+5321,anemia macrocítica,280
+5322,Diabetes tipo II,E11
+5323,37 + 5 semanas,Z3A
+5324,ira prerrenal,O34
+5325,"Adenoidectomía, Amigdalectomía",283
+5326,DOLOR ABDOMINAL,R10
+5327,herpes genital parto,054
+5328,ILE por trisomía 21,O35
+5329,apendicitis perforada,K57
+5330,RE+(,V86
+5331,hidrocele,603
+5332,estenosis subglotica,Q31
+5333,Leucèmia limfoide aguda,204
+5334,Grupo sanguíneo A +,Z67
+5335,Enfermedad renal crónica terminal,N18
+5336,Anemia crónica,285
+5337,sordera congénita,H90
+5338,rubeola,O98
+5339,hipertensión pulmonar,I27
+5340,Grupo sanguíneo: A Rh: POSITIVO,Z67
+5341,K76.0,C78
+5342,APP,O60
+5343,sondaje,Z96
+5344,RTU PRÓSTATA,0VB
+5345,dislipemia part,O99
+5346,trasplante renal derecho,0TY
+5347,madre: cáncer de mama,V16
+5348,Hematuria,R31
+5349,ecografía SNC,B04
+5350,nudo verdadero,O69
+5351,Ecocardio transtorácico,B24
+5352,úlceras sacras,0JB
+5353,síndrome de QT largo,I45
+5354,pielonefritis aguda rn,P39
+5355,Shock hipovolémico,R57
+5356,Portador de gastrostomia,Z93
+5357,historia ca renal,Z87
+5358,31 semanas,Z3A
+5359,eritema nodoso,L52
+5360,atrofia córtico subcortical,G80
+5361,Epístaxis,R04
+5362,Doble Anexectomia,07B
+5363,podálica,O32
+5364,migrañas,G43
+5365,Asma alergico,J45
+5366,ITU POSPArTO,O90
+5367,Sexo,N39
+5368,Biòpsies peritoneals,542
+5369,alergia a proteina de leche de vaca,Z91
+5370,hta + irc,I12
+5371,Gonalgia,M25
+5372,GS:O positivo,Z67
+5373,Ulcus gástrico,K25
+5374,drenaje mama,174
+5375,Covid parto,O60
+5376,Síndrome ansioso parto,O99
+5377,tumorectomía derecha,0HB
+5378,queiloplastia,275
+5379,Artrosis columna,M47
+5380,Bypass gastrico lap,443
+5381,pielonefritis del injerto,N10
+5382,RM craneal,889
+5383,2 vertebras,M10
+5384,Hipertensión,401
+5385,hta irc,I12
+5386,Hipotiroismo parto,O99
+5387,BiPAP,5A0
+5388,TEP cronico,M1A
+5389,LitiasisRenal,592
+5390,Déficit Vit D parto,O99
+5391,fumador,305
+5392,Grupo sanguineo: Rh negativo,Z67
+5393,Doble lesión mitral,I08
+5394,Obesidad parto,278
+5395,Torsion ovárica derecho,N83
+5396,Ciclofosfamida,3E0
+5397,Tumor vesical h,D49
+5398,Fracaso de inducción,O61
+5399,mioma parto,218
+5400,tac cerebral,B02
+5401,Fisura anal,K60
+5402,Cefazolina,992
+5403,Edema pene,S30
+5404,RE,V86
+5405,irritabilitat,R45
+5406,40 PARTO,O48
+5407,immunosupresor,3E0
+5408,Obesitat morbida parto,278
+5409,asma 3t,J45
+5410,Ansioso depresivo,300
+5411,ANEXECTOMÍA IZQUIERDA LAPAROSCÓPICA,0UT
+5412,O Negativo,Z67
+5413,Hallux valgus izquierdo,M20
+5414,SFA,I48
+5415,cefotaxima,3E0
+5416,MIELOMA MÚLTIPLE,C90
+5417,2CCHH,990
+5418,Ecografia abdomianl,BW4
+5419,circular cordon,O69
+5420,Hemangioma en cuerpo vertebral,D18
+5421,Deficit de proteina c,D68
+5422,feto pequeño para edad gestacional,P05
+5423,Anemia parto,648
+5424,puerperio,Z39
+5425,Ehlers-Danlos,327
+5426,vaginismo,N94
+5427,Nódulos suprarrenales,A18
+5428,adenocarcinoma de endometrio,C54
+5429,Púrpura de Schonlein Henoch,D69
+5430,concentrado de hematíes,302
+5431,madden DERECHA,07T
+5432,RM COLUMNA LUMBOSACRA,BR3
+5433,Infecciones urinarias de repeticion,Z87
+5434,trombocitosis esencial,D47
+5435,apneas obstructivas del sueño,327
+5436,GONARTROSIS DERECHA,M16
+5437,Febricular,R50
+5438,Vomits,R11
+5439,intolerancia lactosa,271
+5440,celiaquia parto,K90
+5441,Ca in situ,M54
+5442,SGb +,648
+5443,diabetes gestacional (insulina,O24
+5444,COVID negativa,Z20
+5445,esofagoscopia,422
+5446,sng,3E0
+5447,itu anteparto,599
+5448,cesaria ant anteparto,648
+5449,Desgarro perineal Iº,O70
+5450,salpinguectomia bilateral,0UT
+5451,Fibrilación auricular permanente,I48
+5452,henia de hiato,R53
+5453,útero miomatoso parto,D25
+5454,transplante renal,V42
+5455,desgarros vaginales,0UQ
+5456,Orquidopexia izquierda,0VS
+5457,malla TOT,0TU
+5458,Maladaptación pulomar,P22
+5459,neoplasia incierta,D38
+5460,útero miomatoso parto,D25
+5461,portadora de oxigenoterapia,V46
+5462,Hipoacusia transmisiva oido derecho,H90
+5463,astigmatismo,H52
+5464,hipermenorrea,626
+5465,Bronquiolitis aguda VRS,J21
+5466,mielopatía cervical,M47
+5467,o752,E72
+5468,ligadura tubárica,0UL
+5469,nst sospechoso,T76
+5470,Protesis total de cadera izquierda,Z96
+5471,Cifoescoliosis,M41
+5472,ALERGICO A PENICILINA,Z88
+5473,M79.81,E78
+5474,Deterioro función renal,N17
+5475,APGaR,4A1
+5476,vómito bilioso,R11
+5477,Gestación gemelar bicorial-biamniótica,O30
+5478,angio tac torax,BW2
+5479,PENICILINA,V14
+5480,gestación gemelar parto,651
+5481,carcinoma ductal infiltrante mama izquierda,C50
+5482,Artropatia hemofílica,M36
+5483,rubeola no inmune,D64
+5484,Polimialgia Reumática,725
+5485,LUMBALGIA,724
+5486,T. Adaptativo Mixto,F43
+5487,Quiste epidérmico,L72
+5488,Radiografía tórax,BW0
+5489,enoxaparina,3E0
+5490,Historia de QUIMIOTERAPIA,Z92
+5491,doble anexectomía,07B
+5492,quistes mamarios,N60
+5493,gestación tubárica izquierda,O00
+5494,rpm,O42
+5495,quiste seroso ovario derecho,N83
+5496,Preclamsia leve,O14
+5497,o pos,Z67
+5498,hipotiroidismo gestacional,O99
+5499,reflujo gastroesofagico,530
+5500,gammablobulina anti D,656
+5501,Ecografías obstetr,887
+5502,epilepsia parto,G40
+5503,Biopsia renal,552
+5504,Paracentesis evacuadora,0W9
+5505,ITUs derepetición,Z87
+5506,"Grupo Sanguíneo A, Rh Positivo",Z67
+5507,Macrosomía fetal,O36
+5508,Parálisis facial,351
+5509,Ex- fumador,Z87
+5510,vejiga hiperactiva,N32
+5511,hemocultivos,790
+5512,ILE) por trisomía,O35
+5513,HEMATOMA postquirugico,998
+5514,erupcion polimorfa,L56
+5515,ITU e.coli,B96
+5516,preclampsia,O14
+5517,laparotomia,541
+5518,canabis part,F12
+5519,Tumor de Células gigantes,M27
+5520,nebulizada,939
+5521,AC x FA crónica,I48
+5522,fumadora part,F12
+5523,Gestante 41,Z3A
+5524,obesidad parto,278
+5525,Episodios de infección urinaria,N39
+5526,íleo paralítico qx,997
+5527,Hipotiroidimo 1t,E03
+5528,Procidencia de mano,O32
+5529,Hipercolesterinemia,E78
+5530,Polineuropatía diabética,E11
+5531,Exéresis de ganglio centinela,402
+5532,AB Rh positivo,Z67
+5533,fuma parto,648
+5534,neutrofilia,D72
+5535,ansiosa-depressiva,F41
+5536,Bronquitis aguda Rinovirus,J20
+5537,Histerectomía total simple,0UT
+5538,lipoma muslo derecho,0HR
+5539,presentación podálica,O32
+5540,Neumonía COVID parto,U07
+5541,Hipotiroidismo 1t,E03
+5542,Fractura periprotesica cadera derecha,S72
+5543,Sindrome tunel carpiano,G56
+5544,chagas part,B57
+5545,acúfenos,H93
+5546,adherencias part,O99
+5547,esofagitis eosinófila,K20
+5548,VPH part,O98
+5549,V12.72,J12
+5550,Trastorno de la conducta alimentaria,307
+5551,SAG:positivo,O99
+5552,: 0 Rh: positivo,Z67
+5553,Ateromatosis aortoilíaca,440
+5554,HIV parto,Z21
+5555,Absceso retroauricular,478
+5556,BRICKER,426
+5557,Alergia a amoxicilina-clavulánico,Z88
+5558,angioma hepatico,228
+5559,pti,D69
+5560,Asma part,493
+5561,HIPOGLUCEMIA Rn,P70
+5562,anticoagulante lúpico,V58
+5563,biopsia peritoneal,542
+5564,carcinoma ESCAMOSO,807
+5565,Desgarro IIIa,0DQ
+5566,Grupo sanguíneo:: 0 +,Z67
+5567,Ecografía de cadera,BW4
+5568,endometrioma ovari,N80
+5569,histerectomia vaginal,0UT
+5570,Aplasia medular,284
+5571,FOP,Q21
+5572,: O negatico,Z67
+5573,anemia 2t,D64
+5574,SONDAJE URINARIO,0T9
+5575,Migraña part,D68
+5576,Oxigeno domiciliario,Z99
+5577,Ecografia ABD,BW4
+5578,Grupo sanguíneo A positivo,Z67
+5579,Quist cortical,N28
+5580,colestasis parto,576
+5581,nódulos tiroideos,241
+5582,S. confusional,F05
+5583,diu,0UH
+5584,enfermedad de alzheimer,G30
+5585,Hepatitis C,070
+5586,Estreptococo Grupo B Positivo,O99
+5587,BACTERIEMIA,R78
+5588,CIA parto,Q21
+5589,Dolor adominal,R10
+5590,Exfumador,Z87
+5591,Insuficiencia pancreática exocrina,K86
+5592,Endoscopia digestiva alta,K92
+5593,Legrado uterino obst,690
+5594,TCE secuelas,B90
+5595,Anemizacion severa,E43
+5596,neumonitis rádica,486
+5597,cirrosis hepatica vhc,B18
+5598,Grupo sanguíneo .B+,Z67
+5599,atrofia ovarioss,N83
+5600,Deficit B12,E53
+5601,flutter paroxístico,I48
+5602,MIOMA SUBMUCOSO,D25
+5603,SUTURA TSE,275
+5604,Histerectomía total lap,0UT
+5605,endometriosis ovari,617
+5606,eritema,L08
+5607,cbc párpado,088
+5608,7 semanas,Z3A
+5609,Hipovitaminosis D,E55
+5610,Miastenia Gravis,G70
+5611,meniscectomia DERECHA,0SB
+5612,Varices,I83
+5613,retraso de crecimiento intrauterino,O36
+5614,mioma PARTO,218
+5615,nebulizacions,3E0
+5616,Obesidad parto,278
+5617,CATÉTER DOBLE J IZQ,598
+5618,Electrocardiograma,4A0
+5619,cervezas,F10
+5620,SANGRADO MENSTRUAL ABUNDANTE,N92
+5621,Celiaquía parto,K90
+5622,Ecografías ginecológicas,BU4
+5623,desgarro IIIb,O70
+5624,SAG: +,O99
+5625,Carcinoma de endometrio,C54
+5626,Déficit vit B12 part,O99
+5627,laceracion periuretral,O71
+5628,TUMORECTOMIA Mama derecha,0HB
+5629,PTC dcha,Z96
+5630,fimosi,640
+5631,31,Z68
+5632,hta parto,401
+5633,MALADAPTACIÓN pulmonar rn,P22
+5634,Hipotiroidismo primario,E05
+5635,Ecografía ABD,BW4
+5636,Hemorragia digestiva baixa,578
+5637,Restos ovulares,O03
+5638,Fibroma ovarico izquierdo,D27
+5639,Hallux valgus i,M20
+5640,piés zambo,K52
+5641,Distres respiratorio rn,R06
+5642,Se extrae cerclaje cervical,0UP
+5643,E83.42,E83
+5644,Linfadenectomia pelvica,405
+5645,acv crónico,I48
+5646,INSUFICIENCIA VENOSA,I87
+5647,quiste anexiales bilateral,N83
+5648,Plastia prepucial,275
+5649,vaginitis 2t,O41
+5650,bloqueo AV de primer grado,I44
+5651,ECO ABD:,887
+5652,Anexectomia bilateral,0UT
+5653,ansiosa part,O99
+5654,dispareunia,N94
+5655,IMC 29.,Z3A
+5656,nutrición parenteral,991
+5657,Artosis,V45
+5658,Hipotiroidismo partp,244
+5659,Vértigo periférico,H81
+5660,Embolización seletiva de arterias uterinas,682
+5661,HIPOTIROIDISMO POR LITIO,T43
+5662,40+0 sg,Z3A
+5663,esclerosis mesial,I08
+5664,exalcohol,F10
+5665,Metástasis hepáticas,C78
+5666,vasoespasmo,519
+5667,Leiomioma uterino,D25
+5668,vértigos,R42
+5669,epìdural,3E0
+5670,AOS,09N
+5671,alergia a Amoxicilina,Z88
+5672,Metrorragia postparto,O72
+5673,Colon espástico.,K58
+5674,febril intraparto,O75
+5675,Meningitis virica,A87
+5676,Cardiopatía isquémica crónica,I25
+5677,Venoclisis,05H
+5678,Prolapso de cúpula vaginal,N81
+5679,comedocarcinoma,814
+5680,Anexectomía derecha,0UT
+5681,Desgarro perineal de 3º grado,O70
+5682,ESTEATOSIS HEPÁTICA,571
+5683,Fumadora parto,F12
+5684,hipertrofia de cornetes,J34
+5685,Neoplasia vesical,C67
+5686,Nefroureterectomía,V45
+5687,BRCA2,O36
+5688,déficit de Vit D,E55
+5689,Sobrepeso part,E66
+5690,Nefrectomía,Z90
+5691,Riesgo de toxoplasmosis congénita,P37
+5692,mastectomia radical modificada esquerre,Z90
+5693,Electrocardiografía,4A0
+5694,ha TEP,028
+5695,Enterococus faecium,B95
+5696,ECOGRAFIA ABDOMINAL,887
+5697,cateter central,02H
+5698,HTA IRC,I12
+5699,hemorroides externas,455
+5700,LAMINECTOMÍA,01N
+5701,bulto axila derecha,L02
+5702,Ca mama,C50
+5703,SGB parto,O99
+5704,Obesidad part,649
+5705,HISTEROSCOPIA QUIRÚRGICA,0UB
+5706,quiste dermoide,706
+5707,vasectomia,Z30
+5708,Hipertiroidismo parto,O99
+5709,Ceftriaxona,3E0
+5710,TROMBOPEnia parto,D69
+5711,Anemia parto,648
+5712,Infección de tracto urinario,N39
+5713,AMILOIDOSIS renal,N29
+5714,Incontinecia urinaria de esfuerzo,N39
+5715,Útero polimiomatoso,D25
+5716,QUISTE epidermico,L72
+5717,HTA irc ICC,C34
+5718,SALPINGECTOMÍA geu izq lap,0UT
+5719,SOP parto,E03
+5720,Óbito fetal,O36
+5721,ooforectomia izquierda,Z90
+5722,anexectomia bilateral laparoscópica,0UT
+5723,Miopia magna part,O99
+5724,mch,302
+5725,IRC estadio 3,N18
+5726,Claudicación de la marcha,R26
+5727,HIPERTENSIÓN PULMONAR,I27
+5728,desproporcion pelvico fetal,O33
+5729,irc 4,N18
+5730,DIABETAS GESTACIONAL CON INSULINA,O24
+5731,aumento peso parto,E66
+5732,Alergia a penicilina,Z88
+5733,Pseudomona aeruginosa,B96
+5734,eventración,536
+5735,RM hepática,K74
+5736,descompensación cardiaca,I50
+5737,Bronqueictasias,J47
+5738,nefropatía diabetica,583
+5739,dga,648
+5740,oxitocina,3E0
+5741,Eritema pernio,0WQ
+5742,Canalización de via periferica,05H
+5743,CISTORRAFIA,BT1
+5744,Leiomiomas submucosos,D25
+5745,Alergia a los acaros,Z91
+5746,ColangioRM,K83
+5747,fgeg,O36
+5748,toxina botulinica,E05
+5749,Fumadora part,F12
+5750,eco renal,887
+5751,Cataracta,08R
+5752,Fractura diafisaria tibia izquierda,S82
+5753,hepatitis C parto,O98
+5754,tractament quimioteràpic,V58
+5755,estenosis favi,T82
+5756,Mastectomía izq,0HT
+5757,O positiu,Z67
+5758,asma part,493
+5759,R51,R51
+5760,vejiga neurogena,N31
+5761,Síndrome antifosfolípido parto,649
+5762,Ca. endometrio,C54
+5763,ateromatosi cerebral,I67
+5764,hiperplasia benigna de prostáta,600
+5765,Ecografía de cuello,BW4
+5766,Hernioplastia inguinal izquierda malla,0YU
+5767,inhibición de la lactancia,O92
+5768,Eco-Doppler mii,B54
+5769,Hernia de hiato parto,K44
+5770,litiasis renal part,O26
+5771,NEUMONIA POR BRONCOASPIRACION,507
+5772,Depresivo,F32
+5773,EcoABD,887
+5774,quistes corticales,593
+5775,GOLL MULTINODULAR,241
+5776,65951,O09
+5777,Historia de radioterapia,Z92
+5778,Neumonia COVID parto,U07
+5779,dermatitis seborreica,L21
+5780,Ca endometrio,C54
+5781,CARCINOMA DUCTAL INFILTRANTE mtx,850
+5782,sgb rn,Z20
+5783,historia TVP,Z86
+5784,Escoliosis lumbar,M41
+5785,Nistagmus,H55
+5786,hipertensión gestacional,O13
+5787,vertigos,R42
+5788,ILE por trisomia 21,O35
+5789,Multípara,O09
+5790,sangrado post adenoidectomia,998
+5791,Febre postprocedimental,R50
+5792,G71.01,D07
+5793,adenopatías retroperitoneales,785
+5794,Tumorectomía mam derecha,0HB
+5795,Fumadora,305
+5796,Fractura subtrocanterea cadera izquierda,S72
+5797,Apendicits aguda,K35
+5798,DM 1,250
+5799,Exantema,R21
+5800,Reacción aguda al estrés,F43
+5801,Estrabisme,378
+5802,adenovirus,079
+5803,Insuficiencia venosa part,O99
+5804,Monitorizacion fetal,4A1
+5805,Q04.3,Q07
+5806,Bronquiectasi,J47
+5807,Alergia a CODEINA,Z88
+5808,nefropatía diabética 2,250
+5809,celulitis brazo,L03
+5810,hta parto,401
+5811,rx TÓRAX,BW0
+5812,vertigo,386
+5813,Coxalgia,M54
+5814,tabaco parto,Z3A
+5815,Torsió testicular no especificada,N44
+5816,conización parto,O34
+5817,IMC: 39,Z68
+5818,cesària ant,O34
+5819,Febrícula,R50
+5820,Hematoma qx,998
+5821,Hernia incisional,K43
+5822,SALPINGUECTOMÍA BILATERAL LAPAROSCÓPICA,0UT
+5823,Síndrome antifosfolipídico,289
+5824,Doble lesión aórtica ligera,I35
+5825,"bicorial, biamniótica",V91
+5826,Hipotirodismo anteparto,648
+5827,ileitis isquemica,I25
+5828,33 sem,Z3A
+5829,Vitíligo part,L80
+5830,madden dERECHA,07T
+5831,DG,O24
+5832,amniorexis,109
+5833,RTCG no tranquilizador,O76
+5834,Desgarro perineal Iº +,O70
+5835,sd constitucional,R63
+5836,DIVERTÍCULO VESICAL,N32
+5837,artritis reumatoide parto,M06
+5838,cérvix que se sutura,0UB
+5839,Antecedentes familiares de miocardiopatia,I42
+5840,colon irritable,K58
+5841,PREECLAMPSIA PUERPERAL,O14
+5842,ANEMIZACIÓN AGUDA,D62
+5843,albúmina,E88
+5844,obesidad morbida part,649
+5845,dislipemia,E78
+5846,nst,10D
+5847,Quiste lúteo,N83
+5848,fibromialgia part,O99
+5849,Disfagia orofaringea,R13
+5850,transversa 1,O32
+5851,itu ecoli,B96
+5852,"Grupo sanguíneo materno: A , Rh: Positivo",Z67
+5853,dfp,V45
+5854,J18.9,Z3A
+5855,ex Enolismo,F10
+5856,Microadenoma hipofisario,D35
+5857,Metrotrexate IM aborto,10A
+5858,Neumonía,486
+5859,radioterapia,Z92
+5860,Ex fumadora,Z87
+5861,Tumorectomía mama derecha,0HB
+5862,Laminectomía,01N
+5863,risc infeccio rn,B34
+5864,apendicectomía laparoscópica,0DT
+5865,Flutter,09N
+5866,Encefalopatia epilèptica,G40
+5867,Endometriosis parto,D25
+5868,NTG,O24
+5869,INSUFICIÈNCIA VENOSA (PERIFÈRICA,459
+5870,Peritonectomía,0DB
+5871,Déficit de vitamina B12,266
+5872,reparación de enterocele,0TS
+5873,Desgarro 1º grado,0HQ
+5874,LARINGITIS CRÓNICA,J37
+5875,Migraña PARTO,648
+5876,Bocio Multinodular part,O99
+5877,ampicilina,3E0
+5878,Historia de CIA intervenida,412
+5879,alcohol parto,O99
+5880,hipotiroidismo qx,E89
+5881,Prostanglandinas,3E0
+5882,picos febriles,R50
+5883,NEo,Z37
+5884,Polineuropatía dm 2,357
+5885,Alergia a contraste iodado,V15
+5886,desgarro de primer grado,O70
+5887,Metilprednisolona,3E0
+5888,Vitíligo parto,L80
+5889,Hiperplasia prostatica benigna,N40
+5890,Lipoma brazo derecho,D17
+5891,AL.LÈRGIESPenicil·lines,Z88
+5892,Alergico a PENICILINA,Z88
+5893,Prematuridad 1250,P07
+5894,lipoma lumbar,D17
+5895,Historia de Meningioma,Z86
+5896,tos seca,M35
+5897,rtu vesical,0TB
+5898,anemia ferropénica parto,D50
+5899,nefroblastoma,239
+5900,Hiperplasia benigna de próstata,600
+5901,doble anexectomía lap,0UT
+5902,fx aplastameinto L2,V15
+5903,Disartria hipofónica,R49
+5904,talassemia minor parto,O99
+5905,Tendinitis rotuliana,M76
+5906,Hipotiroidismo part,648
+5907,diverticulosis,K57
+5908,Hipergliceridèmia pura,E78
+5909,hematoma retroamniótico,O90
+5910,Mastectomía mama izquierda,0HB
+5911,Hipertiroidismo anteparto,648
+5912,Cesarea,10D
+5913,vph parto,B97
+5914,Desgarro Ii,0KQ
+5915,histerectomia lap,0UT
+5916,Obesitat part,649
+5917,desgarro vagianal,0UQ
+5918,Histerectomía vaginal,0UT
+5919,hipotiroidismo part,648
+5920,Disfunción renal aguda,N17
+5921,Hipotiroidimo parto,E03
+5922,Sinusitis parto,G43
+5923,prótesis cadera derecha,Z96
+5924,catéter venoso periférico,389
+5925,Drenaje torácico izq,0H9
+5926,Augmentine,3E0
+5927,Lumbalgia crónica,724
+5928,rafi tibia izq,0PS
+5929,Parkinsonismo,G20
+5930,Escoliosis part,M41
+5931,fistulografía,BT1
+5932,Paralisis de cuerdas vocales,478
+5933,decanulacion traqueostomia,V44
+5934,DORSÀLGIA,M54
+5935,ca mama derecha cie,C50
+5936,acortamiento cervical 2t,O26
+5937,liquido ascitico,0W9
+5938,artrodesis,Z98
+5939,Fractura supracondílea de fémur derecho,S72
+5940,misoprostol vaginales,10A
+5941,miomectomía,0UB
+5942,Desprendimiento de vitreo,H43
+5943,Col·lecció intraabdominal,BW4
+5944,registro no tranquilizador,O76
+5945,Sars COv 2 Negatiu,Z20
+5946,Cetoacidosis diabética dm 1,E10
+5947,Grupo sanguíneo 0 Rh:+,Z67
+5948,cambio de sonda de gastrostomía,972
+5949,Oliguria,R34
+5950,ANEXECTOMÍA DERECHA,0UT
+5951,shock séptico 2,995
+5952,hemiparèsia esquerra,G81
+5953,Fibrilacion auricular paroxistica,I48
+5954,organo,E87
+5955,Distrofia muscular,G71
+5956,Poliposis gástrica,K31
+5957,Historia de cáncer de mama,Z85
+5958,infección respiratoria,519
+5959,Alergica a: Codeina,Z88
+5960,LT,0UL
+5961,SARS-CoV-2 negatiu,Z20
+5962,taquicardia sinusal,427
+5963,fototerapia,6A6
+5964,eritrodèrmia,695
+5965,retención placentaria,O73
+5966,Miomectomia,0UB
+5967,BOCIO,E04
+5968,Nasofaringitis aguda,J01
+5969,efecto adverso heparina,T45
+5970,Miopía parto,H52
+5971,Insufiencia mitral,I34
+5972,: 0 RH: positivo,Z67
+5973,ITUs de repetición,Z87
+5974,prematura 33,P07
+5975,Úlcera duodenal,532
+5976,quiste tiroglos,Q89
+5977,disfagia Orofaríngea,R13
+5978,Litiasis renal parto,N20
+5979,neo de mama,174
+5980,quistes corticales renales,N28
+5981,intubación orotraqueal,960
+5982,Cerclaje cervix,180
+5983,HT portal,K76
+5984,mastectomía,854
+5985,demencia vascular,F01
+5986,Trastorno adaptativo parto,F43
+5987,d62,D62
+5988,Pólipo colónico historia,Z86
+5989,Quistes hepáticos,K76
+5990,circumstàncies legals,0UT
+5991,Bloqueo rama izquierdo,426
+5992,Gestant de 40,O48
+5993,misoprostol abort,10A
+5994,v4577,Z90
+5995,CIR,O36
+5996,plasmaféresis,990
+5997,tabaco parto,Z3A
+5998,Alergica a penicilina,Z88
+5999,postquirúrgico,L76
+6000,Eco 2T,BY4
+6001,AMILOIDOSIS renal,N29
+6002,Espondilosi lumbar,M40
+6003,Presbiacusia,H91
+6004,Osteoporosi,733
+6005,leucopenia rn,D72
+6006,metilprednisolona,3E0
+6007,Eco 3t gemelos,BY4
+6008,"Asma no especificada, amb estat asmàtic",J45
+6009,enf Parto,O99
+6010,Retinopatía diabetica 2,250
+6011,AL·LÈRGIA A PENICIL·LINA,Z88
+6012,SARS CoV-2: Negativos,Z20
+6013,Meniere,H81
+6014,bsgc,402
+6015,tabac,F17
+6016,Bronquitis crónica,J42
+6017,Fibrosis Quística pulmon,E84
+6018,Circular al pie,O69
+6019,lavados vesicales,3E1
+6020,Mastectomia izquierda,0HT
+6021,Grupo 0 Rh Positivo,Z67
+6022,40 +4sg,Z3A
+6023,deceleraciones variables,O76
+6024,asma grave,J45
+6025,Grupo A+.,Z67
+6026,hipotiroidismo qx parto,E55
+6027,coagulación laser fetal,10D
+6028,bronquitis aguda VRS,J20
+6029,HELICOBACTER PYLORI,041
+6030,secuelas covid,U09
+6031,Leucemia Aguda Limfoblástica,204
+6032,PROSTATECTOMÍA RADICAL RETROPUBICA,0VT
+6033,IMC 45,V85
+6034,cistoprostatectomía radical laparoscopica,0VT
+6035,anisocoria,H57
+6036,oxigenoterapia,3E0
+6037,DESPLAÇAMENT DISC INTERVERTEBRAL LUMBAR,M51
+6038,Alérgica a ácaros,Z91
+6039,Hemorroides internas grado II/IV,K64
+6040,Artropatía degenerativa,715
+6041,SarsCov2,O24
+6042,Colestasis gravídica anteparto,646
+6043,fractura humero proximal derecho,812
+6044,ilpp pierna izquierda,S80
+6045,condilomas parto,O98
+6046,Sutura de desgarro grado I,O70
+6047,Grupo sanguíneo: 0 rh negativo,Z67
+6048,ha dejado de fumar,Z87
+6049,Portadora de gastrostomía,V44
+6050,postparto,Z39
+6051,Historia de Tifus,Z86
+6052,útero miomatoso part,D25
+6053,nefrectomia radical lap,0TT
+6054,intolerancia digestiva rn,P92
+6055,Anexectomía Bilateral,0UT
+6056,"GS A +,",Z67
+6057,quiste de Naboth,N88
+6058,immunoglobulinas,991
+6059,amputación supracondílea izquierda,Z89
+6060,RTU prostática,C61
+6061,gastrostomía percutánea,0D1
+6062,rubeola inmune,D64
+6063,GSRh: O POSITIVO,Z67
+6064,esclerosis múltiple part,Z37
+6065,ATB,3E0
+6066,A.E.,662
+6067,cesarea ant,654
+6068,colecistitis aguda,K81
+6069,emld,0W8
+6070,alergia a penicilina,Z88
+6071,cesareas ant,O34
+6072,Tabac part,F10
+6073,Ictericia no isoinmune,P57
+6074,ECP,996
+6075,B Positivo,Z67
+6076,útero bicorne part,Q51
+6077,Arritmia parto,O99
+6078,NEOPLASIA urotelial,812
+6079,parto 41,645
+6080,ICC,428
+6081,ECO vagina,184
+6082,Gemelar bicorial/ biamniotico,O30
+6083,les parto,O99
+6084,ligadura tubárica bilateral,0UL
+6085,disfàgia,R13
+6086,MC-BA,O30
+6087,Version cefalica externa,10S
+6088,286.9,Z3A
+6089,Ansietat,F41
+6090,Estenosis hipertrófica de píloro congenita,Q40
+6091,Ecografia intestinal,887
+6092,cardiopatia HTA irc,I50
+6093,BAV 1º grado,426
+6094,TAC toracoabdominal con contraste,BW2
+6095,no progresión,O62
+6096,GEU tubárico derecho,O00
+6097,HIpoglucemia neonatal,P70
+6098,Trastorno Bipolar,F31
+6099,HIPERPOTASEMIA,E87
+6100,Ritchter,09N
+6101,Drenaje transtimpanico,O32
+6102,Alergia alimentos,Z91
+6103,SAF,327
+6104,parto,10E
+6105,stent coronario,Z95
+6106,presentación de cara,O32
+6107,Muguet oral rn,112
+6108,Sindrome de Gilbert,E80
+6109,feto pequeño para edad gestacional,P05
+6110,Paracentesi,549
+6111,itu part,N39
+6112,cistectomía radical lap,07T
+6113,Transfusión,302
+6114,RTU VESICAL,0TB
+6115,Fumadora parto,F12
+6116,biopsias vulvares,702
+6117,sueroterapia,991
+6118,PTR izquierda,V43
+6119,LINFOEPITELIOMA,885
+6120,colestasis gravídica parto,576
+6121,insufiencia venosa crónica,I87
+6122,Rubéola no inmune,D64
+6123,fiebre,R50
+6124,hipotiroidismo parto,648
+6125,hiponatremia,276
+6126,"Grupo sanguíneo: B, Rh: positivo",Z67
+6127,taponamiento vaginal,2Y4
+6128,bacteremia,R78
+6129,Urticara crónica parto,O99
+6130,hipertenso,401
+6131,Alcohol part,O99
+6132,Intolerancia a Lactosa,E73
+6133,cesárea en 2013,654
+6134,Drenaje torácico toracoscopico,B32
+6135,Divertículo esofágico,Q39
+6136,reflujo gastroesofágico parto,O99
+6137,Forceps episio,721
+6138,Extracción de DIU,977
+6139,Enfermedad granulomatosa crónica,555
+6140,miopia,H52
+6141,tumorectomia Mama derecha,0HB
+6142,Hipotiroidismo part,648
+6143,óbito fetal,O36
+6144,FA paroxística,I48
+6145,TAC toraco-abdominal,BW2
+6146,Hipotiroidismo part,648
+6147,Historia de sarna,Z86
+6148,Espondiloartritis,M47
+6149,Insuficiència tricuspídica,397
+6150,dm 1 parto,E10
+6151,Grupo sanguíneo materno:0 Rh positivo,Z67
+6152,Se suspende intervención,Z53
+6153,40.2 semanas,Z3A
+6154,anexectomía derecha,0UT
+6155,HISTÒRIA PERSONAL TUBERCULOSI,Z86
+6156,Desgarro grado 1,0HQ
+6157,ITU de repetición,Z87
+6158,miopía magna parto,H44
+6159,gastrostomía,0D1
+6160,edema laringeo,J38
+6161,Síndrome de lisis tumoral,E88
+6162,Rx de tórax .,BW0
+6163,Hepatitis B part,O98
+6164,Grupo Sanguíneo Materno: B NEGATIVO,Z67
+6165,prolapso de cordón,O69
+6166,Ecografía transtorácica,887
+6167,covid PARTO,O60
+6168,34 + 2 semanas,Z3A
+6169,Legrado uterino evacuador,10D
+6170,Fuma,305
+6171,insure,Z59
+6172,Alergias medicamentosas : IBUPROFENO,Z88
+6173,ELONGACIÓN CERVICAL,N88
+6174,Transtorno ansioso-depresivo,F41
+6175,bebe,V27
+6176,nauseas vómitos,R11
+6177,ECO tv,BU4
+6178,Distocia,660
+6179,arritma,I49
+6180,Estenosi traquea congenit,Q32
+6181,Rasgo talasémico,D56
+6182,ECO-TV,BU4
+6183,Hidrocefàlia,G91
+6184,acidosi metabolica,E87
+6185,estenosis uretral,N35
+6186,salpingitis,N70
+6187,consanguinitat,Z84
+6188,Teratoma en ovario izquierdo,D27
+6189,BGN,O24
+6190,Plaquetopenia,D69
+6191,Neutropenia febril 1,288
+6192,oxígeno,939
+6193,Déficit Proteína S part,O99
+6194,Endometrioma ovárico,N80
+6195,Lipoma,885
+6196,cirrosis,K74
+6197,bradicardia sinusal,R00
+6198,cólico nefrítico derecho,N23
+6199,cocaina,F14
+6200,esteatosis hepática parto,K76
+6201,ACORtamiento cervical parto,649
+6202,Divertículos colon,K57
+6203,Legrado evacuador,10D
+6204,Hipospadias,Q54
+6205,Grupo sanguíneo: B Rh: POSITIVO,Z67
+6206,cir,O36
+6207,itu parto,646
+6208,ARTROSIS,715
+6209,Litiasis renals,592
+6210,Alergia a anisakis,Z88
+6211,PTC derecha,V43
+6212,bebedora,F10
+6213,Adenoma suprarrenal,227
+6214,gestacón prolongada,O48
+6215,hipotiroidismo qx parto,E55
+6216,ENTEROCOCO FECALIS,B95
+6217,Hiperhidrosis,L74
+6218,POLIPO ENDOMETRIAL,0UB
+6219,Foramen oval,Q21
+6220,cetosis dm 1,250
+6221,parainfluenza,B34
+6222,Hepatitis C,070
+6223,64631,O26
+6224,leucoencefalopatia hipòxica crónica,G93
+6225,colon irritable,K58
+6226,Riñón izquierdo atrófico,N26
+6227,CARCINOMA LOBULILLAR INFILTRANTE,852
+6228,Amenaza de Parto Prematuro,644
+6229,obesidad mórbida part,649
+6230,Inestabilidad,R26
+6231,ACIDOSIS RESPIRATORIA,E87
+6232,K40.91,K40
+6233,depresión,311
+6234,CATARATA od,H26
+6235,Balón de Cook,0U7
+6236,Traqueostomía,V44
+6237,Ecocardiograma,887
+6238,Discopatía,272
+6239,Obesitat,E66
+6240,Gastritis cronica atrófica,K29
+6241,desgarro cervix,0UQ
+6242,Intoxicación por barbitúricos,T42
+6243,malformación anorrectal,K62
+6244,fibrosis quística pulmon,E84
+6245,TRAQUEOSTOMIA,V44
+6246,Uter unicorne,752
+6247,Miocardiopatía hipertrófica,425
+6248,pólipo endometrial,0UB
+6249,Ecografía renal,887
+6250,PLASMOCITOMA SOLITARIO,C90
+6251,Cordón umbilical en bandolera,O69
+6252,hipotensión intracraneal,G96
+6253,estenosis uretral,N35
+6254,CIN II parto,B97
+6255,sepsis 2,780
+6256,Cervicoartrosis,721
+6257,vm,5A1
+6258,Historia de ADK de recto,Z85
+6259,MIGRANYA,G43
+6260,tabaquismo parto,F17
+6261,partos,735
+6262,RM abdominal,881
+6263,Mastectomia izquierda,0HT
+6264,Hiperprolactinemia part,E22
+6265,tumorectomía mamaria izquierda,0HB
+6266,Mordedura de perro,W54
+6267,meniscectomía izq,0SB
+6268,Diabetes gestacional A1,O24
+6269,CIN 3 parto,D06
+6270,problema social,V62
+6271,Hernia de Hiato,553
+6272,Hashimoto parto,O99
+6273,GCP,645
+6274,DMT2,E11
+6275,hipermenorrea,626
+6276,Hipotiroidismo gestacional,O99
+6277,Sd. Subacromial hombro izdo,M75
+6278,doble j bilateral,0T9
+6279,neo,Z37
+6280,histerectomía,0UT
+6281,infección del tracto urinario,N39
+6282,espondiloartropatía anquilosant,M45
+6283,Fibroadenoma mamario,D24
+6284,fatiga crónica,R53
+6285,retinopatía dm,H35
+6286,Apneas nocturnas,G47
+6287,E Coli,B96
+6288,anlagesia,R48
+6289,MIOCARDIOPATÍA DILATADA,I42
+6290,Epilepsia parcial secundariament generalitzada,G40
+6291,hepatocarcinoma multicéntrico,C22
+6292,Historia de Neo de vejiga,Z85
+6293,miomatosi uterina,O72
+6294,PTC IZQUIERDA,Z96
+6295,colecistectomia,V12
+6296,1011,O09
+6297,Decanulación traqueostomía,V44
+6298,hipercalcemia,E83
+6299,leucocitosis,D72
+6300,historia parto prematuro,O09
+6301,UROPATÍA OBSTRUCTIVA IZQUIERDA,N13
+6302,hosp,E84
+6303,30+1 semanas,Z3A
+6304,41 +1 semanas,Z3A
+6305,Depresió,311
+6306,ANGIOMIOLIPOMA,886
+6307,insuficienciarespiratoria,J96
+6308,enf part,648
+6309,LAPAROTOMÍA,541
+6310,ETT,B24
+6311,Fusió lumbar,009
+6312,hipotiroidismo part,648
+6313,ELIQUIS,033
+6314,Encefalopatía hepática,K76
+6315,leucosis,D72
+6316,Hipotiroidsmo,244
+6317,desgarro,0HQ
+6318,Temblor esencial,G25
+6319,fibroadenomas,901
+6320,pérdida de agudeza visual,H53
+6321,DSL,O24
+6322,Eco abdominal,BW4
+6323,RTU-vesical,V45
+6324,VIVO,02R
+6325,gammaglobulinas,302
+6326,Fumadora part,F12
+6327,reflujo,N13
+6328,colectomia,Z90
+6329,DÉFICIT DE ATENCIÓN,R41
+6330,Gastritis parto,O99
+6331,R26.9,Z3A
+6332,Cefotaxima,3E0
+6333,ca mama bilateral,C50
+6334,DEMENCIA,290
+6335,Alergia a: Ibuprofeno,Z88
+6336,66923,Z3A
+6337,hiperamilasemia,R74
+6338,Alérgica a Cefalosporinas,Z88
+6339,PEG,0DH
+6340,celulitis abdomen,L03
+6341,N81.11,T86
+6342,Desgarro 3 grado,0DQ
+6343,angioTC,B32
+6344,Esofagitis Eosinofílica,K20
+6345,derrame pleura,J90
+6346,Histerectomia Vaginal,0UT
+6347,Histerectomía vaginal,0UT
+6348,Vaginitis part,O23
+6349,Rinitis alergica parto,O99
+6350,Teratoma,908
+6351,ESCOLIOSI,737
+6352,estreñemiento,K59
+6353,Urocultivo: Positivo:,N39
+6354,angina de pecho,I20
+6355,ex fumador,V15
+6356,Adenomiosis,617
+6357,colecistectomía,V12
+6358,inmunoglobulina,991
+6359,vacuna,B08
+6360,quistectomía ovario lap,652
+6361,cordon corto parto,O69
+6362,F31.60,Z68
+6363,Hipertiroidismo parto,O99
+6364,Hipertensión arterial,401
+6365,ILE por trisomía 21,O35
+6366,úlceras EEII,K25
+6367,antibioteràpia,3E0
+6368,Levofloxacino,992
+6369,mtx axilar,196
+6370,Grupo sanguineo materno: O Rh +,Z67
+6371,retirada port-a-cath,860
+6372,cpap,Z99
+6373,Angioma congénito,912
+6374,postectomía,0VB
+6375,24 sem,Z3A
+6376,INSTILACIÓN DE MMC,3E0
+6377,CARCINOMA ENDOMETRIAL,182
+6378,Maniobra de McRoberts,10S
+6379,hernia epigástrica,K43
+6380,Bandolera,O69
+6381,desgarro grado 1,0HQ
+6382,fibrosis mama izq,610
+6383,Gastritis,K29
+6384,Insuficiència respiratòria aguda i crònica,J96
+6385,Ecografia 1t,BY4
+6386,Hiperplasia Benigna de Próstata,600
+6387,mastectomia bilateral profiláctica,0HT
+6388,Demencia tipo Alzheimer,G30
+6389,faco,08D
+6390,hipertensión portal,K76
+6391,Insuficienciatricuspidea,R50
+6392,Ecoscopia,887
+6393,RCTG,O24
+6394,DESGARRO 1,0HQ
+6395,Escoliosis parto,648
+6396,pólipos gástricos,K31
+6397,polihidramnios,O40
+6398,: A POSITIVO,Z67
+6399,circular al pie,O69
+6400,Bloqueo Auriculo Ventricular,I44
+6401,Depresión-ansiedad,F34
+6402,hemiplejia izquierda,I69
+6403,glicèmia,790
+6404,Immunodeficiencia,D84
+6405,institucionalizada en Residencia,Z59
+6406,ANEXECTOMíA BILATERAL,0UT
+6407,LEIOMIOSARCOMA,C55
+6408,detrussor hipocontràctil,596
+6409,Déficit proteina c parto,O99
+6410,asmática,493
+6411,nudo verdadero de cordón,O69
+6412,Amenaza de parto prematuro,644
+6413,Gamapatía monoclonal,D47
+6414,imc 34,Z3A
+6415,Prolactinoma,827
+6416,Historia de Menisco,Z87
+6417,fractura trimaleolar tobillo derecho,S82
+6418,ca pancreas,C25
+6419,esfinterotomía,109
+6420,Desgarro I grado,O70
+6421,Sinusopatia crónica,J32
+6422,v1359,Z86
+6423,Tratamiento atb,3E0
+6424,h fractura,V15
+6425,APGAR,4A1
+6426,B NEGATIVO,Z67
+6427,mamoplàstia de aumento,Z98
+6428,Trombopenia Parto,D69
+6429,parkinson,332
+6430,Valvula aórtica bicúspide,Q23
+6431,placentitis,O41
+6432,PSORIASIS GUTTATA,L40
+6433,gestación cronológicamente prolongada,O48
+6434,cmv parto,O98
+6435,Historia de Meningitis,Z86
+6436,Taquicardia Supraventricular Paroxísitica,I47
+6437,Nefropatía diabetica 2,250
+6438,Hernia Hiato parto,K44
+6439,Alergia alimentaria,Z91
+6440,suboclusión,560
+6441,ateromatosis aortoilíaca,440
+6442,feto único en podálica convertida anteparto,Z38
+6443,ne sng,3E0
+6444,Gestante de 40 semanas,Z3A
+6445,OMA bilateral,C50
+6446,pielonefritis gestante,O23
+6447,sat,J96
+6448,PARTO,10E
+6449,Rectocele,N81
+6450,Bronquitis aguda rhinovirus,J20
+6451,440.20,I70
+6452,o925,H25
+6453,E.coli,B96
+6454,Colelitiasi,574
+6455,Ibuprofeno,Z88
+6456,anexectomía bilateral profiláctica,V50
+6457,deficit proteina s parto,O99
+6458,Arritmia parto,O99
+6459,ANEXECTOMÍA DERECHA Lap,0UT
+6460,TC DE ABDOMEN CON CONTRASTE,BW2
+6461,Blefaroplastia bilateral,Z90
+6462,hipocalcemia,E83
+6463,Histerectomia radical,0UT
+6464,tumor vesical historia,Z85
+6465,ebv,02R
+6466,hipotiroïdisme part,244
+6467,Obesitat morbida part,278
+6468,bronquitis aguda Adenovirus,B34
+6469,Desgarro,0HQ
+6470,40 +4semanas,Z3A
+6471,ITU 2t,O23
+6472,Hipotiroidismo part,648
+6473,rGe,530
+6474,Prótesis de rodilla,Z96
+6475,Intoxicación digitálica,F10
+6476,ILE por Trisomía,O35
+6477,arritmias,I49
+6478,hipertensión arterial,401
+6479,carcinoma de cervix,180
+6480,protesis mama,E87
+6481,enolismo crónico,F10
+6482,Síndrome ansioso depresiva parto,648
+6483,Historia de Rt,Z92
+6484,Salpinguectomía bilateral,0UT
+6485,Temblor esencial familiar,G25
+6486,OH,305
+6487,eventración supraumbilical,S40
+6488,cardiopatía hipertensiva,I11
+6489,Desgarro vaginal grado I,O70
+6490,HISTERECTOMÍA ABDOMINAL TOTAL,0UT
+6491,hcl,302
+6492,34+4 semanas,Z3A
+6493,Diltación esofágica,0D7
+6494,iso burgos,E04
+6495,apèndice preauricular,Q17
+6496,ABDOMINALGIA,G43
+6497,artritis reumatoide parto,M06
+6498,contusion rodilla izq,S80
+6499,K40.00,O48
+6500,Intolerante a lactosa parto,E74
+6501,Hipotiroidismo secundario a tiroidectomia,E89
+6502,Historia de VHC,Z86
+6503,Flemon periamigdalino,J36
+6504,piernas inquietas,G25
+6505,Escoliosis parto,648
+6506,ca Mama bilateral,C50
+6507,alergia ANESTESICOS,V14
+6508,TC cerebral,B02
+6509,CLAUDICACIÓN INTERMITENTE,I70
+6510,Quimioterápia,3E0
+6511,mastectomia derecha,854
+6512,ANGIOMIOLIPOMA RENAL DERECHO,223
+6513,prolapso de órganos pélvicos,N81
+6514,insuficiencia respiratoria aguda,J96
+6515,MDMA,F11
+6516,ooforectomía izquierda,Z90
+6517,659.51,O09
+6518,asma part,493
+6519,Prótesis mecánica mitral,Z95
+6520,Artritis reumatoide,M05
+6521,TC craneal,870
+6522,Enterovirus,079
+6523,Enterococo Faecalis,B95
+6524,olanzapina,3E0
+6525,Linfoma folicular grado 1,C82
+6526,34.1 semanas,Z3A
+6527,cardiopartia Hipertensiva irc,403
+6528,hipotiroidismo puerperal,E03
+6529,fallo de inducción,659
+6530,MILLIGAN-MORGAN,G43
+6531,Disminucion movimientos fetales,O36
+6532,Estat de trasplantament de ronyó,Z94
+6533,Hiperplasia de prostata amb obstruccio urinaria,N40
+6534,MASTECTOMÍA dreta,854
+6535,enoxaparina subcutánea,L02
+6536,hipotir parto,D25
+6537,carcinoma de mama izquierda,C50
+6538,hbp rao,N40
+6539,Alergia aINES,Z88
+6540,asma parto,648
+6541,asma parto,648
+6542,ecocardiografia,887
+6543,taquicardia,R00
+6544,"extracción manual, placenta",10D
+6545,Hipertension portal,K76
+6546,ice,Y93
+6547,pseudomona,B96
+6548,trastorno límite de personalidad,F60
+6549,Incontinència urinària funcional,R39
+6550,Sedación,992
+6551,Preeclampsia rn,P00
+6552,Transplante de córnea,Z94
+6553,URETRITIS CRONICA,595
+6554,Abscéso retrofaringeo,478
+6555,pólipo exocervical,N84
+6556,Preeclamspia leve anteparto,646
+6557,ferroterapia,992
+6558,Catarata congénita,Q12
+6559,carcinoma papilar,805
+6560,Intolerancia Hidratos carbono parto,G35
+6561,Bony en mama,174
+6562,Hipoglucemia neonatal,P70
+6563,parto pretermino,O60
+6564,Fx subcapital femur izquierdo,S72
+6565,útero polimiomatoso,D25
+6566,furosemida,3E0
+6567,dm 2,E11
+6568,histerectomia total lap,0UT
+6569,Milligan Morgan,G43
+6570,DÉFICIT DE VITAMINA D,E55
+6571,hematuria,R31
+6572,Síndrome mielodisplásico,998
+6573,Carcinoma coloide,D01
+6574,Herniorrafia inguinal derecha,0YQ
+6575,Colecistitis aguda,K81
+6576,esplenectomia,Z90
+6577,cistoscopia,0TJ
+6578,nebulizaciones,3E0
+6579,omentectomia,0DB
+6580,Colestasis PARTO,576
+6581,bocio parto,O99
+6582,Cesària ant,O34
+6583,IMC:34,Z3A
+6584,hiportiroidismo parto,244
+6585,Bacteroides,R78
+6586,amniodrenaje,109
+6587,Esplenomegalia,R16
+6588,Plasma,990
+6589,LES,10A
+6590,Adenocarcinoma de próstata,C61
+6591,8 semanas,Z3A
+6592,TABAC,F17
+6593,SEPSIS rn,P36
+6594,TC ABD,BW2
+6595,hiperprolactinemia parto,E22
+6596,Síndrome linfoproliferativo,D89
+6597,Hipertrofia adenoidea,J35
+6598,INSF.RESPIRATORIA AGUDA,J96
+6599,perforación septal,K83
+6600,síndrome depresivo part,O99
+6601,desgarro 3a,0DQ
+6602,TC abdominal con contraste,BW2
+6603,Estat de trasplantament de fetge,Z94
+6604,B positiu,Z67
+6605,Dinámica uterina regular,O62
+6606,Sueroteràpia,991
+6607,interrupción legal del embarazo,Z33
+6608,HISTERECTOMÍA total,0UT
+6609,anemia sangre cronica,280
+6610,cchh,302
+6611,Eco abd:,887
+6612,Fumadora parto,F12
+6613,COVID19 parto,O98
+6614,agudización de EPOC,J44
+6615,Cefuroxima,992
+6616,ANEXECTOMÍA BILATERAL,0UT
+6617,Hepatopatía OH,K76
+6618,Alergia ambiental,Z91
+6619,Hiperparatiroidismo secundario a hipovitaminosis D,E21
+6620,Cardias laxo,Q24
+6621,carcinoma ductal in situ,850
+6622,atropello,V03
+6623,sobrepeso part,E66
+6624,Dorsalgia,M54
+6625,Gota,M10
+6626,anexectomía bilateral lap,0UT
+6627,Deshidratación,E86
+6628,adherencia peritoneal,568
+6629,Limfopènia,D72
+6630,trombocitopenia,287
+6631,35 semanas,Z3A
+6632,HBP rao,N40
+6633,Gammaglobulina anti D,3E0
+6634,Hipotiroidimo parto,E03
+6635,prostatectomia,Z90
+6636,antrostomía maxilar izquierda,Z90
+6637,extraccion manual de placenta,10D
+6638,sordera neurosensorial,H90
+6639,prednisona,3E0
+6640,438.9,I67
+6641,ansiedad generalizada part,O99
+6642,migraña,G43
+6643,tratamiento quimioterápico,V58
+6644,Richter,0US
+6645,cuadro ansioso,300
+6646,ITU parto,646
+6647,Alérgico a Nolotil,Z88
+6648,disfunción diastólica,428
+6649,mastectomia izq,0HT
+6650,QUIMIOTERAPIA,3E0
+6651,Hamartoma,0D1
+6652,64893,O26
+6653,discopatia L4-L5,M51
+6654,Mamoplastia de aumento,Z98
+6655,Cirugía bariátrica,O99
+6656,RPM PP 1,O42
+6657,Osteroporosis,M81
+6658,Síndrome d'intestí curt,K91
+6659,SALPINGUECTOMIA IZQUIERDA LAPAROSCÓPICA,0UT
+6660,Espondiloartrosis lumbar,M47
+6661,Infeccio orina,N39
+6662,Espondilosis lumbar,M47
+6663,gripe A,J10
+6664,Polipos endometriales,0UB
+6665,Hèrnia ventral,K43
+6666,CA PAPILAR,846
+6667,vancomicina,3E0
