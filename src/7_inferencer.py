@@ -166,7 +166,7 @@ def infer_file(input_file, model_name="embeddinggemma:300m"):
     # Construir el DataFrame final
     # ---------------------------------------------------------
     results_df = pd.DataFrame(succeeded_rows)
-    results_df['Code3'] = y_pred
+    results_df['y_category'] = y_pred
 
     # Create output directory
     output_dir = Path("inference_results")
