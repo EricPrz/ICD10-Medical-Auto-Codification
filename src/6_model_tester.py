@@ -13,6 +13,8 @@ from sklearn.metrics import f1_score, accuracy_score, classification_report, con
 import joblib
 import argparse
 import itertools
+from sklearn.preprocessing import LabelEncoder
+import pickle
 
 def test_model(model_name="embeddinggemma", show_confusion=False):
     """
@@ -65,7 +67,7 @@ def test_model(model_name="embeddinggemma", show_confusion=False):
             
             # Extract features and labels
             embeddings = df[feature_columns].values
-            labels = df[label_column].values
+            labels = df[label_column].astype(str).values
             
             all_embeddings.append(embeddings)
             all_labels.append(labels)
@@ -101,9 +103,25 @@ def test_model(model_name="embeddinggemma", show_confusion=False):
         print(f"Error loading model: {e}")
         return {}
     
+    # --- NOU: Carregar el Label Encoder perquè han de correspondre amb el model entrenat ---
+    encoder_path = models_dir / "label_encoder.pkl"
+    if not encoder_path.exists():
+        print(f"Error: Label encoder file {encoder_path} not found")
+        return {}
+        
+    try:
+        with open(encoder_path, "rb") as f:
+            le = pickle.load(f)
+        print(f"Loaded label encoder from {encoder_path}")
+    except Exception as e:
+        print(f"Error loading label encoder: {e}")
+        return {}
+
     # Make predictions
     try:
-        y_pred = model.predict(X)
+        y_pred_numeric = model.predict(X)
+        # Traduïm els números als codis originals
+        y_pred = le.inverse_transform(y_pred_numeric)
     except Exception as e:
         print(f"Error making predictions: {e}")
         return {}
