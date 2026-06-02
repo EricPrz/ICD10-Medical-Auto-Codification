@@ -19,7 +19,7 @@ import torch
 import torch.nn
 from torch.utils.data import TensorDataset, DataLoader
 from models.model_MLP import MLP
-
+from sklearn.utils.class_weight import compute_class_weight
 
 def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=False):
     """
@@ -168,7 +168,20 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
     # Create and train MLP model
     # Using default parameters - can be adjusted as needed
     model = MLP(features_in=features_in, classes=classes).to(device)
-    criterion = nn.CrossEntropyLoss()
+    # 1. Inicialitzem un vector de pesos a 1.0 per a totes les classes (les 2253)
+    weights_tensor = torch.ones(classes, dtype=torch.float32).to(device)
+
+    # 2. Calculem els pesos només per a les classes d'entrenament (les 2195)
+    classes_presents = np.unique(y)
+    class_weights = compute_class_weight(class_weight='balanced', classes=classes_presents, y=y)
+
+    # 3. Inserim els pesos calculats a la seva posició correcta
+    for idx, classe in enumerate(classes_presents):
+        weights_tensor[classe] = class_weights[idx]
+
+    # 4. Passem el tensor complet al criteri d'error
+    criterion = nn.CrossEntropyLoss(weight=weights_tensor, label_smoothing=0.1)
+
     optimizer=torch.optim.Adam(model.parameters(),lr=1e-3)
     scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=4)
 
@@ -176,7 +189,7 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
     # ==========================================
     # 1. VARIABLES D'EARLY STOPPING
     # ==========================================
-    paciencia_limit = 12  # Nombre d'èpoques que esperarem abans de rendir-nos
+    paciencia_limit = 15  # Nombre d'èpoques que esperarem abans de rendir-nos
     comptador_paciencia = 0
     millor_val_loss = float('inf')  # Inicialitzem a infinit perquè qualsevol loss serà millor
 
@@ -190,7 +203,7 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
     val_dataset = TensorDataset(X_val, y_val)
 
     # 3. Creem els DataLoaders (paquets de 64 dades). L'entrenament s'ha de barrejar (shuffle=True)
-    batch_size = 64
+    batch_size = 512
     train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True)
     val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
 
@@ -254,6 +267,14 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
             millor_val_loss = avg_val_loss
             comptador_paciencia = 0
             print(f"🌟 Nou millor model!")
+            # Save the model
+            try:
+                joblib.dump(model, model_path)
+                print(f"Model saved to {model_path}")
+            except Exception as e:
+                print(f"Error saving model: {e}")
+                return (files_used, len(X), initial_size)
+
         else:
             comptador_paciencia += 1
             print(f"⚠️ Cap millora des de fa {comptador_paciencia} èpoques.")
@@ -263,14 +284,6 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
             break
 
 
-    # Save the model
-    try:
-        joblib.dump(model, model_path)
-        print(f"Model saved to {model_path}")
-    except Exception as e:
-        print(f"Error saving model: {e}")
-        return (files_used, len(X), initial_size)
-    
     return (files_used, len(X), initial_size)
 
 def main():
