@@ -282,7 +282,7 @@ def main():
     
     args = parser.parse_args()
     
-    files_used, num_embeddings, initial_size = train_model_MLP(args.model, args.clear_model)
+    files_used, num_embeddings, initial_size = train_model_MLP(args.embeddings_model, args.clear_model)
     
     print(f"\nTraining Summary:")
     print(f"  Embeddings Model: {args.embeddings_model}")
