@@ -60,7 +60,7 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
     try:
         for file_path in training_files:
 
-            df = pd.read_csv(file_path)
+            df = pd.read_csv(file_path, low_memory=False)
             
             # Check if file has the expected format (embedding columns + Code3)
             if len(df.columns) < 2:
@@ -86,7 +86,7 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
             print(f"Loaded {len(embeddings)} embeddings from {file_path.name}")
 
         for file_path in validation_files:
-            df = pd.read_csv(file_path)
+            df = pd.read_csv(file_path, low_memory=False)
 
             # Check if file has the expected format (embedding columns + Code3)
             if len(df.columns) < 2:
