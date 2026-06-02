@@ -77,8 +77,8 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
             
             # Extract features and labels
             embeddings = df[feature_columns].values
-            # Només 2 lletres labels = df[label_column].astype(str).values
-            labels = df[label_column].astype(str).str[:1].values
+            labels = df[label_column].astype(str).values
+            # Només 2 lletres labels = df[label_column].astype(str).str[:1].values
             
             all_embeddings.append(embeddings)
             all_labels.append(labels)
@@ -104,8 +104,8 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
 
             # Extract features and labels
             embeddings = df[feature_columns].values
-            #Només 2 lletres labels = df[label_column].astype(str).values
-            labels = df[label_column].astype(str).str[:1].values
+            labels = df[label_column].astype(str).values
+            #Només 2 lletres labels = df[label_column].astype(str).str[:1].values
             all_validation_embeddings.append(embeddings)
             all_validation_labels.append(labels)
             validation_files_used.append(file_path.name)
