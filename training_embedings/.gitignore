@@ -1,4 +1,0 @@
-# Ignora tot el contingut d'aquesta carpeta
-*
-# Però no ignores el propi fitxer .gitignore (perquè la carpeta no sigui buida per a Git)
-!.gitignore
