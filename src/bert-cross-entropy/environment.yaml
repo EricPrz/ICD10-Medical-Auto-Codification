@@ -1,0 +1,17 @@
+name: kaggle-pytorch-gpu
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch::pytorch
+  - pytorch::torchvision
+  - pytorch::torchaudio
+  - pytorch::pytorch-cuda=12.1
+  - transformers=4.56.0
+  - scikit-learn
+  - wandb
+  - tqdm
