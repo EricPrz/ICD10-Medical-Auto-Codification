@@ -16,6 +16,8 @@ import requests
 import pickle
 from tqdm import tqdm
 import json
+from models.model_MLP import MLP
+import torch
 
 # Reuse the OllamaEmbedder from embedding_generator
 class OllamaEmbedder:
@@ -23,12 +25,12 @@ class OllamaEmbedder:
         self.host = host
         self.session = requests.Session()
     
-    def get_embedding(self, text, model_name):
+    def get_embedding(self, text, embeddings_model_name):
         """
         Get embedding for text using Ollama
         """
         payload = {
-            "model": model_name,
+            "model": embeddings_model_name,
             "prompt": text
         }
         
@@ -60,13 +62,14 @@ def clean_text(text):
         return unidecode(text).lower()
     return text
 
-def infer_file(input_file, model_name="embeddinggemma:300m"):
+def infer_file(input_file, embeddings_model_name="embeddinggemma:300m", model_name="knn"):
     """
     Perform inference on a single CSV file
     
     Args:
         input_file (str): Name of the input CSV file in initial_data/ (format: id,Literal)
-        model_name (str): Name of the embedding model used for training (default: embeddinggemma:300m)
+        embeddings_model_name (str): Name of the embedding model used for training (default: embeddinggemma:300m)
+        model_name (str): Name of the model used for training (default: knn)
     """
     # Construct input path
     input_path = Path("initial_data") / input_file
@@ -105,7 +108,7 @@ def infer_file(input_file, model_name="embeddinggemma:300m"):
     # Bucle ÚNIC: Fem l'embedding i ho guardem tot junt
     for idx, row in tqdm(df.iterrows(), total=len(df)):
         literal_clean = row['Literal_clean']
-        embedding = embedder.get_embedding(literal_clean, model_name)
+        embedding = embedder.get_embedding(literal_clean, embeddings_model_name)
         
         if embedding is None:
             print(f"Warning: Failed to get embedding for row {idx}, id: {row['id']}")
@@ -128,8 +131,8 @@ def infer_file(input_file, model_name="embeddinggemma:300m"):
     
     
     # Load the trained KNN model and Label Encoder
-    models_dir = Path("models") / model_name
-    model_path = models_dir / "knn_model.pkl"
+    models_dir = Path("models") / embeddings_model_name
+    model_path = models_dir / f"{model_name}_model.pkl"
     encoder_path = models_dir / "label_encoder.pkl"
     
     if not model_path.exists():
@@ -155,18 +158,49 @@ def infer_file(input_file, model_name="embeddinggemma:300m"):
     # Convert embeddings to numpy array
     X = np.array(embeddings_list)
     # Make predictions
-    try:
-        y_pred_numeric = model.predict(X)
-        y_pred = le.inverse_transform(y_pred_numeric)
-    except Exception as e:
-        print(f"Error making predictions: {e}")
-        return False
-    
+    if model_name=="knn":
+        try:
+            y_pred_numeric = model.predict(X)
+            y_pred = le.inverse_transform(y_pred_numeric)
+        except Exception as e:
+            print(f"Error making predictions: {e}")
+            return False
+    else:
+
+        # Make predictions with PyTorch
+        try:
+            # 0. Definim el dispositiu i assegurem que el model hi sigui
+            device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+            model = model.to(device)
+            # 1. Convertim a tensor de PyTorch (float32)
+            X_tensor = torch.from_numpy(X.astype(np.float32)).to(device)
+
+            # 2. Posem el model en mode avaluació (apaga el Dropout, etc.)
+            model.eval()
+
+            # 3. Desactivem el càlcul de gradients per estalviar memòria
+            with torch.no_grad():
+                outputs = model(X_tensor)
+
+                # 4. Busquem la classe amb la puntuació/probabilitat més alta
+                _, predictions = torch.max(outputs, 1)
+
+            # 5. Passem el resultat de nou a numpy per poder-ho donar a l'Encoder
+            y_pred_numeric = predictions.cpu().numpy()
+
+            # 6. Traduïm els números (0, 1...) a lletres (A, B...)
+            y_pred = le.inverse_transform(y_pred_numeric)
+
+        except Exception as e:
+            print(f"Error making predictions: {e}")
+            return False
+
+
     # ---------------------------------------------------------
     # Construir el DataFrame final
     # ---------------------------------------------------------
     results_df = pd.DataFrame(succeeded_rows)
-    results_df['y_category'] = y_pred
+    results_df['y_category'] = [pred[0] for pred in y_pred]
 
     # Create output directory
     output_dir = Path("inference_results")
@@ -182,12 +216,13 @@ def infer_file(input_file, model_name="embeddinggemma:300m"):
 def main():
     parser = argparse.ArgumentParser(description='Perform inference on unlabeled medical text')
     parser.add_argument('--input', required=True, help='Input CSV file in initial_data/ (format: id,Literal)')
-    parser.add_argument('--model', type=str, default="embeddinggemma:300m",
+    parser.add_argument('--embeddings_model', type=str, default="embeddinggemma:300m",
                         help='Name of the embedding model used for training (default: embeddinggemma:300m)')
-    
+    parser.add_argument('--model', type=str, default="knn",
+                        help='Name of the embedding model used for training (default: knn)')
     args = parser.parse_args()
     
-    infer_file(args.input, args.model)
+    infer_file(args.input, args.embeddings_model, args.model)
 
 if __name__ == "__main__":
     main()
