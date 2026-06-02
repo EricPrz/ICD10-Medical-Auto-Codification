@@ -1,7 +1,7 @@
 from torch import nn
+import torch.nn.functional as F
 
-
-class MLP(nn.Module):
+class MLP_gemini(nn.Module):
     def __init__(self, features_in, classes, hidden_layer_dim=1024):
         super(MLP, self).__init__()
 
@@ -28,7 +28,7 @@ class MLP(nn.Module):
         x = self.out(x)
         return x
 
-class MLP_anterior(nn.Module):
+class MLP(nn.Module):
     def __init__(self,features_in,classes,hidden_layer_dim=1024):
         super(MLP, self).__init__()
         self.layer1 = nn.Sequential(
@@ -40,6 +40,9 @@ class MLP_anterior(nn.Module):
 
         )
     def forward(self, x):
+        # EL TRUC DEL COSINUS: Normalitzem els embeddings a longitud 1
+        # Això obliga a la primera capa a processar direccions (angles) en lloc de magnituds
+        #x = F.normalize(x, p=2, dim=1)
         out = self.layer1(x)
         out = self.layer2(out)
         return out

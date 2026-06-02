@@ -77,7 +77,8 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
             
             # Extract features and labels
             embeddings = df[feature_columns].values
-            labels = df[label_column].astype(str).values
+            # Només 2 lletres labels = df[label_column].astype(str).values
+            labels = df[label_column].astype(str).str[:1].values
             
             all_embeddings.append(embeddings)
             all_labels.append(labels)
@@ -103,8 +104,8 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
 
             # Extract features and labels
             embeddings = df[feature_columns].values
-            labels = df[label_column].astype(str).values
-
+            #Només 2 lletres labels = df[label_column].astype(str).values
+            labels = df[label_column].astype(str).str[:1].values
             all_validation_embeddings.append(embeddings)
             all_validation_labels.append(labels)
             validation_files_used.append(file_path.name)
@@ -183,17 +184,17 @@ def train_model_MLP(embeddings_model_name="embeddinggemma:300m", clear_model=Fal
     criterion = nn.CrossEntropyLoss(weight=weights_tensor, label_smoothing=0.1)
 
     optimizer=torch.optim.Adam(model.parameters(),lr=1e-3)
-    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=4)
+    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=8)
 
     # BUCLE D'ENTRANAMENT
     # ==========================================
     # 1. VARIABLES D'EARLY STOPPING
     # ==========================================
-    paciencia_limit = 15  # Nombre d'èpoques que esperarem abans de rendir-nos
+    paciencia_limit = 50  # Nombre d'èpoques que esperarem abans de rendir-nos
     comptador_paciencia = 0
     millor_val_loss = float('inf')  # Inicialitzem a infinit perquè qualsevol loss serà millor
 
-    epochs=200
+    epochs=50
     X = torch.from_numpy(X.astype(np.float32)).to(device)
     y = torch.tensor(y, dtype=torch.long, device=device)
     X_val = torch.from_numpy(X_val.astype(np.float32)).to(device)
