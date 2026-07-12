@@ -14,6 +14,20 @@ This project implements an end-to-end pipeline for medical text classification t
 
 The pipeline is designed to work with medical text data in CSV format and leverages Ollama for translation and embedding generation tasks.
 
+It also includes the implementation of two other pipelines. An ensemble of Linear, Tree and Neural Net model, and a BERT fine-tuning model.
+
+## Results
+
+We evaluated the three different approaches on the kaggle competition dataset.
+
+| Model | Accuracy | Public Score | Private Score |
+|-------|----------|--------------|---------------|
+| Gemma Embedding + KNN | **63%** ✅ | **59.8%** ✅ | **60.6%** ✅ |
+| Linear net. + Tree-based net. + Neural net. | 52% | 49.2% | 48.5% |
+| BERT Embedding + Softmax | 59% | 52.1% | 49.8% |
+
+**Key Takeaway:** The **Gemma Embedding + KNN** model consistently outperformed the other approaches across all evaluation metrics, achieving the highest accuracy, public score, and private score. This suggests that the Gemma embeddings capture more relevant features for this task compared to the other methods.
+
 ## Directory Structure
 
 ```
@@ -40,11 +54,6 @@ medical_text_classification/
 ├── requirements.txt          # Python dependencies
 └── README.md                 # This file
 ```
-## Data
-
-20260508 Edu I uploaded a zip file with the data to Google Drive
-
-https://drive.google.com/file/d/1nObzR9gfj_eK0-W_ecdMLmDWjeq1B9ka/view?usp=sharing
 
 ## Pipeline Stages
 
